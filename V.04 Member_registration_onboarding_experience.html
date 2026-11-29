@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samaj Connect — Complete Member Registration & Onboarding Experience</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans for UI, Rozha One & Cinzel for Heritage, Noto Sans Devanagari for Hindi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#164B3D',
+              greenDark: '#0D3027',
+              greenLight: '#236E5B',
+              ivory: '#FAF7F0',
+              ivoryMuted: '#F2EDE2',
+              ivoryCard: '#FFFFFF',
+              saffron: '#D88A32',
+              saffronLight: '#FBE8D3',
+              saffronDark: '#B46B1D',
+              gold: '#B99752',
+              goldLight: '#F3ECDC',
+              goldDark: '#8F7135',
+              borderSand: '#E5DAC8',
+              slateText: '#1E2B27',
+              mutedText: '#5A6E67',
+              woodDark: '#4A2E18',
+              woodMedium: '#734826',
+              woodGolden: '#9E6D38',
+              soilDark: '#2C1B10',
+              leafEmerald: '#1F705B',
+              fruitAmber: '#D97706',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif'],
+            heritage: ['"Rozha One"', '"Cinzel"', 'serif'],
+            serif: ['"Cinzel"', 'serif']
+          },
+          boxShadow: {
+            'traditional': '0 4px 20px -2px rgba(22, 75, 61, 0.08), 0 2px 6px -1px rgba(185, 151, 82, 0.12)',
+            'goldGlow': '0 0 25px rgba(216, 138, 50, 0.35)',
+            'divineGlow': '0 0 40px rgba(185, 151, 82, 0.45)',
+            'm3': '0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24)',
+            'm3-elevated': '0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04)'
+          }
+        }
+      }
+    };
+  </script>
+  
+  <style>
+    /* Sacred Jaali & Radiance Patterns */
+    .bg-ivory-pattern {
+      background-color: #FAF7F0;
+      background-image: radial-gradient(#B99752 0.75px, transparent 0.75px), radial-gradient(#164B3D 0.75px, #FAF7F0 0.75px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    ::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F2EDE2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B99752;
+      border-radius: 3px;
+    }
+
+    /* Keyframe Animations */
+    @keyframes spinClockwise {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCounterClockwise {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes divinePulse {
+      0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 16px rgba(216, 138, 50, 0.6));
+      }
+      50% {
+        transform: scale(1.05);
+        filter: drop-shadow(0 0 35px rgba(216, 138, 50, 0.95));
+      }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .anim-spin-clockwise {
+      animation: spinClockwise 16s linear infinite;
+    }
+    .anim-spin-counter {
+      animation: spinCounterClockwise 10s linear infinite;
+    }
+    .anim-divine-pulse {
+      animation: divinePulse 3.5s ease-in-out infinite;
+    }
+    .anim-fade-in-up {
+      animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-800 antialiased min-h-screen flex flex-col font-sans select-none relative">
+
+  <!-- TOP TOOLBAR: STAGES SELECTOR, DEVICE FRAMER, AND ADMIN SANDBOX CONTROLS -->
+  <header class="bg-brand-greenDark border-b border-brand-gold/30 text-white px-3 py-2.5 sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2.5">
+      
+      <!-- Brand & Project Identity -->
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-xl bg-brand-gold/20 border border-brand-gold flex items-center justify-center p-0.5 overflow-hidden shadow-inner flex-shrink-0">
+          <svg viewBox="0 0 100 115" class="w-full h-full drop-shadow" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="navSunRayGrad" x1="50" y1="0" x2="50" y2="60" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF9600"/>
+                <stop offset="0.6" stop-color="#FF6A00"/>
+                <stop offset="1" stop-color="#E54B00"/>
+              </linearGradient>
+              <linearGradient id="navAxeGoldGrad" x1="20" y1="20" x2="70" y2="105" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFF2BA"/>
+                <stop offset="0.3" stop-color="#F2C753"/>
+                <stop offset="0.7" stop-color="#C69424"/>
+                <stop offset="1" stop-color="#8F630F"/>
+              </linearGradient>
+              <linearGradient id="navBottomArcGrad" x1="20" y1="50" x2="80" y2="95" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#BD1B1B"/>
+                <stop offset="0.5" stop-color="#8F0D0D"/>
+                <stop offset="1" stop-color="#690404"/>
+              </linearGradient>
+            </defs>
+            <!-- Sun Rays Crown -->
+            <g fill="url(#navSunRayGrad)">
+              <polygon points="50,2 53.5,18 46.5,18"/>
+              <polygon points="63.5,5 62,20 56.5,17"/>
+              <polygon points="76,14 69.5,27 66,23"/>
+              <polygon points="86.5,27 77.5,37 75,32"/>
+              <polygon points="94,44 82,49 81.5,43"/>
+              <polygon points="96,62 83.5,60 84.5,54"/>
+              <polygon points="36.5,5 43.5,17 38,20"/>
+              <polygon points="24,14 34,23 30.5,27"/>
+              <polygon points="13.5,27 25,32 22.5,37"/>
+              <polygon points="6,44 18.5,43 18,49"/>
+              <polygon points="4,62 15.5,54 16.5,60"/>
+            </g>
+            <path d="M19 55 A33 33 0 0 1 81 55" stroke="#FF7B00" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M17 55 A35 35 0 0 0 83 55" stroke="url(#navBottomArcGrad)" stroke-width="5" stroke-linecap="round"/>
+            <polygon points="50,22 54.5,28 50,34 45.5,28" fill="url(#navAxeGoldGrad)"/>
+            <path d="M46 33 L54 33 L54 35.5 L46 35.5 Z" fill="#8F630F"/>
+            <rect x="47" y="35" width="6" height="19" rx="1" fill="url(#navAxeGoldGrad)"/>
+            <path d="M53 40 L62 44.5 L53 49 Z" fill="url(#navAxeGoldGrad)"/>
+            <path d="M47 36 C34 36 21 44 21 57 C21 68 34 76 47 76 L47 65 C38 65 31 60 31 57 C31 52 38 47 47 47 Z" fill="url(#navAxeGoldGrad)"/>
+            <path d="M36 56 C38 53 41 53 42 55.5 C41 58 38 58 36 56 Z" fill="#690404"/>
+            <circle cx="34" cy="56" r="1.2" fill="#690404"/>
+            <circle cx="44" cy="56" r="1.2" fill="#690404"/>
+            <path d="M28 56 C30 49 37 45 44 44" stroke="#FFF7D1" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.8"/>
+            <path d="M48 54 L52 54 L51.5 98 L48.5 98 Z" fill="url(#navAxeGoldGrad)"/>
+            <rect x="47" y="96" width="6" height="3" fill="#8F630F"/>
+            <polygon points="50,110 54.5,102 50,99 45.5,102" fill="url(#navAxeGoldGrad)"/>
+            <text x="66" y="74" font-family="'Noto Sans Devanagari', 'Rozha One', 'Cinzel', serif" font-weight="900" font-size="28" fill="#A81515" text-anchor="middle">ॐ</text>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <h1 class="font-bold text-xs sm:text-sm tracking-wide text-brand-ivory font-heritage">Samaj Connect</h1>
+            <span class="text-[9px] bg-brand-saffron/20 border border-brand-saffron/40 text-brand-saffron px-1.5 py-0.2 rounded-full font-medium">32 Villages Confederation</span>
+          </div>
+          <p class="text-[10px] text-brand-goldLight/70 hidden sm:block">Shree Goud Ek Pariwar • Member Onboarding Experience</p>
+        </div>
+      </div>
+
+      <!-- Quick Action Controls Matrix -->
+      <div class="flex flex-wrap items-center gap-1.5 text-xs">
+        
+        <!-- Seven Stage Fast-Travel Selector -->
+        <div class="bg-black/40 p-0.5 rounded-lg border border-brand-gold/40 flex items-center gap-0.5">
+          <button id="stageBtn1" class="px-2 py-0.5 rounded font-bold text-[10px] transition-all bg-brand-saffron text-white shadow-sm" onclick="setStage(1)" title="Stage 1: Launch Splash">1. Splash</button>
+          <button id="stageBtn2" class="px-2 py-0.5 rounded font-medium text-[10px] text-brand-ivory hover:bg-white/10" onclick="setStage(2)" title="Stage 2: Welcome">2. Welcome</button>
+          <button id="stageBtn3" class="px-2 py-0.5 rounded font-medium text-[10px] text-brand-ivory hover:bg-white/10" onclick="setStage(3)" title="Stage 3: Account & OTP">3. Account</button>
+          <button id="stageBtn4" class="px-2 py-0.5 rounded font-medium text-[10px] text-brand-ivory hover:bg-white/10" onclick="setStage(4)" title="Stage 4: Registration Profile">4. Profile</button>
+          <button id="stageBtn5" class="px-2 py-0.5 rounded font-medium text-[10px] text-brand-ivory hover:bg-white/10" onclick="setStage(5)" title="Stage 5: Pending Approval">5. Approval</button>
+          <button id="stageBtn6" class="px-2 py-0.5 rounded font-medium text-[10px] text-brand-ivory hover:bg-white/10" onclick="setStage(6)" title="Stage 6: Consent & Rules">6. Consent</button>
+          <button id="stageBtn7" class="px-2 py-0.5 rounded font-medium text-[10px] text-brand-ivory hover:bg-white/10" onclick="setStage(7)" title="Stage 7: Enter Main App">7. Home</button>
+        </div>
+
+        <!-- Simulated Village Admin Decision Sandbox Menu -->
+        <div class="bg-black/40 p-0.5 rounded-lg border border-yellow-400/40 flex items-center gap-1 px-1.5">
+          <span class="text-[9px] text-yellow-300 font-bold uppercase tracking-wider">VA Sandbox:</span>
+          <button class="px-1.5 py-0.5 bg-emerald-700 hover:bg-emerald-600 text-white rounded text-[10px] font-bold" onclick="simulateAdminDecision('APPROVED')" title="Simulate Village Admin Approval">
+            ✓ Approve
+          </button>
+          <button class="px-1.5 py-0.5 bg-rose-800 hover:bg-rose-700 text-white rounded text-[10px] font-bold" onclick="simulateAdminDecision('REJECTED')" title="Simulate Village Admin Rejection">
+            ✕ Reject
+          </button>
+          <button class="px-1.5 py-0.5 bg-amber-800 hover:bg-amber-700 text-white rounded text-[10px] font-bold" onclick="simulateAdminDecision('SUSPENDED')" title="Simulate Account Suspension">
+            ⛔ Suspend
+          </button>
+        </div>
+
+        <!-- Viewport Platform Switcher -->
+        <div class="bg-black/35 p-0.5 rounded-lg border border-white/20 flex items-center gap-0.5">
+          <button id="vpAndroid" class="px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]" onclick="setDeviceMode('android')">🤖 Android</button>
+          <button id="vpiPhone" class="px-2 py-0.5 rounded bg-brand-greenLight text-white font-medium text-[11px]" onclick="setDeviceMode('iphone')">🍏 iPhone</button>
+          <button id="vp1440" class="px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]" onclick="setDeviceMode('desktop')">🖥️ Desktop</button>
+        </div>
+
+        <!-- Reset Flow -->
+        <button class="bg-brand-gold/20 border border-brand-gold text-brand-gold px-2 py-0.5 rounded text-[11px] font-semibold hover:bg-brand-gold/30" onclick="resetFullOnboardingFlow()" title="Reset Demo Data">
+          🔄 Reset
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toastContainer" class="fixed top-14 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- WORKSPACE VIEW -->
+  <main class="flex-1 flex flex-col items-center justify-start p-1 sm:p-4 md:p-6 overflow-y-auto bg-slate-950">
+    
+    <!-- Active Stage Description Strip -->
+    <div class="w-full max-w-4xl mb-3 bg-brand-greenDark/90 border border-brand-gold/30 rounded-xl p-2.5 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 shadow-lg">
+      <div class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-full bg-brand-saffron/20 border border-brand-saffron flex items-center justify-center text-brand-saffron font-bold text-xs" id="stageBadgeIcon">
+          ✨
+        </span>
+        <div>
+          <h2 class="font-bold text-xs sm:text-sm text-brand-goldLight" id="stageTitle">
+            STAGE 1: App Installation & Launch Splash Screen
+          </h2>
+          <p class="text-[10px] sm:text-xs text-gray-300" id="stageSubtitle">
+            Divine Parashu emblem entrance animation & progressive 32-village database synchronization.
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 text-[10px]">
+        <span class="px-2 py-0.5 rounded-full bg-white/10 border border-white/20 text-gray-200" id="platformIndicatorBadge">
+          🍏 iPhone (iOS HIG)
+        </span>
+      </div>
+    </div>
+
+    <!-- DEVICE CONTAINER -->
+    <div id="viewportContainer" class="w-full transition-all duration-300 flex justify-center items-start">
+      
+      <!-- Device Mockup Wrapper -->
+      <div id="deviceFrame" class="w-[393px] bg-brand-ivory shadow-2xl rounded-[44px] overflow-hidden border-[10px] border-slate-800 transition-all duration-300 relative flex flex-col min-h-[820px] max-h-[890px]">
+        
+        <!-- HARDWARE TOP STATUS BAR -->
+        <div id="phoneHardwareNotch" class="w-full bg-brand-greenDark pt-2 pb-1.5 px-6 flex justify-between items-center text-[10px] text-brand-ivoryMuted select-none border-b border-brand-gold/20 flex-shrink-0">
+          <span class="font-bold text-[11px]" id="statusTime">9:41 AM</span>
+          
+          <!-- Dynamic Island / Punch Hole -->
+          <div id="hardwareIsland" class="w-24 h-5 bg-black rounded-full flex items-center justify-center gap-2 px-2 shadow-inner">
+            <span class="w-2 h-2 rounded-full bg-brand-greenLight/60"></span>
+            <span class="text-[8px] text-brand-goldLight opacity-80">श्री गौड़</span>
+          </div>
+
+          <div class="flex items-center gap-1.5 text-[11px]" id="statusIcons">
+            <span>5G</span>
+            <span>📶</span>
+            <span>🔋 98%</span>
+          </div>
+        </div>
+
+        <!-- APP CONTENT ROOT (Scrollable) -->
+        <div id="appScrollContainer" class="flex-1 overflow-y-auto bg-brand-ivory text-brand-slateText flex flex-col relative">
+          <div id="onboardingRootView" class="flex-1 flex flex-col h-full"></div>
+        </div>
+
+        <!-- HARDWARE BOTTOM NAVIGATION -->
+        <div id="phoneHomeBar" class="w-full bg-white pb-2 pt-0.5 flex justify-center items-center flex-shrink-0">
+          <div id="barIndicatorLine" class="w-32 h-1 bg-gray-300 rounded-full"></div>
+          
+          <div id="androidButtons" class="hidden w-full px-8 py-1 flex justify-between items-center text-gray-500 text-xs">
+            <button class="hover:text-black px-3 py-0.5">◀</button>
+            <button class="hover:text-black px-3 py-0.5">●</button>
+            <button class="hover:text-black px-3 py-0.5">■</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- MODAL: GENDER-ALIGNED VILLAGE ADMIN CONTACT MODAL -->
+  <div id="modalVAContacts" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-brand-ivory max-w-md w-full rounded-3xl shadow-2xl border-2 border-brand-gold overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="bg-brand-green text-brand-ivory p-4 flex items-center justify-between border-b border-brand-gold/40">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">📞</span>
+          <div>
+            <h3 class="font-bold text-base font-heritage" id="modalVATitle">ग्राम व्यवस्थापक संपर्क</h3>
+            <p class="text-xs text-brand-goldLight" id="modalVASubtitle">Village Admin Contact Helpdesk</p>
+          </div>
+        </div>
+        <button onclick="closeVAContactModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold">✕</button>
+      </div>
+
+      <div class="p-4 overflow-y-auto space-y-3 text-xs" id="modalVABody">
+        <!-- Dynamically injected gender-aligned VA contacts -->
+      </div>
+
+      <div class="p-3 bg-brand-ivoryMuted border-t border-brand-borderSand flex justify-between items-center text-[11px] text-gray-600">
+        <span>प्रत्येक ग्राम में 3 पुरुष एवं 3 महिला व्यवस्थापक</span>
+        <button onclick="closeVAContactModal()" class="px-4 py-1.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm">
+          बंद करें
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT STATE & APPLICATION ENGINE -->
+  <script>
+    // Official 32-Village Master Registry with 3-letter uppercase prefixes
+    const official32Villages = [
+      { no: 1, name: 'Tokar', nameHi: 'टोकर', prefix: 'TKR' },
+      { no: 2, name: 'Pandyawada', nameHi: 'पांड्यावाड़ा', prefix: 'PDW' },
+      { no: 3, name: 'Bhagor', nameHi: 'भागोर', prefix: 'BGR' },
+      { no: 4, name: 'Pagara', nameHi: 'पगारा', prefix: 'PGR' },
+      { no: 5, name: 'Bamanwada', nameHi: 'बामनवाड़ा', prefix: 'BMW' },
+      { no: 6, name: 'Kunda', nameHi: 'कुंडा', prefix: 'KND' },
+      { no: 7, name: 'Semari', nameHi: 'सेमरी', prefix: 'SMR' },
+      { no: 8, name: 'Brahmpuri', nameHi: 'ब्रह्मपुरी', prefix: 'BRP' },
+      { no: 9, name: 'Akdaliya', nameHi: 'अकडालिया', prefix: 'AKD' },
+      { no: 10, name: 'Sagtada', nameHi: 'सागताड़ा', prefix: 'SGT' },
+      { no: 11, name: 'Seriya', nameHi: 'सेरिया', prefix: 'SRY' },
+      { no: 12, name: 'Toda', nameHi: 'तोड़ा', prefix: 'TDA' },
+      { no: 13, name: 'Khodav', nameHi: 'खोदाव', prefix: 'KDV' },
+      { no: 14, name: 'Salaiya', nameHi: 'सलैया', prefix: 'SLY' },
+      { no: 15, name: 'Wadagam', nameHi: 'वाडागाम', prefix: 'WDG' },
+      { no: 16, name: 'Salada', nameHi: 'सलाड़ा', prefix: 'SLD' },
+      { no: 17, name: 'Behuti', nameHi: 'बेहूटी', prefix: 'BHT' },
+      { no: 18, name: 'Malada', nameHi: 'मालाड़ा', prefix: 'MLD' },
+      { no: 19, name: 'Rathoda', nameHi: 'राठौड़ा', prefix: 'RTD' },
+      { no: 20, name: 'Badawali', nameHi: 'बड़ावली', prefix: 'BDW' },
+      { no: 21, name: 'Bhimpore', nameHi: 'भीमपुर', prefix: 'BMP' },
+      { no: 22, name: 'Vassi', nameHi: 'वस्सी', prefix: 'VSI' },
+      { no: 23, name: 'Naval Shyam', nameHi: 'नवल श्याम', prefix: 'NVS' },
+      { no: 24, name: 'Kapurawata Ka Wada', nameHi: 'कपूरावता का वाड़ा', prefix: 'KPW' },
+      { no: 25, name: 'Thana', nameHi: 'थाना', prefix: 'THN' },
+      { no: 26, name: 'Baroda', nameHi: 'बड़ौदा', prefix: 'BRD' },
+      { no: 27, name: 'Joshiwada', nameHi: 'जोशीवाड़ा', prefix: 'JSW' },
+      { no: 28, name: 'Odvadiya', nameHi: 'ओड़वाड़िया', prefix: 'ODV' },
+      { no: 29, name: 'Punali', nameHi: 'पुनाली', prefix: 'PNL' },
+      { no: 30, name: 'Dhawadi', nameHi: 'धावड़ी', prefix: 'DHW' },
+      { no: 31, name: 'Gol', nameHi: 'गोल', prefix: 'GOL' },
+      { no: 32, name: 'Jetana', nameHi: 'जेताना', prefix: 'JTN' }
+    ];
+
+    // Village Admins Directory: 6 Admins per village (3 Male VAs and 3 Female VAs)
+    const villageAdminsDatabase = {
+      'TKR': {
+        villageName: 'Tokar (टोकर)',
+        maleAdmins: [
+          { name: 'पं. शांतिलालजी व्यास', role: 'मुख्य ग्राम व्यवस्थापक', phone: '+91 94250 81234', whatsapp: '+91 94250 81234', id: 'VA-TKR-M1' },
+          { name: 'श्री जगदीशजी व्यास', role: 'ग्राम व्यवस्थापक (सह-संयोजक)', phone: '+91 98260 41235', whatsapp: '+91 98260 41235', id: 'VA-TKR-M2' },
+          { name: 'श्री मुकेशजी व्यास', role: 'ग्राम व्यवस्थापक (अभिलेख)', phone: '+91 98261 77890', whatsapp: '+91 98261 77890', id: 'VA-TKR-M3' }
+        ],
+        femaleAdmins: [
+          { name: 'श्रीमती रुक्मिणी देवी व्यास', role: 'महिला ग्राम व्यवस्थापक (संयोजिका)', phone: '+91 94250 67891', whatsapp: '+91 94250 67891', id: 'VA-TKR-F1' },
+          { name: 'श्रीमती सुनीता देवी व्यास', role: 'महिला ग्राम व्यवस्थापक (सदस्य सत्यापन)', phone: '+91 98260 99881', whatsapp: '+91 98260 99881', id: 'VA-TKR-F2' },
+          { name: 'श्रीमती कौशल्या देवी शर्मा', role: 'महिला ग्राम व्यवस्थापक (मातृशक्ति कल्याण)', phone: '+91 98262 33445', whatsapp: '+91 98262 33445', id: 'VA-TKR-F3' }
+        ]
+      }
+    };
+
+    // Helper to get Village Admins for any village (with robust fallback generator)
+    function getVillageAdmins(prefix) {
+      if (villageAdminsDatabase[prefix]) {
+        return villageAdminsDatabase[prefix];
+      }
+      const v = official32Villages.find(x => x.prefix === prefix) || { name: 'Village', nameHi: 'गाँव' };
+      return {
+        villageName: `${v.name} (${v.nameHi})`,
+        maleAdmins: [
+          { name: `पं. देवकीनंदनजी शर्मा (${v.nameHi})`, role: 'वरिष्ठ ग्राम व्यवस्थापक', phone: '+91 98260 11201', whatsapp: '+91 98260 11201', id: `VA-${prefix}-M1` },
+          { name: `श्री मदनलालजी व्यास (${v.nameHi})`, role: 'ग्राम व्यवस्थापक (सत्यापन)', phone: '+91 98260 11202', whatsapp: '+91 98260 11202', id: `VA-${prefix}-M2` },
+          { name: `श्री गोपालजी त्रिवेदी (${v.nameHi})`, role: 'ग्राम व्यवस्थापक (अभिलेख)', phone: '+91 98260 11203', whatsapp: '+91 98260 11203', id: `VA-${prefix}-M3` }
+        ],
+        femaleAdmins: [
+          { name: `श्रीमती मनोरमा देवी शर्मा (${v.nameHi})`, role: 'वरिष्ठ महिला व्यवस्थापक', phone: '+91 98260 22301', whatsapp: '+91 98260 22301', id: `VA-${prefix}-F1` },
+          { name: `श्रीमती सुशीला देवी व्यास (${v.nameHi})`, role: 'महिला व्यवस्थापक (सत्यापन)', phone: '+91 98260 22302', whatsapp: '+91 98260 22302', id: `VA-${prefix}-F2` },
+          { name: `श्रीमती ललिता देवी त्रिवेदी (${v.nameHi})`, role: 'महिला व्यवस्थापक (मातृशक्ति)', phone: '+91 98260 22303', whatsapp: '+91 98260 22303', id: `VA-${prefix}-F3` }
+        ]
+      };
+    }
+
+    // Onboarding Experience State
+    const state = {
+      currentStage: 1, // 1: Splash, 2: Welcome, 3: Account & OTP, 4: Registration Form, 5: Approval Waiting, 6: Consent, 7: Entered Main App
+      device: 'iphone',
+      viewport: 393,
+
+      // Account & Contact Verification States
+      countryCode: '+91',
+      mobileNumber: '',
+      emailAddress: '',
+      password: '',
+      confirmPassword: '',
+      isPasswordVisible: false,
+      mobileVerified: false,
+      emailVerified: false,
+      mobileOtpInput: '7412',
+      emailCodeInput: '8842',
+      otpCountdown: 30,
+      otpInterval: null,
+
+      // Registration Form Fields
+      registrationSection: 'A', // 'A', 'B', 'C', 'D', 'E' (Review)
+      selectedVillagePrefix: 'TKR',
+      fullName: 'पं. रमेशजी व्यास',
+      nickname: 'लालाजी (Lalaji)',
+      fatherName: 'पं. शांतिलालजी व्यास',
+      motherName: 'श्रीमती रुक्मिणी देवी व्यास',
+      dob: '1978-08-15',
+      gender: 'Male',
+      maritalStatus: 'Married',
+      whatsappSameAsMobile: true,
+      whatsappNumber: '',
+      selfiePhotoUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80',
+      hasAcceptedDeclaration: true,
+
+      // Village Admin Review & Approval State
+      adminApprovalStatus: 'PENDING', // 'PENDING', 'APPROVED', 'REJECTED', 'SUSPENDED'
+      rejectionReason: 'Father\'s name does not match Tokar Panchayat 2024 records. Please re-check and resubmit.',
+      generatedMemberId: null,
+
+      // Consent States (Mandatory checkboxes)
+      consentTerms: false,
+      consentPrivacy: false,
+      consentGuidelines: false,
+      consentTimestamp: null
+    };
+
+    // Helper: Toast Notifications
+    function showToast(title, desc = '', type = 'info') {
+      const container = document.getElementById('toastContainer');
+      if (!container) return;
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto bg-brand-greenDark text-white p-3 rounded-xl shadow-xl border border-brand-gold flex items-start gap-2.5 max-w-xs transition-all transform duration-300 opacity-0 translate-y-2 text-xs z-50';
+      
+      let icon = 'ℹ️';
+      if (type === 'success') icon = '✅';
+      if (type === 'warn') icon = '🚨';
+      if (type === 'guide') icon = '🎯';
+      
+      toast.innerHTML = `
+        <span class="text-base flex-shrink-0">${icon}</span>
+        <div class="flex-1">
+          <div class="font-bold text-brand-goldLight">${title}</div>
+          ${desc ? `<div class="text-gray-300 mt-0.5 text-[11px]">${desc}</div>` : ''}
+        </div>
+      `;
+      container.appendChild(toast);
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0', 'translate-y-2');
+      });
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 3200);
+      }, 3200);
+    }
+
+    // Save and Resume for Safe Demo Data (Does not store passwords or OTPs)
+    function saveSafeDemoProgress() {
+      const safeData = {
+        currentStage: state.currentStage,
+        countryCode: state.countryCode,
+        mobileNumber: state.mobileNumber,
+        emailAddress: state.emailAddress,
+        mobileVerified: state.mobileVerified,
+        emailVerified: state.emailVerified,
+        selectedVillagePrefix: state.selectedVillagePrefix,
+        fullName: state.fullName,
+        nickname: state.nickname,
+        fatherName: state.fatherName,
+        motherName: state.motherName,
+        dob: state.dob,
+        gender: state.gender,
+        maritalStatus: state.maritalStatus,
+        whatsappSameAsMobile: state.whatsappSameAsMobile,
+        whatsappNumber: state.whatsappNumber,
+        selfiePhotoUrl: state.selfiePhotoUrl,
+        adminApprovalStatus: state.adminApprovalStatus
+      };
+      try {
+        localStorage.setItem('samaj_connect_onboarding_demo_data', JSON.stringify(safeData));
+      } catch (e) {
+        console.warn('Storage unavailable in sandbox iframe');
+      }
+    }
+
+    function loadSafeDemoProgress() {
+      try {
+        const stored = localStorage.getItem('samaj_connect_onboarding_demo_data');
+        if (stored) {
+          const parsed = JSON.parse(stored);
+          Object.assign(state, parsed);
+        }
+      } catch (e) {
+        console.warn('Storage unavailable');
+      }
+    }
+
+    // Progress Bar Indicator Component
+    function renderProgressBar() {
+      const stages = [
+        { num: 1, label: 'Splash' },
+        { num: 2, label: 'Welcome' },
+        { num: 3, label: 'Account' },
+        { num: 4, label: 'Profile' },
+        { num: 5, label: 'Approval' },
+        { num: 6, label: 'Consent' },
+        { num: 7, label: 'Home' }
+      ];
+
+      return `
+        <div class="bg-brand-greenDark/95 text-white px-3 py-1.5 border-b border-brand-gold/30 flex items-center justify-between text-[10px]">
+          <div class="flex items-center gap-1.5">
+            <span class="text-brand-gold font-bold">Progress:</span>
+            <span class="font-mono text-gray-200">Stage ${state.currentStage} of 7</span>
+          </div>
+          <div class="flex items-center gap-1">
+            ${stages.map(s => `
+              <div class="w-3.5 h-1.5 rounded-full transition-all ${
+                s.num === state.currentStage 
+                  ? 'w-7 bg-brand-saffron shadow-sm' 
+                  : s.num < state.currentStage 
+                  ? 'bg-emerald-400' 
+                  : 'bg-white/20'
+              }"></div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 1. STAGE 1: APP INSTALLATION & LAUNCH SPLASH SCREEN
+    // =========================================================================
+    function renderStage1SplashScreen() {
+      return `
+        <div class="flex-1 flex flex-col items-center justify-between bg-gradient-to-b from-brand-greenDark via-brand-green to-slate-950 text-white p-6 select-none relative overflow-hidden h-full">
+          
+          <!-- Background Ambient Aura -->
+          <div class="absolute inset-0 bg-ivory-pattern opacity-5 pointer-events-none"></div>
+          <div class="w-80 h-80 rounded-full bg-brand-gold/15 blur-3xl absolute -top-10 -left-10 pointer-events-none anim-divine-pulse"></div>
+          <div class="w-72 h-72 rounded-full bg-brand-saffron/15 blur-3xl absolute -bottom-10 -right-10 pointer-events-none"></div>
+
+          <!-- Top Invocation & Community Tag -->
+          <div class="pt-6 text-center relative z-10">
+            <span class="text-xs sm:text-sm tracking-widest text-brand-gold font-serif block drop-shadow anim-divine-pulse">
+              ॥ ॐ श्री कुलदेव्यै नमः ॥
+            </span>
+            <div class="mt-2 text-[10px] bg-brand-saffron/20 border border-brand-saffron/50 text-brand-saffron px-3 py-0.5 rounded-full inline-block font-bold shadow-sm">
+              श्री गौड़ ब्राह्मण समाज • 32 गाँव महासंघ
+            </div>
+          </div>
+
+          <!-- Central Sacred Emblem & Motion Animation -->
+          <div class="flex flex-col items-center justify-center my-auto relative z-10">
+            
+            <div class="relative flex items-center justify-center w-48 h-48 sm:w-56 sm:h-56">
+              <!-- Concentric Celestial Rings -->
+              <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-full border border-brand-gold/40 anim-spin-clockwise absolute"></div>
+              <div class="w-40 h-40 sm:w-46 sm:h-46 rounded-full border-2 border-dashed border-brand-saffron/70 anim-spin-counter absolute"></div>
+              <div class="w-32 h-32 rounded-full bg-gradient-to-tr from-brand-gold/30 to-brand-saffron/50 blur-lg absolute anim-divine-pulse"></div>
+
+              <!-- Traditional Parashu Emblem -->
+              <div class="w-32 h-36 sm:w-36 sm:h-40 p-2 flex items-center justify-center absolute transform hover:scale-105 transition-transform cursor-pointer drop-shadow-[0_0_25px_rgba(255,165,0,0.85)]">
+                <svg viewBox="0 0 100 115" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g fill="url(#navSunRayGrad)">
+                    <polygon points="50,2 53.5,18 46.5,18"/>
+                    <polygon points="63.5,5 62,20 56.5,17"/>
+                    <polygon points="76,14 69.5,27 66,23"/>
+                    <polygon points="86.5,27 77.5,37 75,32"/>
+                    <polygon points="94,44 82,49 81.5,43"/>
+                    <polygon points="96,62 83.5,60 84.5,54"/>
+                    <polygon points="36.5,5 43.5,17 38,20"/>
+                    <polygon points="24,14 34,23 30.5,27"/>
+                    <polygon points="13.5,27 25,32 22.5,37"/>
+                    <polygon points="6,44 18.5,43 18,49"/>
+                    <polygon points="4,62 15.5,54 16.5,60"/>
+                  </g>
+                  <path d="M19 55 A33 33 0 0 1 81 55" stroke="#FF7B00" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M17 55 A35 35 0 0 0 83 55" stroke="url(#navBottomArcGrad)" stroke-width="5" stroke-linecap="round"/>
+                  <polygon points="50,22 54.5,28 50,34 45.5,28" fill="url(#navAxeGoldGrad)"/>
+                  <path d="M46 33 L54 33 L54 35.5 L46 35.5 Z" fill="#8F630F"/>
+                  <rect x="47" y="35" width="6" height="19" rx="1" fill="url(#navAxeGoldGrad)"/>
+                  <path d="M53 40 L62 44.5 L53 49 Z" fill="url(#navAxeGoldGrad)"/>
+                  <path d="M47 36 C34 36 21 44 21 57 C21 68 34 76 47 76 L47 65 C38 65 31 60 31 57 C31 52 38 47 47 47 Z" fill="url(#navAxeGoldGrad)"/>
+                  <path d="M36 56 C38 53 41 53 42 55.5 C41 58 38 58 36 56 Z" fill="#690404"/>
+                  <circle cx="34" cy="56" r="1.2" fill="#690404"/>
+                  <circle cx="44" cy="56" r="1.2" fill="#690404"/>
+                  <path d="M28 56 C30 49 37 45 44 44" stroke="#FFF7D1" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.8"/>
+                  <path d="M48 54 L52 54 L51.5 98 L48.5 98 Z" fill="url(#navAxeGoldGrad)"/>
+                  <rect x="47" y="96" width="6" height="3" fill="#8F630F"/>
+                  <polygon points="50,110 54.5,102 50,99 45.5,102" fill="url(#navAxeGoldGrad)"/>
+                  <text x="66" y="74" font-family="'Noto Sans Devanagari', 'Rozha One', 'Cinzel', serif" font-weight="900" font-size="28" fill="#A81515" text-anchor="middle">ॐ</text>
+                </svg>
+              </div>
+            </div>
+
+            <h1 class="text-2xl font-bold font-heritage tracking-wide text-brand-ivory mt-6 text-center drop-shadow">
+              Samaj Connect
+            </h1>
+            <p class="text-xs text-brand-goldLight mt-1 tracking-wider font-serif text-center">
+              Shree Goud Ek Pariwar • 32 Villages Platform
+            </p>
+
+            <!-- Loading Simulation Bar -->
+            <div class="mt-8 flex flex-col items-center gap-1.5 w-60">
+              <div class="flex justify-between w-full text-[9px] text-brand-goldLight font-mono">
+                <span>Initializing Database Sync</span>
+                <span>100%</span>
+              </div>
+              <div class="w-full bg-white/20 h-2 rounded-full overflow-hidden p-0.5 border border-white/25">
+                <div class="bg-gradient-to-r from-brand-gold via-brand-saffron to-amber-400 h-full rounded-full animate-pulse" style="width: 100%;"></div>
+              </div>
+              <span class="text-[9px] text-gray-300 font-mono tracking-tight mt-0.5">Verified 32-Village Registry Loaded ✓</span>
+            </div>
+          </div>
+
+          <!-- Action Button -->
+          <div class="w-full max-w-xs pb-4 text-center relative z-10">
+            <button class="w-full py-3 bg-gradient-to-r from-brand-saffron via-brand-saffronDark to-amber-700 text-white font-bold text-xs sm:text-sm rounded-2xl shadow-xl hover:scale-102 transition-transform flex items-center justify-center gap-2 border border-yellow-200/40" onclick="setStage(2)">
+              <span>Explore Samaj Connect</span>
+              <span class="text-base">➔</span>
+            </button>
+            <span class="text-[9px] text-gray-400 block mt-2 font-mono">Version 3.2.0 • Private Community App</span>
+          </div>
+
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 2. STAGE 2: WELCOME & PURPOSE SCREEN
+    // =========================================================================
+    function renderStage2WelcomeScreen() {
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative overflow-y-auto">
+          ${renderProgressBar()}
+
+          <!-- Top Brand Header -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-4 sm:p-5 border-b-2 border-brand-gold shadow-md text-center">
+            <span class="text-[10px] text-brand-gold tracking-widest font-serif drop-shadow">॥ ॐ श्री कुलदेव्यै नमः ॥</span>
+            <h2 class="text-base sm:text-lg font-bold font-heritage text-white mt-0.5">
+              "Ek Samaj, Ek Parivar, Ek Digital Pehchaan"
+            </h2>
+            <p class="text-[11px] text-brand-goldLight mt-1 max-w-xs mx-auto leading-relaxed">
+              Connecting our 32 villages, families and community members on one trusted digital platform.
+            </p>
+          </div>
+
+          <!-- 4 Core Visual Pillars -->
+          <div class="p-4 sm:p-5 space-y-3 max-w-md mx-auto w-full flex-1">
+            
+            <div class="p-3 bg-white rounded-2xl border border-brand-borderSand shadow-sm flex items-start gap-3 hover:border-brand-gold transition-all">
+              <span class="w-10 h-10 rounded-xl bg-emerald-100 border border-emerald-300 text-brand-green flex items-center justify-center text-xl flex-shrink-0">
+                👨‍👩‍👧‍👦
+              </span>
+              <div>
+                <h3 class="font-bold text-xs text-brand-greenDark">1. Connect Families (परिवार मिलन)</h3>
+                <p class="text-[11px] text-gray-600 mt-0.5 leading-relaxed">
+                  Bring family members and relatives closer with living family trees across 5 generations.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-3 bg-white rounded-2xl border border-brand-borderSand shadow-sm flex items-start gap-3 hover:border-brand-gold transition-all">
+              <span class="w-10 h-10 rounded-xl bg-amber-100 border border-brand-gold text-brand-saffronDark flex items-center justify-center text-xl flex-shrink-0">
+                🏡
+              </span>
+              <div>
+                <h3 class="font-bold text-xs text-brand-greenDark">2. Connect Villages (32 ग्राम एकता)</h3>
+                <p class="text-[11px] text-gray-600 mt-0.5 leading-relaxed">
+                  Build stronger connections, Google Meet digital Gram Sabhas, and civic decisions across all 32 villages.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-3 bg-white rounded-2xl border border-brand-borderSand shadow-sm flex items-start gap-3 hover:border-brand-gold transition-all">
+              <span class="w-10 h-10 rounded-xl bg-rose-100 border border-rose-300 text-rose-700 flex items-center justify-center text-xl flex-shrink-0">
+                🚨
+              </span>
+              <div>
+                <h3 class="font-bold text-xs text-brand-greenDark">3. Community Support (आपातकालीन रक्षा)</h3>
+                <p class="text-[11px] text-gray-600 mt-0.5 leading-relaxed">
+                  1-Touch Emergency SOS, instant blood donor coordination, and youth career opportunities.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-3 bg-white rounded-2xl border border-brand-borderSand shadow-sm flex items-start gap-3 hover:border-brand-gold transition-all">
+              <span class="w-10 h-10 rounded-xl bg-blue-100 border border-blue-300 text-blue-800 flex items-center justify-center text-xl flex-shrink-0">
+                🕉️
+              </span>
+              <div>
+                <h3 class="font-bold text-xs text-brand-greenDark">4. Preserve Our Heritage (संस्कृति व परंपरा)</h3>
+                <p class="text-[11px] text-gray-600 mt-0.5 leading-relaxed">
+                  Keep our Gotra, Kuldevi, historical traditions, and 100% transparent community ledger connected.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bottom Action Dock -->
+          <div class="p-4 bg-brand-ivory border-t border-brand-borderSand max-w-md mx-auto w-full text-center">
+            <button class="w-full py-3 bg-gradient-to-r from-brand-saffron to-brand-saffronDark text-white font-bold text-xs sm:text-sm rounded-2xl shadow-lg hover:scale-102 transition-transform flex items-center justify-center gap-2" onclick="setStage(3)">
+              <span>GET STARTED</span>
+              <span>➔</span>
+            </button>
+            <p class="text-[10px] text-gray-500 font-serif italic mt-2.5">
+              "Together We Grow. Together We Belong."
+            </p>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 3. STAGE 3: CREATE ACCOUNT & DUAL-CONTACT VERIFICATION
+    // =========================================================================
+    function renderStage3AccountScreen() {
+      const isMobileVerified = state.mobileVerified;
+      const isEmailVerified = state.emailVerified;
+      const bothVerified = isMobileVerified && isEmailVerified;
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative overflow-y-auto">
+          ${renderProgressBar()}
+
+          <!-- Top Navigation Header -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-4 border-b-2 border-brand-gold shadow-md">
+            <div class="flex items-center gap-2">
+              <button class="w-7 h-7 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-xs font-bold text-brand-goldLight" onclick="setStage(2)">
+                ◀
+              </button>
+              <div>
+                <h2 class="text-sm sm:text-base font-bold font-heritage text-white">Create Your Account</h2>
+                <p class="text-[10px] text-brand-goldLight">Start your journey with Shree Goud Ek Pariwar.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Area -->
+          <div class="p-4 space-y-4 max-w-md mx-auto w-full flex-1">
+            
+            <!-- Dual Verification Status Pill Strip -->
+            <div class="bg-white p-3 rounded-2xl border border-brand-borderSand shadow-sm flex items-center justify-between text-xs">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full ${isMobileVerified ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'} flex items-center justify-center font-bold text-[10px]">
+                  ${isMobileVerified ? '✓' : '1'}
+                </span>
+                <div>
+                  <span class="font-bold block text-[11px]">Mobile Phone</span>
+                  <span class="text-[9px] ${isMobileVerified ? 'text-emerald-700 font-bold' : 'text-amber-600'}">
+                    ${isMobileVerified ? 'Verified ✓' : 'Verification Required'}
+                  </span>
+                </div>
+              </div>
+
+              <div class="h-6 w-px bg-gray-200"></div>
+
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full ${isEmailVerified ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'} flex items-center justify-center font-bold text-[10px]">
+                  ${isEmailVerified ? '✓' : '2'}
+                </span>
+                <div>
+                  <span class="font-bold block text-[11px]">Email Address</span>
+                  <span class="text-[9px] ${isEmailVerified ? 'text-emerald-700 font-bold' : 'text-amber-600'}">
+                    ${isEmailVerified ? 'Verified ✓' : 'Verification Required'}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Credentials Form -->
+            <form id="formCreateAccount" onsubmit="handleAccountFormSubmit(event)" class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-3.5 text-xs">
+              
+              <!-- 1. Mobile Number with Country Code -->
+              <div>
+                <label class="block font-bold text-brand-greenDark mb-1">Mobile Number:*</label>
+                <div class="flex gap-2">
+                  <select id="inputCountryCode" class="bg-gray-50 border border-brand-borderSand rounded-xl px-2 py-2 text-xs font-bold text-gray-700 focus:outline-none">
+                    <option value="+91" selected>🇮🇳 +91 (India)</option>
+                    <option value="+1">🇺🇸 +1 (USA/Canada)</option>
+                    <option value="+44">🇬🇧 +44 (UK)</option>
+                    <option value="+971">🇦🇪 +971 (UAE)</option>
+                    <option value="+61">🇦🇺 +61 (Australia)</option>
+                  </select>
+                  <input type="tel" id="inputMobileNumber" maxlength="10" placeholder="98260 41234" value="${state.mobileNumber || '9826041234'}" class="flex-1 bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs font-mono font-bold focus:outline-none focus:border-brand-saffron" ${isMobileVerified ? 'readonly bg-gray-50' : ''} required />
+                </div>
+                ${!isMobileVerified ? `
+                  <div class="mt-2 p-2.5 bg-brand-ivory rounded-xl border border-brand-gold/40 flex items-center justify-between">
+                    <div>
+                      <span class="text-[10px] text-gray-600 block">Simulate OTP (Demo Code: <strong>7412</strong>)</span>
+                      <input type="text" id="inputMobileOtp" maxlength="4" placeholder="7412" value="7412" class="w-24 mt-1 border border-brand-gold rounded-lg p-1 text-center font-mono font-bold text-xs" />
+                    </div>
+                    <button type="button" class="px-3 py-1.5 bg-brand-saffron text-white font-bold rounded-xl text-[10px] shadow-sm hover:bg-brand-saffronDark" onclick="verifyMobileDemo()">
+                      Verify OTP ➔
+                    </button>
+                  </div>
+                ` : `
+                  <span class="text-[10px] text-emerald-700 font-bold block mt-1">✓ Mobile number successfully verified</span>
+                `}
+              </div>
+
+              <!-- 2. Email Address -->
+              <div>
+                <label class="block font-bold text-brand-greenDark mb-1">Email Address:*</label>
+                <input type="email" id="inputEmailAddress" placeholder="ramesh.vyas@samaj.org" value="${state.emailAddress || 'ramesh.vyas@samaj.org'}" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs font-mono focus:outline-none focus:border-brand-saffron" ${isEmailVerified ? 'readonly bg-gray-50' : ''} required />
+                ${!isEmailVerified ? `
+                  <div class="mt-2 p-2.5 bg-brand-ivory rounded-xl border border-brand-gold/40 flex items-center justify-between">
+                    <div>
+                      <span class="text-[10px] text-gray-600 block">Simulate Code (Demo Code: <strong>8842</strong>)</span>
+                      <input type="text" id="inputEmailCode" maxlength="4" placeholder="8842" value="8842" class="w-24 mt-1 border border-brand-gold rounded-lg p-1 text-center font-mono font-bold text-xs" />
+                    </div>
+                    <button type="button" class="px-3 py-1.5 bg-brand-green text-white font-bold rounded-xl text-[10px] shadow-sm hover:bg-brand-greenDark" onclick="verifyEmailDemo()">
+                      Verify Email ➔
+                    </button>
+                  </div>
+                ` : `
+                  <span class="text-[10px] text-emerald-700 font-bold block mt-1">✓ Email address successfully verified</span>
+                `}
+              </div>
+
+              <!-- 3. Password & Confirm Password -->
+              <div>
+                <label class="block font-bold text-brand-greenDark mb-1">Create Password:*</label>
+                <div class="relative">
+                  <input type="${state.isPasswordVisible ? 'text' : 'password'}" id="inputPassword" placeholder="Minimum 8 characters" value="ShreeGoud@2026" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs font-mono pr-9 focus:outline-none focus:border-brand-saffron" oninput="checkPasswordStrength(this.value)" required />
+                  <button type="button" class="absolute right-2.5 top-2.5 text-gray-400 text-xs" onclick="togglePasswordVisibility()">
+                    ${state.isPasswordVisible ? '🙈' : '👁️'}
+                  </button>
+                </div>
+
+                <!-- Password Strength Meter -->
+                <div class="mt-1.5 space-y-1">
+                  <div class="w-full bg-gray-200 h-1 rounded-full overflow-hidden">
+                    <div id="passwordMeterBar" class="bg-emerald-500 h-full rounded-full" style="width: 100%;"></div>
+                  </div>
+                  <span id="passwordMeterText" class="text-[9px] text-emerald-700 font-bold block">Strength: Strong (Contains letters, numbers & symbol)</span>
+                </div>
+              </div>
+
+              <div>
+                <label class="block font-bold text-brand-greenDark mb-1">Confirm Password:*</label>
+                <input type="${state.isPasswordVisible ? 'text' : 'password'}" id="inputConfirmPassword" placeholder="Re-enter password" value="ShreeGoud@2026" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs font-mono focus:outline-none focus:border-brand-saffron" required />
+              </div>
+
+              <!-- Privacy & Security Assurance -->
+              <div class="p-2.5 bg-amber-50 rounded-xl border border-amber-200 text-amber-900 text-[10px] leading-relaxed">
+                🔒 <strong>Privacy Assurance:</strong> Your contact credentials are encrypted and never disclosed to unauthorized third parties. Both mobile and email verification are mandatory before Village Admin review.
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="w-full py-3 bg-gradient-to-r from-brand-saffron to-brand-saffronDark text-white font-bold text-xs rounded-xl shadow-md hover:scale-102 transition-transform ${!bothVerified ? 'opacity-85' : ''}">
+                CREATE ACCOUNT & PROCEED ➔
+              </button>
+            </form>
+
+            <div class="text-center text-[11px] text-gray-500">
+              Already have an account? <a href="#" class="text-brand-saffron font-bold hover:underline" onclick="showToast('Sign In', 'Returning members can login directly from the Master App', 'info')">Sign In</a>
+            </div>
+
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 4. STAGE 4: COMPREHENSIVE MULTI-SECTION MEMBER REGISTRATION FORM
+    // =========================================================================
+    function renderStage4RegistrationForm() {
+      const activeSection = state.registrationSection;
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative overflow-y-auto">
+          ${renderProgressBar()}
+
+          <!-- Top Navigation Header -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-4 border-b-2 border-brand-gold shadow-md">
+            <div class="flex items-center gap-2">
+              <button class="w-7 h-7 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-xs font-bold text-brand-goldLight" onclick="setStage(3)">
+                ◀
+              </button>
+              <div>
+                <h2 class="text-sm sm:text-base font-bold font-heritage text-white">Complete Your Member Profile</h2>
+                <p class="text-[10px] text-brand-goldLight">Details required for your Village Admin verification.</p>
+              </div>
+            </div>
+
+            <!-- Sub-Section Navigation Tabs -->
+            <div class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1 mt-2.5 text-xs">
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${activeSection === 'A' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="setRegSection('A')">
+                A. Village
+              </button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${activeSection === 'B' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="setRegSection('B')">
+                B. Personal
+              </button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${activeSection === 'C' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="setRegSection('C')">
+                C. Contact
+              </button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${activeSection === 'D' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="setRegSection('D')">
+                D. Selfie Photo
+              </button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${activeSection === 'E' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="setRegSection('E')">
+                E. Review
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Form Body -->
+          <div class="p-4 space-y-4 max-w-md mx-auto w-full flex-1">
+            
+            ${activeSection === 'A' ? `
+              <!-- SECTION A: VILLAGE INFORMATION -->
+              <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-3.5 text-xs anim-fade-in-up">
+                <div class="border-b pb-2">
+                  <h3 class="font-bold text-xs sm:text-sm text-brand-greenDark">Section A: Select Your Village (मूल ग्राम चयन)</h3>
+                  <p class="text-[10px] text-gray-500">Your selected village determines which designated Village Admin reviews your request.</p>
+                </div>
+
+                <div>
+                  <label class="block font-bold text-brand-greenDark mb-1">Search & Select 32 Samaj Village:*</label>
+                  <input type="text" id="villageSearchInput" placeholder="🔍 Search village name..." class="w-full bg-gray-50 border border-brand-borderSand rounded-xl p-2.5 text-xs focus:outline-none focus:border-brand-saffron mb-2" oninput="filterVillageList(this.value)" />
+
+                  <select id="selectVillageChoice" size="6" class="w-full bg-white border border-brand-borderSand rounded-xl p-1.5 text-xs font-medium focus:outline-none focus:border-brand-saffron" onchange="state.selectedVillagePrefix = this.value">
+                    ${official32Villages.map(v => `
+                      <option value="${v.prefix}" ${v.prefix === state.selectedVillagePrefix ? 'selected' : ''} class="p-2 rounded-lg hover:bg-brand-ivory cursor-pointer">
+                        ${v.no}. ${v.name} (${v.nameHi}) — [Code: ${v.prefix}]
+                      </option>
+                    `).join('')}
+                  </select>
+                </div>
+
+                <div class="p-2.5 bg-amber-50 rounded-xl border border-amber-200 text-[10px] text-amber-900 leading-relaxed">
+                  ⚠️ <strong>Notice:</strong> Only approved native members of the official 32 villages are eligible for registration. Member IDs are not generated on the frontend; your ID will be generated upon Village Admin approval.
+                </div>
+
+                <button class="w-full py-2.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm" onclick="setRegSection('B')">
+                  Continue to Personal Information ➔
+                </button>
+              </div>
+            ` : activeSection === 'B' ? `
+              <!-- SECTION B: PERSONAL INFORMATION -->
+              <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-3.5 text-xs anim-fade-in-up">
+                <div class="border-b pb-2">
+                  <h3 class="font-bold text-xs sm:text-sm text-brand-greenDark">Section B: Personal Information (व्यक्तिगत विवरण)</h3>
+                  <p class="text-[10px] text-gray-500">Accurate parental and personal details facilitate swift identity confirmation.</p>
+                </div>
+
+                <div>
+                  <label class="block font-bold text-brand-greenDark mb-1">Full Name (पूर्ण नाम):*</label>
+                  <input type="text" id="inputFullName" value="${state.fullName}" placeholder="Pt. Rameshji Vyas" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs font-bold text-gray-800 focus:outline-none focus:border-brand-saffron" onchange="state.fullName = this.value" required />
+                </div>
+
+                <div>
+                  <label class="block font-bold text-brand-greenDark mb-1">Nickname / Popular Name (उपनाम):*</label>
+                  <input type="text" id="inputNickname" value="${state.nickname}" placeholder="Lalaji" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs focus:outline-none focus:border-brand-saffron" onchange="state.nickname = this.value" required />
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                  <div>
+                    <label class="block font-bold text-brand-greenDark mb-1">Father's Full Name:*</label>
+                    <input type="text" id="inputFatherName" value="${state.fatherName}" placeholder="Pt. Shantilalji Vyas" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs focus:outline-none focus:border-brand-saffron" onchange="state.fatherName = this.value" required />
+                  </div>
+                  <div>
+                    <label class="block font-bold text-brand-greenDark mb-1">Mother's Full Name:*</label>
+                    <input type="text" id="inputMotherName" value="${state.motherName}" placeholder="Smt. Rukmani Devi" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs focus:outline-none focus:border-brand-saffron" onchange="state.motherName = this.value" required />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                  <div>
+                    <label class="block font-bold text-brand-greenDark mb-1">Date of Birth:*</label>
+                    <input type="date" id="inputDob" value="${state.dob}" class="w-full bg-white border border-brand-borderSand rounded-xl p-2 text-xs focus:outline-none" onchange="state.dob = this.value" required />
+                  </div>
+                  <div>
+                    <label class="block font-bold text-brand-greenDark mb-1">Gender:*</label>
+                    <select id="selectGender" class="w-full bg-white border border-brand-borderSand rounded-xl p-2 text-xs focus:outline-none" onchange="state.gender = this.value">
+                      <option value="Male" ${state.gender === 'Male' ? 'selected' : ''}>पुरुष (Male)</option>
+                      <option value="Female" ${state.gender === 'Female' ? 'selected' : ''}>महिला (Female)</option>
+                      <option value="Other" ${state.gender === 'Other' ? 'selected' : ''}>अन्य (Other)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-bold text-brand-greenDark mb-1">Marital Status (वैवाहिक स्थिति):*</label>
+                  <select id="selectMarital" class="w-full bg-white border border-brand-borderSand rounded-xl p-2 text-xs focus:outline-none" onchange="state.maritalStatus = this.value">
+                    <option value="Married" ${state.maritalStatus === 'Married' ? 'selected' : ''}>विवाहित (Married)</option>
+                    <option value="Unmarried" ${state.maritalStatus === 'Unmarried' ? 'selected' : ''}>अविवाहित (Unmarried)</option>
+                    <option value="Other" ${state.maritalStatus === 'Other' ? 'selected' : ''}>अन्य / गोपनीय (Prefer not to disclose)</option>
+                  </select>
+                </div>
+
+                <div class="flex gap-2 pt-1">
+                  <button type="button" class="w-1/3 py-2.5 bg-gray-100 text-gray-700 font-bold rounded-xl text-xs hover:bg-gray-200" onclick="setRegSection('A')">◀ Back</button>
+                  <button type="button" class="flex-1 py-2.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm" onclick="setRegSection('C')">Continue to Contact Info ➔</button>
+                </div>
+              </div>
+            ` : activeSection === 'C' ? `
+              <!-- SECTION C: CONTACT INFORMATION -->
+              <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-3.5 text-xs anim-fade-in-up">
+                <div class="border-b pb-2">
+                  <h3 class="font-bold text-xs sm:text-sm text-brand-greenDark">Section C: Contact Information (संपर्क सूत्र)</h3>
+                  <p class="text-[10px] text-gray-500">Your verified channels are pre-populated to avoid duplicate entries.</p>
+                </div>
+
+                <div>
+                  <label class="block font-bold text-brand-greenDark mb-1">Verified Mobile Number:</label>
+                  <div class="flex items-center justify-between bg-gray-50 border border-brand-borderSand rounded-xl p-2.5">
+                    <span class="font-mono font-bold text-gray-800">${state.countryCode} ${state.mobileNumber || '9826041234'}</span>
+                    <span class="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">✓ Verified</span>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-bold text-brand-greenDark mb-1">Verified Email Address:</label>
+                  <div class="flex items-center justify-between bg-gray-50 border border-brand-borderSand rounded-xl p-2.5">
+                    <span class="font-mono text-gray-800">${state.emailAddress || 'ramesh.vyas@samaj.org'}</span>
+                    <span class="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">✓ Verified</span>
+                  </div>
+                </div>
+
+                <!-- WhatsApp Option Toggle -->
+                <div class="p-3 bg-brand-ivory rounded-2xl border border-brand-gold/40 space-y-2">
+                  <label class="flex items-start gap-2.5 cursor-pointer">
+                    <input type="checkbox" id="chkSameWhatsApp" ${state.whatsappSameAsMobile ? 'checked' : ''} class="mt-0.5 rounded text-brand-green" onchange="toggleWhatsAppSame(this.checked)" />
+                    <span class="text-xs text-gray-700 leading-tight">
+                      <strong>Is your WhatsApp number the same as your verified mobile number?</strong>
+                    </span>
+                  </label>
+
+                  <div id="wrapperWhatsAppInput" class="${state.whatsappSameAsMobile ? 'hidden' : ''} pt-1">
+                    <label class="block font-bold text-brand-greenDark mb-1">Enter WhatsApp Number:*</label>
+                    <input type="tel" id="inputWhatsAppCustom" maxlength="10" placeholder="9826041234" value="${state.whatsappNumber || ''}" class="w-full bg-white border border-brand-borderSand rounded-xl p-2.5 text-xs font-mono font-bold focus:outline-none focus:border-brand-saffron" onchange="state.whatsappNumber = this.value" />
+                  </div>
+                </div>
+
+                <div class="flex gap-2 pt-1">
+                  <button type="button" class="w-1/3 py-2.5 bg-gray-100 text-gray-700 font-bold rounded-xl text-xs hover:bg-gray-200" onclick="setRegSection('B')">◀ Back</button>
+                  <button type="button" class="flex-1 py-2.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm" onclick="setRegSection('D')">Continue to Selfie Photo ➔</button>
+                </div>
+              </div>
+            ` : activeSection === 'D' ? `
+              <!-- SECTION D: PROFILE PHOTOGRAPH / LIVE SELFIE ONLY -->
+              <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-3.5 text-xs anim-fade-in-up text-center">
+                <div class="border-b pb-2 text-left">
+                  <div class="flex items-center justify-between">
+                    <h3 class="font-bold text-xs sm:text-sm text-brand-greenDark">Section D: Live Selfie Capture (लाइव सेल्फी)</h3>
+                    <span class="text-[9px] bg-red-100 text-red-800 font-bold px-2 py-0.5 rounded-full border border-red-200">
+                      लाइव कैमरा अनिवार्य
+                    </span>
+                  </div>
+                  <p class="text-[10px] text-gray-500 mt-0.5">केवल वास्तविक समय (Live) कैमरा सेल्फी मान्य है। गैलरी से पूर्व-संग्रहीत फोटो अपलोड वर्जित है।</p>
+                </div>
+
+                <!-- Circular Selfie Preview -->
+                <div class="relative w-32 h-32 mx-auto">
+                  <img id="selfiePreviewImg" src="${state.selfiePhotoUrl}" alt="Live Selfie Preview" class="w-32 h-32 rounded-full object-cover border-4 border-brand-gold shadow-md" />
+                  <span class="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-brand-green text-white flex items-center justify-center text-sm shadow border-2 border-white">
+                    📷
+                  </span>
+                </div>
+
+                <div class="p-2 bg-amber-50 rounded-xl border border-amber-200 text-amber-900 text-[11px] leading-tight max-w-xs mx-auto">
+                  "Your photograph helps your Village Admin verify that you are the authentic individual submitting this profile."
+                </div>
+
+                <!-- Live Camera Actions (Upload Option Strictly Removed) -->
+                <div class="flex gap-2 justify-center">
+                  <button type="button" class="flex-1 py-2.5 bg-gradient-to-r from-brand-green to-brand-greenDark text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-md flex items-center justify-center gap-1.5" onclick="simulateCameraCapture()">
+                    <span>📸</span> <span>Take Live Camera Selfie (लाइव सेल्फी लें)</span>
+                  </button>
+                  <button type="button" class="px-3 py-2 bg-rose-50 text-rose-700 border border-rose-200 font-bold rounded-xl text-xs hover:bg-rose-100" onclick="removeSelfiePhoto()">
+                    Retake
+                  </button>
+                </div>
+
+                <!-- Privacy & Live Validation Note -->
+                <div class="p-2.5 bg-brand-ivory rounded-xl border border-brand-borderSand text-[10px] text-gray-600 text-left leading-relaxed space-y-1">
+                  <div>🔒 <strong>लाइव पहचान सुरक्षा:</strong> फर्जी या पुरानी प्रोफाइल रोकने हेतु प्रत्येक सदस्य की केवल लाइव फोटो ही स्वीकृत की जाती है।</div>
+                  <div>🔒 <strong>गोपनीयता नीति:</strong> आपकी सेल्फी केवल सत्यापन के लिए अधिकृत ग्राम व्यवस्थापक को ही प्रदर्शित होगी। यह किसी सार्वजनिक गैलरी में स्वतः प्रकाशित नहीं होगी।</div>
+                </div>
+
+                <div class="flex gap-2 pt-2">
+                  <button type="button" class="w-1/3 py-2.5 bg-gray-100 text-gray-700 font-bold rounded-xl text-xs hover:bg-gray-200" onclick="setRegSection('C')">◀ Back</button>
+                  <button type="button" class="flex-1 py-2.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm" onclick="setRegSection('E')">Review Details ➔</button>
+                </div>
+              </div>
+            ` : `
+              <!-- SECTION E: REVIEW BEFORE SUBMISSION -->
+              <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-3.5 text-xs anim-fade-in-up">
+                <div class="border-b pb-2 flex items-center justify-between">
+                  <div>
+                    <h3 class="font-bold text-xs sm:text-sm text-brand-greenDark">Section E: Review Before Submission</h3>
+                    <p class="text-[10px] text-gray-500">Please verify all entered details before sending to Village Admin.</p>
+                  </div>
+                  <span class="text-[9px] bg-brand-saffron text-white font-bold px-2 py-0.5 rounded-full">Final Check</span>
+                </div>
+
+                <!-- Summary Dossier Card -->
+                <div class="space-y-2.5">
+                  
+                  <div class="p-2.5 bg-brand-ivory rounded-2xl border border-brand-borderSand flex items-center justify-between">
+                    <div>
+                      <span class="text-[10px] text-gray-500 block">Selected Village:</span>
+                      <strong class="text-brand-greenDark text-xs font-heritage">
+                        ${getVillageName(state.selectedVillagePrefix)} (${state.selectedVillagePrefix})
+                      </strong>
+                    </div>
+                    <button class="text-brand-saffron font-bold text-[10px] hover:underline" onclick="setRegSection('A')">Edit ✏️</button>
+                  </div>
+
+                  <div class="p-2.5 bg-brand-ivory rounded-2xl border border-brand-borderSand space-y-1">
+                    <div class="flex justify-between items-center border-b pb-1">
+                      <strong class="text-brand-greenDark">Personal Information</strong>
+                      <button class="text-brand-saffron font-bold text-[10px] hover:underline" onclick="setRegSection('B')">Edit ✏️</button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-1 text-[11px] text-gray-700 pt-0.5">
+                      <div>Name: <strong>${state.fullName}</strong></div>
+                      <div>Nickname: <strong>${state.nickname}</strong></div>
+                      <div>Father: <strong>${state.fatherName}</strong></div>
+                      <div>Mother: <strong>${state.motherName}</strong></div>
+                      <div>DOB: <strong>${state.dob}</strong></div>
+                      <div>Gender: <strong>${state.gender} (${state.maritalStatus})</strong></div>
+                    </div>
+                  </div>
+
+                  <div class="p-2.5 bg-brand-ivory rounded-2xl border border-brand-borderSand space-y-1">
+                    <div class="flex justify-between items-center border-b pb-1">
+                      <strong class="text-brand-greenDark">Contact Channels</strong>
+                      <button class="text-brand-saffron font-bold text-[10px] hover:underline" onclick="setRegSection('C')">Edit ✏️</button>
+                    </div>
+                    <div class="text-[11px] text-gray-700 space-y-0.5 pt-0.5 font-mono">
+                      <div>Mobile: <strong>${state.countryCode} ${state.mobileNumber || '9826041234'}</strong> (Verified)</div>
+                      <div>WhatsApp: <strong>${state.whatsappSameAsMobile ? `${state.countryCode} ${state.mobileNumber || '9826041234'}` : state.whatsappNumber}</strong></div>
+                      <div>Email: <strong>${state.emailAddress || 'ramesh.vyas@samaj.org'}</strong> (Verified)</div>
+                    </div>
+                  </div>
+
+                  <div class="p-2.5 bg-brand-ivory rounded-2xl border border-brand-borderSand flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                      <img src="${state.selfiePhotoUrl}" class="w-10 h-10 rounded-full object-cover border-2 border-brand-gold" />
+                      <div>
+                        <strong class="text-brand-greenDark block">Profile Selfie Attached</strong>
+                        <span class="text-[10px] text-gray-500">Ready for Village Admin Review</span>
+                      </div>
+                    </div>
+                    <button class="text-brand-saffron font-bold text-[10px] hover:underline" onclick="setRegSection('D')">Edit ✏️</button>
+                  </div>
+
+                </div>
+
+                <!-- Final Confirmation Checkbox -->
+                <div class="p-2.5 bg-amber-50 rounded-2xl border border-amber-200">
+                  <label class="flex items-start gap-2 cursor-pointer">
+                    <input type="checkbox" id="chkFinalDeclaration" ${state.hasAcceptedDeclaration ? 'checked' : ''} class="mt-0.5 rounded text-brand-green" onchange="state.hasAcceptedDeclaration = this.checked" />
+                    <span class="text-[11px] text-gray-800 leading-tight">
+                      <strong>I confirm that the information provided above is correct and belongs to me.</strong>
+                    </span>
+                  </label>
+                </div>
+
+                <button class="w-full py-3 bg-gradient-to-r from-brand-saffron via-brand-saffronDark to-amber-700 text-white font-bold text-xs rounded-xl shadow-lg hover:scale-102 transition-transform" onclick="submitRegistrationForApproval()">
+                  SUBMIT FOR VERIFICATION ➔
+                </button>
+              </div>
+            `}
+
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 5. STAGE 5: REGISTRATION SUBMITTED & WAITING FOR APPROVAL
+    // =========================================================================
+    function renderStage5ApprovalWaitingScreen() {
+      const vName = getVillageName(state.selectedVillagePrefix);
+      const isApproved = state.adminApprovalStatus === 'APPROVED';
+      const isRejected = state.adminApprovalStatus === 'REJECTED';
+      const isSuspended = state.adminApprovalStatus === 'SUSPENDED';
+
+      if (isRejected) {
+        return renderRejectionScreen();
+      }
+      if (isSuspended) {
+        return renderSuspendedScreen();
+      }
+
+      const isFemale = state.gender === 'Female';
+      const vaData = getVillageAdmins(state.selectedVillagePrefix);
+      const targetAdmins = isFemale ? vaData.femaleAdmins : vaData.maleAdmins;
+      const targetAdminCategoryLabel = isFemale ? 'महिला ग्राम व्यवस्थापक (Female Village Admins)' : 'पुरुष ग्राम व्यवस्थापक (Male Village Admins)';
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative overflow-y-auto">
+          ${renderProgressBar()}
+
+          <div class="p-5 max-w-md mx-auto w-full flex-1 flex flex-col justify-between text-center space-y-4">
+            
+            <div class="my-auto space-y-4">
+              <!-- Animated Pulse Radar -->
+              <div class="relative w-24 h-24 mx-auto flex items-center justify-center">
+                <div class="w-24 h-24 rounded-full bg-brand-saffron/20 border border-brand-saffron animate-ping absolute"></div>
+                <div class="w-18 h-18 rounded-full bg-gradient-to-tr from-brand-gold to-brand-saffron text-white flex items-center justify-center text-3xl shadow-lg relative z-10">
+                  ⏳
+                </div>
+              </div>
+
+              <div>
+                <span class="text-[10px] bg-brand-saffron/20 text-brand-saffronDark border border-brand-saffron/40 px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider">
+                  Verification in Progress
+                </span>
+                <h2 class="text-base sm:text-lg font-bold font-heritage text-brand-greenDark mt-2">
+                  Your Registration Has Been Submitted!
+                </h2>
+                <p class="text-xs text-gray-600 mt-1 max-w-xs mx-auto leading-relaxed">
+                  Your account verification is currently in progress with your <strong>${vName} Village Admin</strong>.
+                </p>
+              </div>
+
+              <!-- Gender-Aligned Verification Routing Notice -->
+              <div class="p-3 bg-gradient-to-r from-emerald-50 to-amber-50 rounded-2xl border border-brand-gold/50 text-left text-xs space-y-1.5 shadow-sm">
+                <div class="flex items-center justify-between border-b border-brand-gold/30 pb-1">
+                  <strong class="text-brand-greenDark flex items-center gap-1.5">
+                    <span>🛡️</span> लिंग-आधारित सत्यापन व्यवस्था (Gender-Aligned Routing)
+                  </strong>
+                  <span class="text-[9px] bg-brand-green text-white font-bold px-2 py-0.2 rounded-full">
+                    ${isFemale ? 'महिला सदस्य ➔ महिला व्यवस्थापक' : 'पुरुष सदस्य ➔ पुरुष व्यवस्थापक'}
+                  </span>
+                </div>
+                <p class="text-[11px] text-gray-700 leading-snug">
+                  प्रत्येक ग्राम में <strong>3 पुरुष एवं 3 महिला व्यवस्थापक</strong> नियुक्त हैं। आपके जेंडर (${state.gender}) के अनुसार आपका आवेदन <strong>${vName} के 3 ${isFemale ? 'महिला' : 'पुरुष'} व्यवस्थापकों</strong> को निर्देशित किया गया है।
+                </p>
+              </div>
+
+              <!-- Assigned Village Admins Contact Preview Box -->
+              <div class="bg-white rounded-3xl border border-brand-borderSand p-3.5 shadow-sm text-left space-y-2 text-xs">
+                <div class="flex items-center justify-between border-b pb-1.5">
+                  <span class="font-bold text-brand-greenDark text-[11px]">
+                    अधिकृत व्यवस्थापक संपर्क सूत्र (${targetAdminCategoryLabel}):
+                  </span>
+                  <span class="text-[9px] text-brand-saffron font-bold">3 व्यवस्थापक</span>
+                </div>
+
+                <div class="space-y-2">
+                  ${targetAdmins.map(admin => `
+                    <div class="p-2.5 bg-brand-ivory rounded-xl border border-brand-borderSand flex items-center justify-between gap-2">
+                      <div>
+                        <strong class="text-brand-greenDark block text-[11px]">${admin.name}</strong>
+                        <span class="text-[10px] text-gray-500 block">${admin.role}</span>
+                        <span class="text-[10px] text-emerald-800 font-mono font-bold">${admin.phone}</span>
+                      </div>
+                      <div class="flex items-center gap-1.5">
+                        <a href="tel:${admin.phone}" class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold hover:bg-emerald-200" title="कॉल करें">
+                          📞
+                        </a>
+                        <a href="https://wa.me/${admin.whatsapp.replace(/[^0-9]/g, '')}" target="_blank" class="w-8 h-8 rounded-xl bg-green-100 text-green-700 flex items-center justify-center font-bold hover:bg-green-200" title="व्हाट्सएप">
+                          💬
+                        </a>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Status Progress Timeline Card -->
+              <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm text-left space-y-3 text-xs">
+                
+                <div class="flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center flex-shrink-0">✓</span>
+                  <div>
+                    <strong class="text-brand-greenDark block">1. Account Created</strong>
+                    <span class="text-[10px] text-gray-500">Credentials securely registered</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center flex-shrink-0">✓</span>
+                  <div>
+                    <strong class="text-brand-greenDark block">2. Mobile & Email Verified</strong>
+                    <span class="text-[10px] text-gray-500">Contact authenticity confirmed</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center flex-shrink-0">✓</span>
+                  <div>
+                    <strong class="text-brand-greenDark block">3. Live Selfie & Details Submitted</strong>
+                    <span class="text-[10px] text-gray-500">Live Camera Selfie verified • Assigned to ${vName}</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-amber-100 text-amber-800 font-bold text-xs flex items-center justify-center flex-shrink-0 animate-pulse">⏳</span>
+                  <div>
+                    <strong class="text-amber-900 block">4. Village Admin Review (${isFemale ? 'महिला' : 'पुरुष'} शाखा)</strong>
+                    <span class="text-[10px] text-amber-700 font-bold">Pending verification by ${vName} Admin</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2.5 opacity-60">
+                  <span class="w-6 h-6 rounded-full bg-gray-100 text-gray-500 font-bold text-xs flex items-center justify-center flex-shrink-0">5</span>
+                  <div>
+                    <strong class="text-gray-700 block">5. Membership Approved</strong>
+                    <span class="text-[10px] text-gray-500">Awaiting confirmation</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <div class="p-3 bg-brand-ivory rounded-2xl border border-brand-borderSand text-[10px] text-gray-600 leading-snug">
+                "We will notify you as soon as your Village Admin completes the verification process. You cannot enter the main application until approval is granted."
+              </div>
+
+            </div>
+
+            <!-- Footer Action Controls -->
+            <div class="space-y-2">
+              <button class="w-full py-2.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm flex items-center justify-center gap-1.5" onclick="checkVerificationStatus()">
+                <span>🔄</span> <span>Check Status / Refresh</span>
+              </button>
+              <button class="w-full py-2.5 bg-white border-2 border-brand-gold text-brand-greenDark font-bold rounded-xl text-xs hover:bg-brand-ivory flex items-center justify-center gap-1.5 shadow-sm" onclick="openVAContactModal()">
+                <span>📞</span> <span>Contact Your Assigned Village Admin (${isFemale ? 'महिला व्यवस्थापक' : 'पुरुष व्यवस्थापक'})</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      `;
+    }
+
+    // Modal: Open & Close Gender-Aligned Village Admin Contact Sheet
+    window.openVAContactModal = function() {
+      const isFemale = state.gender === 'Female';
+      const vaData = getVillageAdmins(state.selectedVillagePrefix);
+      const targetAdmins = isFemale ? vaData.femaleAdmins : vaData.maleAdmins;
+      
+      const modal = document.getElementById('modalVAContacts');
+      const title = document.getElementById('modalVATitle');
+      const subtitle = document.getElementById('modalVASubtitle');
+      const body = document.getElementById('modalVABody');
+      
+      if (!modal || !body) return;
+
+      title.innerText = `${vaData.villageName} — ${isFemale ? 'महिला ग्राम व्यवस्थापक' : 'पुरुष ग्राम व्यवस्थापक'}`;
+      subtitle.innerText = `Gender-Aligned Verification Contact Desk (${isFemale ? 'Female' : 'Male'} Wing)`;
+
+      body.innerHTML = `
+        <div class="p-2.5 bg-amber-50 rounded-2xl border border-amber-200 text-[11px] text-amber-900 leading-snug">
+          ℹ️ <strong>नियम:</strong> गोपनीयता व मर्यादा संधारण हेतु महिला सदस्यों का सत्यापन केवल महिला व्यवस्थापकों द्वारा एवं पुरुष सदस्यों का सत्यापन पुरुष व्यवस्थापकों द्वारा किया जाता है। आप नीचे दिए गए नंबरों पर सीधे संपर्क कर सकते हैं।
+        </div>
+
+        <div class="space-y-2.5 pt-1">
+          ${targetAdmins.map((admin, idx) => `
+            <div class="p-3 bg-white rounded-2xl border-2 border-brand-gold/60 shadow-sm space-y-2">
+              <div class="flex items-start justify-between">
+                <div>
+                  <span class="text-[9px] bg-brand-ivory border text-brand-greenDark px-2 py-0.2 rounded-full font-bold">
+                    व्यवस्थापक #${idx + 1}
+                  </span>
+                  <h4 class="font-bold text-xs sm:text-sm text-brand-greenDark mt-0.5">${admin.name}</h4>
+                  <p class="text-[10px] text-gray-500">${admin.role}</p>
+                </div>
+                <span class="text-[9px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">
+                  सक्रिय
+                </span>
+              </div>
+
+              <div class="p-2 bg-brand-ivory rounded-xl flex items-center justify-between font-mono text-xs text-gray-800">
+                <span>फोन: <strong>${admin.phone}</strong></span>
+                <button class="text-brand-saffron font-bold text-[10px] hover:underline" onclick="copyToClipboard('${admin.phone}', 'नंबर कॉपी हुआ')">
+                  कॉपी 📋
+                </button>
+              </div>
+
+              <div class="flex gap-2 pt-0.5">
+                <a href="tel:${admin.phone}" class="flex-1 py-1.5 bg-brand-green text-white font-bold rounded-lg text-center hover:bg-brand-greenDark shadow-sm flex items-center justify-center gap-1">
+                  <span>📞</span> <span>सीधे कॉल करें</span>
+                </a>
+                <a href="https://wa.me/${admin.whatsapp.replace(/[^0-9]/g, '')}" target="_blank" class="flex-1 py-1.5 bg-emerald-600 text-white font-bold rounded-lg text-center hover:bg-emerald-700 shadow-sm flex items-center justify-center gap-1">
+                  <span>💬</span> <span>WhatsApp संदेश</span>
+                </a>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+    };
+
+    window.closeVAContactModal = function() {
+      document.getElementById('modalVAContacts')?.classList.add('hidden');
+    };
+
+    // Sub-Screen: Rejection Notification & Resubmission
+    function renderRejectionScreen() {
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative p-5 justify-center text-center">
+          <div class="bg-white rounded-3xl border-2 border-rose-300 p-5 shadow-lg max-w-md mx-auto w-full space-y-4">
+            <div class="w-16 h-16 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center text-3xl mx-auto border-2 border-rose-300">
+              ✕
+            </div>
+            <div>
+              <span class="text-[10px] bg-rose-100 text-rose-800 font-bold px-2.5 py-0.5 rounded-full uppercase">Application Returned</span>
+              <h2 class="text-base sm:text-lg font-bold font-heritage text-rose-950 mt-1">
+                Registration Verification Unsuccessful
+              </h2>
+            </div>
+            <div class="p-3 bg-rose-50 rounded-2xl border border-rose-200 text-left text-xs text-rose-900 space-y-1">
+              <strong>Village Admin Remark:</strong>
+              <p class="text-[11px] leading-relaxed italic">"${state.rejectionReason}"</p>
+            </div>
+            <p class="text-xs text-gray-600 leading-relaxed">
+              You may review and correct your details, then resubmit your profile to your Village Admin.
+            </p>
+            <div class="space-y-2 pt-2">
+              <button class="w-full py-2.5 bg-brand-saffron text-white font-bold rounded-xl text-xs shadow-md hover:bg-brand-saffronDark" onclick="resubmitRegistration()">
+                Correct Details & Resubmit ➔
+              </button>
+              <button class="w-full py-2 bg-white border border-brand-borderSand text-gray-700 rounded-xl text-xs" onclick="showToast('Support Contacted', 'Your grievance has been logged with the Super Admin Desk', 'info')">
+                Contact Village Support
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Sub-Screen: Suspended Account State
+    function renderSuspendedScreen() {
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative p-5 justify-center text-center">
+          <div class="bg-white rounded-3xl border-2 border-amber-400 p-5 shadow-lg max-w-md mx-auto w-full space-y-4">
+            <div class="w-16 h-16 rounded-full bg-amber-100 text-amber-900 flex items-center justify-center text-3xl mx-auto border-2 border-amber-300">
+              ⛔
+            </div>
+            <div>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-bold px-2.5 py-0.5 rounded-full uppercase">Temporary Restriction</span>
+              <h2 class="text-base sm:text-lg font-bold font-heritage text-amber-950 mt-1">
+                Account Access Temporarily Restricted
+              </h2>
+            </div>
+            <p class="text-xs text-gray-700 leading-relaxed">
+              Your account access has been temporarily placed on hold by the Central Administration. Please contact your Village Admin or Central Mahasamiti to resolve this status.
+            </p>
+            <div class="p-2.5 bg-brand-ivory rounded-xl border border-brand-borderSand text-[10px] text-gray-600 font-mono">
+              Reference Code: #SUS-TKR-2026-88
+            </div>
+            <button class="w-full py-2.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm" onclick="showToast('Helpline', 'Contact Central Council: 0731-2401234', 'info')">
+              Contact Samaj Administration ➔
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 6. STAGE 6: WELCOME FROM ADMINISTRATION, RULES & MANDATORY CONSENT
+    // =========================================================================
+    function renderStage6ConsentScreen() {
+      const vName = getVillageName(state.selectedVillagePrefix);
+      const allConsented = state.consentTerms && state.consentPrivacy && state.consentGuidelines;
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative overflow-y-auto">
+          ${renderProgressBar()}
+
+          <!-- Header -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-4 border-b-2 border-brand-gold shadow-md text-center">
+            <span class="text-[10px] text-brand-gold tracking-widest font-serif drop-shadow">॥ ॐ श्री कुलदेव्यै नमः ॥</span>
+            <h2 class="text-base sm:text-lg font-bold font-heritage text-white mt-0.5">
+              Welcome to Shree Goud Ek Pariwar!
+            </h2>
+            <p class="text-[11px] text-brand-goldLight mt-0.5">
+              Verified Member: <strong>${state.fullName}</strong> • ${vName} Village
+            </p>
+          </div>
+
+          <!-- Body Content -->
+          <div class="p-4 space-y-4 max-w-md mx-auto w-full flex-1 text-xs">
+            
+            <!-- Message from Administration Card -->
+            <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-2">
+              <div class="flex items-center justify-between border-b pb-1.5">
+                <strong class="text-brand-greenDark text-xs font-heritage">Message from Samaj Connect Administration</strong>
+                <span class="text-[9px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.2 rounded-full">Official</span>
+              </div>
+              <p class="text-[11px] text-gray-700 leading-relaxed italic">
+                "Your membership has been verified by your Village Admin. We are delighted to welcome you to Samaj Connect — our sacred digital platform uniting 32 villages, living genealogies and community welfare."
+              </p>
+            </div>
+
+            <!-- 8 Community Guidelines (Expandable) -->
+            <div class="bg-white rounded-3xl border border-brand-borderSand p-4 shadow-sm space-y-2.5">
+              <div class="flex items-center justify-between border-b pb-1.5">
+                <strong class="text-brand-greenDark text-xs font-heritage">Community Guidelines (सामुदायिक नियमावली)</strong>
+                <span class="text-[9px] text-gray-500 font-mono">8 Principles</span>
+              </div>
+
+              <div class="space-y-1.5 text-[11px] text-gray-700 max-h-40 overflow-y-auto pr-1">
+                <div>1. <strong>Respect Every Member:</strong> Treat all family units and elders with utmost dignity.</div>
+                <div>2. <strong>Authentic Information:</strong> Share verified family updates, births, and marriages only.</div>
+                <div>3. <strong>Zero Tolerance for Abuse:</strong> Do not post misleading, abusive or offensive material.</div>
+                <div>4. <strong>Privacy Respect:</strong> Never expose female members' private contact details publicly.</div>
+                <div>5. <strong>Responsible Use:</strong> Utilize emergency SOS and voice messaging for genuine needs.</div>
+                <div>6. <strong>Unity Across 32 Villages:</strong> Foster harmony between all confederate villages.</div>
+                <div>7. <strong>Financial Integrity:</strong> Do not tamper with or misuse Lekha Jokha public audit records.</div>
+                <div>8. <strong>Rule Compliance:</strong> Abide by Central Mahasamiti guidelines and safety rules.</div>
+              </div>
+            </div>
+
+            <!-- Mandatory Unselected Consent Checkboxes -->
+            <div class="bg-brand-ivory rounded-3xl border-2 border-brand-gold/70 p-4 space-y-2.5 shadow-sm">
+              <strong class="text-brand-greenDark text-xs block mb-1">Required Member Consents:*</strong>
+
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input type="checkbox" id="chkTerms" ${state.consentTerms ? 'checked' : ''} class="mt-0.5 rounded text-brand-green" onchange="toggleConsent('terms', this.checked)" />
+                <span class="text-[11px] text-gray-800 leading-tight">
+                  I agree to the <a href="#" class="text-brand-saffron underline font-bold" onclick="showToast('Terms', 'Full terms and conditions modal preview', 'info')">Terms & Conditions</a>.
+                </span>
+              </label>
+
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input type="checkbox" id="chkPrivacy" ${state.consentPrivacy ? 'checked' : ''} class="mt-0.5 rounded text-brand-green" onchange="toggleConsent('privacy', this.checked)" />
+                <span class="text-[11px] text-gray-800 leading-tight">
+                  I have read and agree to the <a href="#" class="text-brand-saffron underline font-bold" onclick="showToast('Privacy', 'Privacy policy modal preview', 'info')">Privacy Policy</a>.
+                </span>
+              </label>
+
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input type="checkbox" id="chkGuidelines" ${state.consentGuidelines ? 'checked' : ''} class="mt-0.5 rounded text-brand-green" onchange="toggleConsent('guidelines', this.checked)" />
+                <span class="text-[11px] text-gray-800 leading-tight">
+                  I agree to follow the <a href="#" class="text-brand-saffron underline font-bold" onclick="showToast('Guidelines', 'Community conduct guidelines', 'info')">Community Guidelines</a>.
+                </span>
+              </label>
+            </div>
+
+            <!-- Action Button: Disabled until all checked -->
+            <button id="btnAgreeContinue" class="w-full py-3 rounded-2xl font-bold text-xs sm:text-sm shadow-md transition-all flex items-center justify-center gap-2 ${
+              allConsented 
+                ? 'bg-gradient-to-r from-brand-saffron via-brand-saffronDark to-amber-700 text-white hover:scale-102 cursor-pointer' 
+                : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+            }" ${!allConsented ? 'disabled' : ''} onclick="submitConsentAndEnter()">
+              <span>AGREE & CONTINUE</span>
+              <span>➔</span>
+            </button>
+
+            ${state.consentTimestamp ? `
+              <span class="text-[9px] text-gray-500 font-mono text-center block">
+                Simulated Consent Timestamp: ${state.consentTimestamp}
+              </span>
+            ` : ''}
+
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 7. STAGE 7: ENTER MAIN APP LANDING & COMPLETION CELEBRATION
+    // =========================================================================
+    function renderStage7MainAppLandingScreen() {
+      const vName = getVillageName(state.selectedVillagePrefix);
+      const memberCode = state.generatedMemberId || `${state.selectedVillagePrefix}00001`;
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans select-none relative overflow-y-auto">
+          ${renderProgressBar()}
+
+          <!-- Celebration Banner -->
+          <div class="bg-gradient-to-r from-brand-green via-brand-greenDark to-brand-green text-brand-ivory p-6 border-b-2 border-brand-gold text-center relative overflow-hidden shadow-lg">
+            <div class="w-16 h-16 rounded-3xl bg-emerald-100 border-2 border-emerald-400 text-emerald-800 flex items-center justify-center text-3xl mx-auto shadow-md mb-2 anim-divine-pulse">
+              ✓
+            </div>
+            <span class="text-[10px] bg-brand-gold/30 text-brand-goldLight px-3 py-0.5 rounded-full font-mono font-bold uppercase">
+              Onboarding Complete
+            </span>
+            <h2 class="text-xl font-bold font-heritage text-white mt-1">
+              Welcome Home!
+            </h2>
+            <p class="text-xs text-brand-goldLight mt-1">
+              "Your community journey starts here."
+            </p>
+          </div>
+
+          <!-- Representative Main-App Dashboard Card -->
+          <div class="p-4 sm:p-5 max-w-md mx-auto w-full flex-1 space-y-4">
+            
+            <div class="bg-white rounded-3xl border-2 border-brand-gold p-4 shadow-sm space-y-3">
+              <div class="flex items-center gap-3">
+                <img src="${state.selfiePhotoUrl}" class="w-14 h-14 rounded-2xl object-cover border-2 border-brand-gold shadow-sm" />
+                <div>
+                  <div class="flex items-center gap-1.5">
+                    <span class="text-[9px] bg-emerald-500 text-white font-bold px-2 py-0.2 rounded-full uppercase">
+                      ✓ Approved Member
+                    </span>
+                    <span class="text-[9px] bg-brand-gold/30 text-brand-greenDark font-mono font-bold px-1.5 py-0.2 rounded">
+                      ID: ${memberCode}
+                    </span>
+                  </div>
+                  <h3 class="text-base font-bold font-heritage text-brand-greenDark mt-0.5">
+                    ${state.fullName}
+                  </h3>
+                  <p class="text-[11px] text-gray-500">
+                    🏡 ${vName} Village • Gotra: भारद्वाज
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-2.5 bg-brand-ivory rounded-2xl border border-brand-borderSand text-[11px] text-gray-700 leading-relaxed">
+                Welcome to the digital portal of <strong>Shree Goud Ek Pariwar</strong>. You now possess verified access to the Living Family Tree, Digital Gram Sabha Google Meet, 1-Touch Emergency SOS, and the Community Financial Transparency Ledger.
+              </div>
+
+              <div class="grid grid-cols-2 gap-2 text-center text-xs">
+                <div class="p-2 bg-emerald-50 rounded-xl border border-emerald-200">
+                  <span class="text-[9px] text-emerald-800 block">Verification Status</span>
+                  <strong class="text-emerald-900 font-bold">100% Certified</strong>
+                </div>
+                <div class="p-2 bg-amber-50 rounded-xl border border-amber-200">
+                  <span class="text-[9px] text-amber-800 block">Village Jurisdiction</span>
+                  <strong class="text-amber-900 font-bold">${vName} Sabha</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Transition Notice -->
+            <div class="p-3 bg-amber-50 rounded-2xl border border-brand-borderSand text-center text-xs text-amber-900 space-y-1">
+              <strong>Separate Prototype Transition Notice:</strong>
+              <p class="text-[10px] text-gray-600 leading-snug">
+                This marks the conclusion of the Member Registration & Onboarding flow. When approved for production, this flow seamlessly hands off credentials to the Master Integrated Application.
+              </p>
+            </div>
+
+            <!-- Replay Actions -->
+            <div class="space-y-2">
+              <button class="w-full py-2.5 bg-brand-green text-white font-bold rounded-xl text-xs hover:bg-brand-greenDark shadow-sm flex items-center justify-center gap-1.5" onclick="setStage(1)">
+                <span>🔄</span> <span>Replay Full Onboarding Journey</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // CONTROLLERS & FORM ACTIONS
+    // =========================================================================
+    function getVillageName(prefix) {
+      const found = official32Villages.find(v => v.prefix === prefix);
+      return found ? `${found.name} (${found.nameHi})` : 'Tokar (टोकर)';
+    }
+
+    window.setStage = function(stageNum) {
+      state.currentStage = stageNum;
+      
+      // Update top toolbar stage buttons
+      for (let i = 1; i <= 7; i++) {
+        const btn = document.getElementById(`stageBtn${i}`);
+        if (btn) {
+          if (i === stageNum) {
+            btn.className = 'px-2 py-0.5 rounded font-bold text-[10px] transition-all bg-brand-saffron text-white shadow-sm';
+          } else {
+            btn.className = 'px-2 py-0.5 rounded font-medium text-[10px] text-brand-ivory hover:bg-white/10';
+          }
+        }
+      }
+
+      // Update Active Stage description
+      const titles = [
+        "",
+        "STAGE 1: App Installation & Launch Splash Screen",
+        "STAGE 2: Welcome & Community Purpose Screen",
+        "STAGE 3: Create Account & Dual-Contact Verification",
+        "STAGE 4: Multi-Section Member Registration Form",
+        "STAGE 5: Registration Submitted & Village Admin Review",
+        "STAGE 6: Administration Welcome, Guidelines & Consent",
+        "STAGE 7: Completed Onboarding & Main App Entry"
+      ];
+      const subs = [
+        "",
+        "Divine Parashu emblem entrance animation & progressive 32-village database synchronization.",
+        "Ek Samaj, Ek Parivar, Ek Digital Pehchaan — 4 sacred pillars of unity.",
+        "Mobile OTP verification and email confirmation code validation gates.",
+        "Searchable 32-village dropdown, parental details, and selfie capture.",
+        "Animated pending timeline with Village Admin Sandbox decision controls.",
+        "Official blessings, 8 community guidelines, and mandatory consent checkboxes.",
+        "Welcome Home celebration with member profile and verified credentials."
+      ];
+
+      const tLbl = document.getElementById('stageTitle');
+      const sLbl = document.getElementById('stageSubtitle');
+      if (tLbl) tLbl.innerText = titles[stageNum] || '';
+      if (sLbl) sLbl.innerText = subs[stageNum] || '';
+
+      saveSafeDemoProgress();
+      renderApp();
+    };
+
+    window.setRegSection = function(sec) {
+      state.registrationSection = sec;
+      renderApp();
+    };
+
+    window.filterVillageList = function(query) {
+      const select = document.getElementById('selectVillageChoice');
+      if (!select) return;
+      const q = query.toLowerCase().trim();
+      
+      select.innerHTML = '';
+      const filtered = official32Villages.filter(v => 
+        v.name.toLowerCase().includes(q) || 
+        v.nameHi.includes(q) || 
+        v.prefix.toLowerCase().includes(q)
+      );
+
+      filtered.forEach(v => {
+        const opt = document.createElement('option');
+        opt.value = v.prefix;
+        opt.className = 'p-2 rounded-lg hover:bg-brand-ivory cursor-pointer';
+        opt.selected = v.prefix === state.selectedVillagePrefix;
+        opt.innerText = `${v.no}. ${v.name} (${v.nameHi}) — [Code: ${v.prefix}]`;
+        select.appendChild(opt);
+      });
+    };
+
+    window.toggleWhatsAppSame = function(isChecked) {
+      state.whatsappSameAsMobile = isChecked;
+      const w = document.getElementById('wrapperWhatsAppInput');
+      if (w) {
+        if (isChecked) w.classList.add('hidden');
+        else w.classList.remove('hidden');
+      }
+    };
+
+    window.togglePasswordVisibility = function() {
+      state.isPasswordVisible = !state.isPasswordVisible;
+      renderApp();
+    };
+
+    window.checkPasswordStrength = function(val) {
+      const bar = document.getElementById('passwordMeterBar');
+      const txt = document.getElementById('passwordMeterText');
+      if (!bar || !txt) return;
+
+      if (val.length < 6) {
+        bar.style.width = '30%';
+        bar.className = 'bg-rose-500 h-full rounded-full';
+        txt.innerText = 'Strength: Weak (Minimum 8 characters needed)';
+        txt.className = 'text-[9px] text-rose-700 font-bold block';
+      } else if (val.length < 10) {
+        bar.style.width = '65%';
+        bar.className = 'bg-amber-500 h-full rounded-full';
+        txt.innerText = 'Strength: Medium (Add symbols or numbers)';
+        txt.className = 'text-[9px] text-amber-700 font-bold block';
+      } else {
+        bar.style.width = '100%';
+        bar.className = 'bg-emerald-500 h-full rounded-full';
+        txt.innerText = 'Strength: Strong (Contains letters, numbers & symbols)';
+        txt.className = 'text-[9px] text-emerald-700 font-bold block';
+      }
+    };
+
+    window.verifyMobileDemo = function() {
+      state.mobileVerified = true;
+      showToast('Mobile Verified ✓', 'Simulated OTP 7412 accepted', 'success');
+      renderApp();
+    };
+
+    window.verifyEmailDemo = function() {
+      state.emailVerified = true;
+      showToast('Email Verified ✓', 'Simulated Code 8842 accepted', 'success');
+      renderApp();
+    };
+
+    window.handleAccountFormSubmit = function(e) {
+      e.preventDefault();
+      const mob = document.getElementById('inputMobileNumber')?.value.trim();
+      const email = document.getElementById('inputEmailAddress')?.value.trim();
+      const p1 = document.getElementById('inputPassword')?.value;
+      const p2 = document.getElementById('inputConfirmPassword')?.value;
+
+      if (p1 !== p2) {
+        showToast('Password Mismatch', 'Both passwords must match exactly', 'warn');
+        return;
+      }
+
+      state.mobileNumber = mob;
+      state.emailAddress = email;
+
+      if (!state.mobileVerified || !state.emailVerified) {
+        showToast('Verification Required', 'Please verify both Mobile OTP and Email code before proceeding', 'warn');
+        return;
+      }
+
+      showToast('Account Created!', 'Proceeding to Member Registration Form', 'success');
+      setStage(4);
+    };
+
+    window.simulateCameraCapture = function() {
+      state.selfiePhotoUrl = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80';
+      showToast('Live Selfie Captured 📸', 'Live camera selfie captured and verified. File uploads are disabled for security.', 'success');
+      renderApp();
+    };
+
+    window.removeSelfiePhoto = function() {
+      state.selfiePhotoUrl = 'https://placehold.co/150x150/164B3D/FFFFFF?text=Take+Live+Selfie';
+      showToast('Selfie Cleared', 'Please take a fresh live camera selfie', 'info');
+      renderApp();
+    };
+
+    window.submitRegistrationForApproval = function() {
+      const chk = document.getElementById('chkFinalDeclaration');
+      if (chk && !chk.checked) {
+        showToast('Declaration Required', 'Please confirm that the information provided is correct', 'warn');
+        return;
+      }
+
+      state.adminApprovalStatus = 'PENDING';
+      showToast('Registration Submitted!', `Request dispatched to ${getVillageName(state.selectedVillagePrefix)} Admin`, 'success');
+      setStage(5);
+    };
+
+    window.checkVerificationStatus = function() {
+      if (state.adminApprovalStatus === 'PENDING') {
+        showToast('Status: Pending ⏳', 'Your Village Admin has not yet reviewed your registration. Please check back later.', 'info');
+      } else if (state.adminApprovalStatus === 'APPROVED') {
+        showToast('Approved! ✓', 'Congratulations, your membership has been approved!', 'success');
+        setStage(6);
+      } else if (state.adminApprovalStatus === 'REJECTED') {
+        showToast('Rejected ✕', 'Your application was returned by the Village Admin.', 'warn');
+        renderApp();
+      }
+    };
+
+    // Simulated Village Admin Actions
+    window.simulateAdminDecision = function(decision) {
+      state.adminApprovalStatus = decision;
+      if (decision === 'APPROVED') {
+        state.generatedMemberId = `${state.selectedVillagePrefix}00001`;
+        showToast('Admin Approved ✓', `Simulated approval from ${getVillageName(state.selectedVillagePrefix)} Admin`, 'success');
+        setStage(6);
+      } else if (decision === 'REJECTED') {
+        showToast('Admin Rejected ✕', 'Simulated rejection with administrative correction note', 'warn');
+        setStage(5);
+      } else if (decision === 'SUSPENDED') {
+        showToast('Account Suspended ⛔', 'Simulated temporary restriction', 'warn');
+        setStage(5);
+      }
+    };
+
+    window.resubmitRegistration = function() {
+      state.adminApprovalStatus = 'PENDING';
+      setStage(4);
+      setRegSection('B');
+    };
+
+    window.toggleConsent = function(type, isChecked) {
+      if (type === 'terms') state.consentTerms = isChecked;
+      if (type === 'privacy') state.consentPrivacy = isChecked;
+      if (type === 'guidelines') state.consentGuidelines = isChecked;
+
+      const all = state.consentTerms && state.consentPrivacy && state.consentGuidelines;
+      const btn = document.getElementById('btnAgreeContinue');
+      if (btn) {
+        if (all) {
+          btn.removeAttribute('disabled');
+          btn.className = 'w-full py-3 rounded-2xl font-bold text-xs sm:text-sm shadow-md transition-all flex items-center justify-center gap-2 bg-gradient-to-r from-brand-saffron via-brand-saffronDark to-amber-700 text-white hover:scale-102 cursor-pointer';
+        } else {
+          btn.setAttribute('disabled', 'true');
+          btn.className = 'w-full py-3 rounded-2xl font-bold text-xs sm:text-sm shadow-md transition-all flex items-center justify-center gap-2 bg-gray-300 text-gray-500 cursor-not-allowed';
+        }
+      }
+    };
+
+    window.submitConsentAndEnter = function() {
+      state.consentTimestamp = new Date().toLocaleString();
+      showToast('Consent Recorded ✓', 'Transitioning to Samaj Connect main platform...', 'success');
+      setStage(7);
+    };
+
+    window.resetFullOnboardingFlow = function() {
+      state.currentStage = 1;
+      state.mobileVerified = false;
+      state.emailVerified = false;
+      state.adminApprovalStatus = 'PENDING';
+      state.consentTerms = false;
+      state.consentPrivacy = false;
+      state.consentGuidelines = false;
+      try {
+        localStorage.removeItem('samaj_connect_onboarding_demo_data');
+      } catch(e) {}
+      showToast('Flow Reset', 'Restarting from Stage 1: Splash Screen', 'info');
+      setStage(1);
+    };
+
+    // Viewport Mode Switcher
+    window.setDeviceMode = function(dev) {
+      state.device = dev;
+      const frame = document.getElementById('deviceFrame');
+      const notch = document.getElementById('phoneHardwareNotch');
+      const homeBar = document.getElementById('phoneHomeBar');
+      const island = document.getElementById('hardwareIsland');
+      const barLine = document.getElementById('barIndicatorLine');
+      const androidBtns = document.getElementById('androidButtons');
+      const platformBadge = document.getElementById('platformIndicatorBadge');
+
+      ['vpAndroid', 'vpiPhone', 'vp1440'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.className = 'px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]';
+      });
+
+      if (dev === 'android') {
+        document.getElementById('vpAndroid')?.classList.add('bg-brand-greenLight');
+        state.viewport = 412;
+        frame.style.width = '412px';
+        frame.style.maxWidth = '412px';
+        frame.style.borderRadius = '28px';
+        frame.style.borderWidth = '8px';
+        notch?.classList.remove('hidden');
+        homeBar?.classList.remove('hidden');
+        if (island) {
+          island.className = 'w-4 h-4 bg-black rounded-full flex items-center justify-center';
+          island.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-slate-800"></span>';
+        }
+        barLine?.classList.add('hidden');
+        androidBtns?.classList.remove('hidden');
+        if (platformBadge) platformBadge.innerText = '🤖 Android (Material 3)';
+      } else if (dev === 'iphone') {
+        document.getElementById('vpiPhone')?.classList.add('bg-brand-greenLight');
+        state.viewport = 393;
+        frame.style.width = '393px';
+        frame.style.maxWidth = '393px';
+        frame.style.borderRadius = '44px';
+        frame.style.borderWidth = '10px';
+        notch?.classList.remove('hidden');
+        homeBar?.classList.remove('hidden');
+        if (island) {
+          island.className = 'w-24 h-5 bg-black rounded-full flex items-center justify-center gap-2 px-2 shadow-inner';
+          island.innerHTML = '<span class="w-2 h-2 rounded-full bg-brand-greenLight/60"></span><span class="text-[8px] text-brand-goldLight opacity-80">श्री गौड़</span>';
+        }
+        barLine?.classList.remove('hidden');
+        androidBtns?.classList.add('hidden');
+        if (platformBadge) platformBadge.innerText = '🍏 iPhone (iOS HIG)';
+      } else if (dev === 'desktop') {
+        document.getElementById('vp1440')?.classList.add('bg-brand-greenLight');
+        state.viewport = 1440;
+        frame.style.width = '100%';
+        frame.style.maxWidth = '1180px';
+        frame.style.borderRadius = '16px';
+        frame.style.borderWidth = '2px';
+        notch?.classList.add('hidden');
+        homeBar?.classList.add('hidden');
+        if (platformBadge) platformBadge.innerText = '🖥️ Desktop (1440px Web)';
+      }
+    };
+
+    // Master Render Dispatcher
+    function renderApp() {
+      const container = document.getElementById('onboardingRootView');
+      if (!container) return;
+
+      if (state.currentStage === 1) {
+        container.innerHTML = renderStage1SplashScreen();
+      } else if (state.currentStage === 2) {
+        container.innerHTML = renderStage2WelcomeScreen();
+      } else if (state.currentStage === 3) {
+        container.innerHTML = renderStage3AccountScreen();
+      } else if (state.currentStage === 4) {
+        container.innerHTML = renderStage4RegistrationForm();
+      } else if (state.currentStage === 5) {
+        container.innerHTML = renderStage5ApprovalWaitingScreen();
+      } else if (state.currentStage === 6) {
+        container.innerHTML = renderStage6ConsentScreen();
+      } else {
+        container.innerHTML = renderStage7MainAppLandingScreen();
+      }
+    }
+
+    // Initialize Onboarding Prototype
+    window.addEventListener('DOMContentLoaded', () => {
+      loadSafeDemoProgress();
+      setDeviceMode('iphone');
+      setStage(state.currentStage || 1);
+    });
+  </script>
+</body>
+</html>

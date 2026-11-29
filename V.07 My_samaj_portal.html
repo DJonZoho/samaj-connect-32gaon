@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>मेरा समाज पोर्टल — श्री गौड़ एक परिवार | My Samaj Portal (32 Villages)</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#164B3D',
+              greenDark: '#0D3027',
+              greenLight: '#236E5B',
+              ivory: '#FAF7F0',
+              ivoryMuted: '#F2EDE2',
+              ivoryCard: '#FFFFFF',
+              saffron: '#D88A32',
+              saffronLight: '#FBE8D3',
+              saffronDark: '#B46B1D',
+              gold: '#B99752',
+              goldLight: '#F3ECDC',
+              goldDark: '#8F7135',
+              borderSand: '#E5DAC8',
+              slateText: '#1E2B27',
+              mutedText: '#5A6E67'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif'],
+            heritage: ['"Rozha One"', '"Cinzel"', 'serif'],
+            serif: ['"Cinzel"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .bg-ivory-pattern {
+      background-color: #FAF7F0;
+      background-image: radial-gradient(#B99752 0.75px, transparent 0.75px), radial-gradient(#164B3D 0.75px, #FAF7F0 0.75px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    ::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F2EDE2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B99752;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-800 antialiased min-h-screen flex flex-col font-sans select-none relative">
+
+  <!-- TOP APP TOOLBAR -->
+  <header class="bg-brand-greenDark border-b border-brand-gold/30 text-white px-3 py-2 sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-xl bg-brand-gold/20 border border-brand-gold flex items-center justify-center p-0.5 overflow-hidden shadow-inner flex-shrink-0">
+          <svg viewBox="0 0 100 115" class="w-full h-full drop-shadow" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="msSunRay" x1="50" y1="0" x2="50" y2="60" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF9600"/><stop offset="0.6" stop-color="#FF6A00"/><stop offset="1" stop-color="#E54B00"/>
+              </linearGradient>
+              <linearGradient id="msAxeGold" x1="20" y1="20" x2="70" y2="105" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFF2BA"/><stop offset="0.3" stop-color="#F2C753"/><stop offset="0.7" stop-color="#C69424"/><stop offset="1" stop-color="#8F630F"/>
+              </linearGradient>
+              <linearGradient id="msBottomArc" x1="20" y1="50" x2="80" y2="95" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#BD1B1B"/><stop offset="0.5" stop-color="#8F0D0D"/><stop offset="1" stop-color="#690404"/>
+              </linearGradient>
+            </defs>
+            <g fill="url(#msSunRay)">
+              <polygon points="50,2 53.5,18 46.5,18"/><polygon points="63.5,5 62,20 56.5,17"/><polygon points="76,14 69.5,27 66,23"/>
+              <polygon points="86.5,27 77.5,37 75,32"/><polygon points="94,44 82,49 81.5,43"/><polygon points="96,62 83.5,60 84.5,54"/>
+              <polygon points="36.5,5 43.5,17 38,20"/><polygon points="24,14 34,23 30.5,27"/><polygon points="13.5,27 25,32 22.5,37"/>
+              <polygon points="6,44 18.5,43 18,49"/><polygon points="4,62 15.5,54 16.5,60"/>
+            </g>
+            <path d="M19 55 A33 33 0 0 1 81 55" stroke="#FF7B00" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M17 55 A35 35 0 0 0 83 55" stroke="url(#msBottomArc)" stroke-width="5" stroke-linecap="round"/>
+            <polygon points="50,22 54.5,28 50,34 45.5,28" fill="url(#msAxeGold)"/>
+            <path d="M46 33 L54 33 L54 35.5 L46 35.5 Z" fill="#8F630F"/>
+            <rect x="47" y="35" width="6" height="19" rx="1" fill="url(#msAxeGold)"/>
+            <path d="M53 40 L62 44.5 L53 49 Z" fill="url(#msAxeGold)"/>
+            <path d="M47 36 C34 36 21 44 21 57 C21 68 34 76 47 76 L47 65 C38 65 31 60 31 57 C31 52 38 47 47 47 Z" fill="url(#msAxeGold)"/>
+            <path d="M36 56 C38 53 41 53 42 55.5 C41 58 38 58 36 56 Z" fill="#690404"/>
+            <circle cx="34" cy="56" r="1.2" fill="#690404"/><circle cx="44" cy="56" r="1.2" fill="#690404"/>
+            <path d="M28 56 C30 49 37 45 44 44" stroke="#FFF7D1" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.8"/>
+            <path d="M48 54 L52 54 L51.5 98 L48.5 98 Z" fill="url(#msAxeGold)"/>
+            <rect x="47" y="96" width="6" height="3" fill="#8F630F"/>
+            <polygon points="50,110 54.5,102 50,99 45.5,102" fill="url(#msAxeGold)"/>
+            <text x="66" y="74" font-family="'Noto Sans Devanagari', 'Rozha One', 'Cinzel', serif" font-weight="900" font-size="28" fill="#A81515" text-anchor="middle">ॐ</text>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <h1 class="font-bold text-xs sm:text-sm tracking-wide text-brand-ivory font-heritage">श्री गौड़ एक परिवार</h1>
+            <span class="text-[9px] bg-brand-saffron/20 border border-brand-saffron/40 text-brand-saffron px-1.5 py-0.2 rounded-full font-medium">32 गाँव संघ</span>
+          </div>
+          <p class="text-[10px] text-brand-goldLight/70 hidden sm:block">मेरा समाज पोर्टल • Community-Wide Governance & Coordination</p>
+        </div>
+      </div>
+
+      <!-- Controls Matrix -->
+      <div class="flex flex-wrap items-center gap-1.5 text-xs">
+        <div class="bg-black/35 p-0.5 rounded-lg border border-white/20 flex items-center gap-0.5">
+          <button id="vpAndroid" class="px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]" onclick="setDeviceMode('android')">🤖 Android</button>
+          <button id="vpiPhone" class="px-2 py-0.5 rounded bg-brand-greenLight text-white font-medium text-[11px]" onclick="setDeviceMode('iphone')">🍏 iPhone</button>
+          <button id="vp1440" class="px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]" onclick="setDeviceMode('desktop')">🖥️ Desktop</button>
+        </div>
+        <div class="bg-black/35 p-0.5 rounded-lg border border-white/20 flex items-center gap-1">
+          <span class="px-1 text-brand-gold text-[10px]">भूमिका:</span>
+          <select id="roleSelect" class="bg-brand-greenDark border border-brand-gold/40 text-brand-ivory rounded px-1.5 py-0.5 text-[11px] focus:outline-none" onchange="state.role=this.value;renderSamajApp()">
+            <option value="member">सदस्य (Member)</option>
+            <option value="villageAdmin">ग्राम व्यवस्थापक (Village Admin — Tokar)</option>
+            <option value="superAdmin">मुख्य व्यवस्थापक (Super Admin — 32 Gaon)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toastContainer" class="fixed top-14 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- WORKSPACE VIEW -->
+  <main class="flex-1 flex flex-col items-center justify-start p-1 sm:p-4 md:p-6 overflow-y-auto bg-slate-950">
+    <div class="w-full max-w-4xl mb-3 bg-brand-greenDark/90 border border-brand-gold/30 rounded-xl p-2.5 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 shadow-lg">
+      <div class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-full bg-brand-saffron/20 border border-brand-saffron flex items-center justify-center text-brand-saffron font-bold text-xs">🏛️</span>
+        <div>
+          <h2 class="font-bold text-xs sm:text-sm text-brand-goldLight">
+            मेरा समाज पोर्टल — एक समाज • 32 गाँव • एक परिवार
+          </h2>
+          <p class="text-[10px] sm:text-xs text-gray-300">
+            32 गाँवों का समग्र डिजिटल समन्वय, महासमिति निर्णय, जनमत, साझा विकास प्रकल्प एवं अंतर-ग्राम सभा
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 text-[10px]">
+        <span class="px-2 py-0.5 rounded-full bg-white/10 border border-white/20 text-gray-200" id="platformIndicatorBadge">🍏 iPhone (iOS HIG)</span>
+      </div>
+    </div>
+
+    <!-- DEVICE CONTAINER -->
+    <div id="viewportContainer" class="w-full transition-all duration-300 flex justify-center items-start">
+      <div id="deviceFrame" class="w-[393px] bg-brand-ivory shadow-2xl rounded-[44px] overflow-hidden border-[10px] border-slate-800 transition-all duration-300 relative flex flex-col min-h-[820px] max-h-[890px]">
+        <!-- TOP NOTCH -->
+        <div id="phoneHardwareNotch" class="w-full bg-brand-greenDark pt-2 pb-1.5 px-6 flex justify-between items-center text-[10px] text-brand-ivoryMuted select-none border-b border-brand-gold/20">
+          <span class="font-bold text-[11px]">9:41 AM</span>
+          <div id="hardwareIsland" class="w-24 h-5 bg-black rounded-full flex items-center justify-center gap-2 px-2 shadow-inner">
+            <span class="w-2 h-2 rounded-full bg-brand-greenLight/60"></span>
+            <span class="text-[8px] text-brand-goldLight opacity-80">श्री गौड़</span>
+          </div>
+          <div class="flex items-center gap-1.5 text-[11px]">
+            <span>5G</span><span>📶</span><span>🔋 98%</span>
+          </div>
+        </div>
+
+        <!-- APP CONTENT ROOT -->
+        <div id="appScrollContainer" class="flex-1 overflow-y-auto bg-brand-ivory text-brand-slateText flex flex-col relative">
+          <div id="mySamajAppRoot" class="flex-1 flex flex-col"></div>
+        </div>
+
+        <!-- HARDWARE BOTTOM NAVIGATION -->
+        <div id="phoneHomeBar" class="w-full bg-white pb-2 pt-0.5 flex justify-center items-center">
+          <div id="barIndicatorLine" class="w-32 h-1 bg-gray-300 rounded-full"></div>
+          <div id="androidButtons" class="hidden w-full px-8 py-1 flex justify-between items-center text-gray-500 text-xs">
+            <button class="hover:text-black px-3 py-0.5">◀</button>
+            <button class="hover:text-black px-3 py-0.5">●</button>
+            <button class="hover:text-black px-3 py-0.5">■</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL: SCHEDULE SAMAJ MEETING (Super Admin only) -->
+  <div id="modalScheduleSamajMeeting" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-brand-ivory max-w-md w-full rounded-2xl shadow-2xl border-2 border-brand-gold overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="bg-brand-green text-brand-ivory p-3.5 flex items-center justify-between border-b border-brand-gold/40">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">📅</span>
+          <div>
+            <h3 class="font-bold text-sm sm:text-base font-heritage">समाज स्तरीय बैठक आयोजित करें</h3>
+            <p class="text-[10px] text-brand-goldLight">All 32 Villages Confederation Meeting (Super Admin)</p>
+          </div>
+        </div>
+        <button onclick="document.getElementById('modalScheduleSamajMeeting').classList.add('hidden')" class="w-7 h-7 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold text-xs">✕</button>
+      </div>
+
+      <form class="p-4 space-y-3 text-xs" onsubmit="event.preventDefault();handleCreateSamajMeetingSubmit();">
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">बैठक प्रारूप:*</label>
+          <select id="samajMeetingTypeSelect" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" onchange="toggleSamajMeetingForm(this.value)">
+            <option value="ONLINE">🌐 ऑनलाइन बैठक — केवल गूगल मीट (Google Meet Exclusive)</option>
+            <option value="OFFLINE">🏛️ प्रत्यक्ष महासम्मेलन — केंद्रीय स्थल</option>
+            <option value="HYBRID">🔄 हाइब्रिड बैठक — प्रत्यक्ष एवं गूगल मीट दोनों</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">बैठक श्रेणी:*</label>
+          <select id="samajMeetingCategorySelect" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs">
+            <option value="वार्षिक साधारण सभा (AGM)">वार्षिक साधारण सभा (Annual General Meeting)</option>
+            <option value="अंतर-ग्राम समन्वय बैठक">32 गाँव अंतर-ग्राम समन्वय बैठक</option>
+            <option value="विशेष महासमिति बैठक">विशेष महासमिति कार्यकारिणी बैठक</option>
+            <option value="प्रकल्प समीक्षा बैठक">छात्रावास एवं समाज प्रकल्प समीक्षा</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">बैठक शीर्षक:*</label>
+          <input type="text" id="samajMeetingTitleInput" placeholder="उदा. 32 गाँव संघ वार्षिक केंद्रीय अधिवेशन एवं छात्रावास प्रगति" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block font-bold text-brand-greenDark mb-1">दिनांक:*</label>
+            <input type="date" id="samajMeetingDateInput" value="2026-11-22" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required />
+          </div>
+          <div>
+            <label class="block font-bold text-brand-greenDark mb-1">समय:*</label>
+            <input type="time" id="samajMeetingTimeInput" value="10:30" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required />
+          </div>
+        </div>
+        <div id="wrapperSamajMeetField">
+          <label class="block font-bold text-brand-greenDark mb-1">गूगल मीट लिंक (Google Meet URL):*</label>
+          <input type="url" id="samajMeetingUrlInput" value="https://meet.google.com/shreegoud-32-mahasabha" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs font-mono" />
+          <span class="text-[9px] text-gray-500 mt-0.5 block">गूगल मीट इस मॉड्यूल का अधिकृत वीडियो प्लेटफॉर्म है।</span>
+        </div>
+        <div id="wrapperSamajVenueField" class="hidden">
+          <label class="block font-bold text-brand-greenDark mb-1">बैठक स्थल:*</label>
+          <input type="text" id="samajMeetingVenueInput" placeholder="उदा. केंद्रीय श्री गौड़ भवन, ब्रह्मपुरी" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" />
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">कार्यसूची / एजेंडा:*</label>
+          <textarea id="samajMeetingAgendaInput" rows="2.5" placeholder="1. वार्षिक लेखा परीक्षा (Audit) प्रस्तुति&#10;2. छात्रावास निर्माण चरण-2&#10;3. अंतर-ग्राम समन्वय" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required></textarea>
+        </div>
+        <div class="pt-2 flex justify-end gap-2 border-t">
+          <button type="button" onclick="document.getElementById('modalScheduleSamajMeeting').classList.add('hidden')" class="px-3 py-1.5 bg-white border rounded-lg">रद्द करें</button>
+          <button type="submit" class="px-4 py-1.5 bg-brand-green text-white font-bold rounded-lg hover:bg-brand-greenDark">32 गाँवों में अधिसूचित करें ➔</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: CREATE SAMAJ POLL / FORMAL VOTE -->
+  <div id="modalCreateSamajPoll" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-brand-ivory max-w-md w-full rounded-2xl shadow-2xl border-2 border-brand-gold overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="bg-brand-green text-brand-ivory p-3.5 flex items-center justify-between border-b border-brand-gold/40">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">🗳️</span>
+          <div>
+            <h3 class="font-bold text-sm sm:text-base font-heritage">समाज स्तरीय मतदान / सर्वेक्षण प्रारंभ करें</h3>
+            <p class="text-[10px] text-brand-goldLight">All 32 Villages Opinion Poll & Formal Voting</p>
+          </div>
+        </div>
+        <button onclick="document.getElementById('modalCreateSamajPoll').classList.add('hidden')" class="w-7 h-7 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold text-xs">✕</button>
+      </div>
+
+      <form class="p-4 space-y-3 text-xs" onsubmit="event.preventDefault();handleCreateSamajPollSubmit();">
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">प्रकार (Type):*</label>
+          <select id="samajPollModalType" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs focus:outline-none">
+            <option value="OPINION">📊 जनमत सर्वेक्षण (Opinion Poll — अनौपचारिक समाज परामर्श)</option>
+            <option value="FORMAL">🗳️ औपचारिक समाज मतदान (Formal Decision Voting — 1 सदस्य 1 मत)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">प्रस्ताव शीर्षक / प्रश्न:*</label>
+          <input type="text" id="samajPollModalQuestion" placeholder="उदा. क्या आगामी 32 गाँव वार्षिक महाधिवेशन का स्थल उज्जैन तय किया जाए?" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs focus:outline-none" required />
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">विकल्प (Options — अर्धविराम ; द्वारा पृथक करें):*</label>
+          <input type="text" id="samajPollModalOptions" placeholder="हाँ, पूर्ण समर्थन; नहीं, पुनर्विचार आवश्यक; तटस्थ" value="हाँ, पूर्ण समर्थन; नहीं, अन्य विकल्प" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs focus:outline-none" required />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block font-bold text-brand-greenDark mb-1">समाप्ति तिथि:*</label>
+            <input type="date" id="samajPollModalDeadline" value="2026-12-05" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs focus:outline-none" required />
+          </div>
+          <div>
+            <label class="block font-bold text-brand-greenDark mb-1">गोपनीयता:*</label>
+            <select id="samajPollModalSecret" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs">
+              <option value="true">गोपनीय मतपत्र (Secret Ballot)</option>
+              <option value="false">पारदर्शी जनमत (Public)</option>
+            </select>
+          </div>
+        </div>
+        <div class="pt-2 flex justify-end gap-2 border-t border-brand-borderSand">
+          <button type="button" onclick="document.getElementById('modalCreateSamajPoll').classList.add('hidden')" class="px-3 py-1.5 bg-white border rounded-lg text-gray-700">रद्द करें</button>
+          <button type="submit" class="px-4 py-1.5 bg-brand-green text-white font-bold rounded-lg hover:bg-brand-greenDark">मतदान प्रारंभ करें ➔</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: SAMAJ RESOURCE BOOKING -->
+  <div id="modalSamajResourceBooking" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-brand-ivory max-w-md w-full rounded-2xl shadow-2xl border-2 border-brand-gold overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="bg-brand-green text-brand-ivory p-3.5 flex items-center justify-between border-b border-brand-gold/40">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">🏛️</span>
+          <div>
+            <h3 class="font-bold text-sm sm:text-base font-heritage">समाज स्तरीय सामुदायिक सुविधा आरक्षण</h3>
+            <p class="text-[10px] text-brand-goldLight">Central Samaj Resource Booking (32 Villages)</p>
+          </div>
+        </div>
+        <button onclick="document.getElementById('modalSamajResourceBooking').classList.add('hidden')" class="w-7 h-7 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold text-xs">✕</button>
+      </div>
+
+      <form class="p-4 space-y-3 text-xs" onsubmit="event.preventDefault();handleSamajBookingSubmit();">
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">केंद्रीय सुविधा चुनें:*</label>
+          <select id="samajBookingResourceSelect" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs">
+            <option value="केंद्रीय श्री गौड़ भवन — मुख्य सभागार (उज्जैन)">केंद्रीय श्री गौड़ भवन — मुख्य सभागार (उज्जैन - 600 व्यक्ति)</option>
+            <option value="उदयपुर समाज सेवा सदन — पारिवारिक अतिथि कक्ष (4 कक्ष)">उदयपुर समाज सेवा सदन — पारिवारिक अतिथि कक्ष (4 कक्ष)</option>
+            <option value="केंद्रीय महासमिति सम्मेलन कक्ष (ब्रह्मपुरी)">केंद्रीय महासमिति सम्मेलन कक्ष (ब्रह्मपुरी - 80 व्यक्ति)</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block font-bold text-brand-greenDark mb-1">आरक्षण दिनांक:*</label>
+            <input type="date" id="samajBookingDateInput" value="2026-12-18" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required />
+          </div>
+          <div>
+            <label class="block font-bold text-brand-greenDark mb-1">समय स्लॉट:*</label>
+            <select id="samajBookingSlotSelect" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs">
+              <option value="पूर्ण दिवस (Full Day)">पूर्ण दिवस (Full Day)</option>
+              <option value="प्रातः सत्र (8 AM - 2 PM)">प्रातः सत्र (8 AM - 2 PM)</option>
+              <option value="सायं सत्र (4 PM - 11 PM)">सायं सत्र (4 PM - 11 PM)</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">प्रयोजन (Purpose):*</label>
+          <input type="text" id="samajBookingPurposeInput" placeholder="उदा. 32 गाँव युवा सम्मेलन / पारिवारिक मांगलिक उत्सव" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required />
+        </div>
+        <div class="p-2.5 bg-amber-50 rounded-xl border border-amber-200 text-[10px] text-amber-900 leading-snug">
+          ℹ️ <strong>नियम:</strong> केंद्रीय सुविधा आरक्षण महासमिति सचिवालय द्वारा अनुमोदित किया जाता है। संबंधित शुल्क विवरण लेखा-जोखा मॉड्यूल से संबद्ध रहेगा।
+        </div>
+        <div class="pt-2 flex justify-end gap-2 border-t border-brand-borderSand">
+          <button type="button" onclick="document.getElementById('modalSamajResourceBooking').classList.add('hidden')" class="px-3 py-1.5 bg-white border rounded-lg">रद्द करें</button>
+          <button type="submit" class="px-4 py-1.5 bg-brand-green text-white font-bold rounded-lg hover:bg-brand-greenDark">आरक्षण आवेदन भेजें ➔</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: SUBMIT SAMAJ IDEA / SUGGESTION -->
+  <div id="modalSubmitSamajIdea" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-brand-ivory max-w-md w-full rounded-2xl shadow-2xl border-2 border-brand-gold overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="bg-brand-green text-brand-ivory p-3.5 flex items-center justify-between border-b border-brand-gold/40">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">💡</span>
+          <div>
+            <h3 class="font-bold text-sm sm:text-base font-heritage">समाज विकास हेतु विचार / सुझाव</h3>
+            <p class="text-[10px] text-brand-goldLight">Submit Community Idea to All 32 Villages</p>
+          </div>
+        </div>
+        <button onclick="document.getElementById('modalSubmitSamajIdea').classList.add('hidden')" class="w-7 h-7 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold text-xs">✕</button>
+      </div>
+
+      <form class="p-4 space-y-3 text-xs" onsubmit="event.preventDefault();handleSubmitSamajIdea();">
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">श्रेणी (Category):*</label>
+          <select id="samajIdeaCategorySelect" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs">
+            <option value="शिक्षा व छात्रवृत्ति (Education)">शिक्षा व छात्रवृत्ति (Education)</option>
+            <option value="छात्रावास व अवसंरचना (Infrastructure)">छात्रावास व अवसंरचना (Infrastructure)</option>
+            <option value="युवा व रोज़गार (Youth & Jobs)">युवा व रोज़गार (Youth & Jobs)</option>
+            <option value="संस्कृति व पर्व (Culture & Rituals)">संस्कृति व पर्व (Culture & Rituals)</option>
+            <option value="अंतर-ग्राम समन्वय (Inter-Village)">अंतर-ग्राम समन्वय (Inter-Village)</option>
+            <option value="डिजिटल विकास (Digital Samaj)">डिजिटल विकास (Digital Samaj)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">सुझाव शीर्षक:*</label>
+          <input type="text" id="samajIdeaTitleInput" placeholder="उदा. 32 गाँवों के मेधावी छात्रों हेतु केंद्रीय छात्रवृत्ति कोष विस्तार" class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required />
+        </div>
+        <div>
+          <label class="block font-bold text-brand-greenDark mb-1">विस्तृत विवरण व संभावित लाभ:*</label>
+          <textarea id="samajIdeaDescInput" rows="3" placeholder="इस विचार से समग्र 32 गाँवों के समाज बंधुओं को क्या लाभ होगा..." class="w-full bg-white border border-brand-borderSand rounded-lg p-2 text-xs" required></textarea>
+        </div>
+        <div class="pt-2 flex justify-end gap-2 border-t border-brand-borderSand">
+          <button type="button" onclick="document.getElementById('modalSubmitSamajIdea').classList.add('hidden')" class="px-3 py-1.5 bg-white border rounded-lg">रद्द करें</button>
+          <button type="submit" class="px-4 py-1.5 bg-brand-green text-white font-bold rounded-lg hover:bg-brand-greenDark">सुझाव प्रेषित करें ➔</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Master 32-Village Registry
+    const official32Villages = [
+      { no: 1, name: 'Tokar', nameHi: 'टोकर', prefix: 'TKR' },
+      { no: 2, name: 'Pandyawada', nameHi: 'पांड्यावाड़ा', prefix: 'PDW' },
+      { no: 3, name: 'Bhagor', nameHi: 'भागोर', prefix: 'BGR' },
+      { no: 4, name: 'Pagara', nameHi: 'पगारा', prefix: 'PGR' },
+      { no: 5, name: 'Bamanwada', nameHi: 'बामनवाड़ा', prefix: 'BMW' },
+      { no: 6, name: 'Kunda', nameHi: 'कुंडा', prefix: 'KND' },
+      { no: 7, name: 'Semari', nameHi: 'सेमरी', prefix: 'SMR' },
+      { no: 8, name: 'Brahmpuri', nameHi: 'ब्रह्मपुरी', prefix: 'BRP' },
+      { no: 9, name: 'Akdaliya', nameHi: 'अकडालिया', prefix: 'AKD' },
+      { no: 10, name: 'Sagtada', nameHi: 'सागताड़ा', prefix: 'SGT' },
+      { no: 11, name: 'Seriya', nameHi: 'सेरिया', prefix: 'SRY' },
+      { no: 12, name: 'Toda', nameHi: 'तोड़ा', prefix: 'TDA' },
+      { no: 13, name: 'Khodav', nameHi: 'खोदाव', prefix: 'KDV' },
+      { no: 14, name: 'Salaiya', nameHi: 'सलैया', prefix: 'SLY' },
+      { no: 15, name: 'Wadagam', nameHi: 'वाडागाम', prefix: 'WDG' },
+      { no: 16, name: 'Salada', nameHi: 'सलाड़ा', prefix: 'SLD' },
+      { no: 17, name: 'Behuti', nameHi: 'बेहूटी', prefix: 'BHT' },
+      { no: 18, name: 'Malada', nameHi: 'मालाड़ा', prefix: 'MLD' },
+      { no: 19, name: 'Rathoda', nameHi: 'राठौड़ा', prefix: 'RTD' },
+      { no: 20, name: 'Badawali', nameHi: 'बड़ावली', prefix: 'BDW' },
+      { no: 21, name: 'Bhimpore', nameHi: 'भीमपुर', prefix: 'BMP' },
+      { no: 22, name: 'Vassi', nameHi: 'वस्सी', prefix: 'VSI' },
+      { no: 23, name: 'Naval Shyam', nameHi: 'नवल श्याम', prefix: 'NVS' },
+      { no: 24, name: 'Kapurawata Ka Wada', nameHi: 'कपूरावता का वाड़ा', prefix: 'KPW' },
+      { no: 25, name: 'Thana', nameHi: 'थाना', prefix: 'THN' },
+      { no: 26, name: 'Baroda', nameHi: 'बड़ौदा', prefix: 'BRD' },
+      { no: 27, name: 'Joshiwada', nameHi: 'जोशीवाड़ा', prefix: 'JSW' },
+      { no: 28, name: 'Odvadiya', nameHi: 'ओड़वाड़िया', prefix: 'ODV' },
+      { no: 29, name: 'Punali', nameHi: 'पुनाली', prefix: 'PNL' },
+      { no: 30, name: 'Dhawadi', nameHi: 'धावड़ी', prefix: 'DHW' },
+      { no: 31, name: 'Gol', nameHi: 'गोल', prefix: 'GOL' },
+      { no: 32, name: 'Jetana', nameHi: 'जेताना', prefix: 'JTN' }
+    ];
+
+    const state = {
+      device: 'iphone',
+      role: 'member', // 'member', 'villageAdmin', 'superAdmin'
+      subSection: 'main',
+      filterMeetingStatus: 'ALL',
+      selectedVillageDetail: 'TKR'
+    };
+
+    // Central Samaj Data Matrix across all 32 villages
+    const samajData = {
+      totalVillages: 32,
+      totalRegisteredMembers: 4820,
+      activeInitiativesCount: 5,
+      activeDecisionsCount: 14,
+
+      // 1. Samaj Meetings (Online Google Meet / Offline / Hybrid)
+      meetings: [
+        {
+          id: 'MTG-SMJ-01',
+          title: '32 गाँव संघ वार्षिक केंद्रीय महासमिति अधिवेशन (AGM 2026)',
+          type: 'HYBRID',
+          status: 'SCHEDULED',
+          date: '2026-11-22',
+          dateDisplay: 'रविवार, 22 नवंबर 2026',
+          time: 'प्रातः 10:30 बजे (10:30 AM)',
+          duration: '3 घंटे',
+          organizer: 'केंद्रीय महासमिति अध्यक्ष एवं सचिव मंडल',
+          meetUrl: 'https://meet.google.com/shreegoud-32-mahasabha',
+          venue: 'केंद्रीय श्री गौड़ भवन, ब्रह्मपुरी (BRP)',
+          mapsUrl: 'https://maps.google.com/?q=Brahmpuri+ShreeGoud+Bhawan',
+          agenda: '1. ₹42.85 लाख वार्षिक सीए ऑडिट रिपोर्ट प्रस्तुति एवं अनुमोदन।\n2. उदयपुर छात्रावास निर्माण कार्य प्रगति एवं चरण-2 निविदा।\n3. 32 गाँव मेधावी छात्र प्रोत्साहन छात्रवृत्ति वितरण नियमावली।\n4. अंतर-ग्राम युवा खेल महोत्सव 2027 की रूपरेखा।',
+          rsvps: { online: 240, inPerson: 380, total: 620 }
+        },
+        {
+          id: 'MTG-SMJ-02',
+          title: '32 गाँव ग्राम व्यवस्थापक समन्वय परिषद (ऑनलाइन)',
+          type: 'ONLINE',
+          status: 'LIVE',
+          date: '2026-10-28',
+          dateDisplay: 'आज, 28 अक्टूबर 2026',
+          time: 'रात्रि 8:30 बजे (Live Now)',
+          duration: '60 मिनट',
+          organizer: 'केंद्रीय समन्वय सेल',
+          meetUrl: 'https://meet.google.com/live-32gaon-coordination',
+          venue: null,
+          mapsUrl: null,
+          agenda: 'सभी 32 गाँवों में नवीन सदस्य सत्यापन प्रगति, लिंग-आधारित व्यवस्थापक डेस्क समीक्षा एवं डिजिटल ग्राम सभा संचालन परामर्श।',
+          rsvps: { online: 58, inPerson: 0, total: 58 }
+        },
+        {
+          id: 'MTG-SMJ-03',
+          title: 'उदयपुर छात्रावास निर्माण समिति विशेष बैठक',
+          type: 'OFFLINE',
+          status: 'COMPLETED',
+          date: '2026-08-15',
+          dateDisplay: '15 अगस्त 2026',
+          time: 'दोपहर 2:00 बजे',
+          duration: '90 मिनट',
+          organizer: 'छात्रावास निर्माण उप-समिति',
+          meetUrl: null,
+          venue: 'प्रतापनगर छात्रावास निर्माण स्थल, उदयपुर',
+          mapsUrl: 'https://maps.google.com/?q=Pratapnagar+Udaipur',
+          agenda: 'नींव खुदाई एवं स्तंभ निर्माण कार्य का भौतिक सत्यापन। ठेकेदार कार्य प्रगति रिपोर्ट की स्वीकृति।',
+          rsvps: { online: 0, inPerson: 42, total: 42 },
+          mom: {
+            summary: 'प्रथम चरण कार्य समयसीमा में पूर्ण। द्वितीय चरण के लिए ₹15 लाख के व्यय को संस्तुति दी गई।',
+            attendees: 42,
+            actionItem: 'लेखा-जोखा पोर्टल पर व्यय वाउचर दर्ज करना (पूर्ण)'
+          }
+        }
+      ],
+
+      // 2. Samaj Polls & Voting (Opinion Polls vs Formal Community Decisions)
+      polls: [
+        {
+          id: 'POLL-SMJ-01',
+          type: 'FORMAL',
+          question: 'क्या उदयपुर समाज छात्रावास के भूतल पर 100 व्यक्तियों की क्षमता का विप्र वाचनालय व ई-लाइब्रेरी सम्मिलित किया जाए?',
+          description: 'प्रस्तावित अतिरिक्त लागत ₹6.5 लाख। इस प्रस्ताव पर समस्त 32 गाँवों के सत्यापित सदस्यों का 1-सदस्य 1-मत नियम लागू है।',
+          deadline: '2026-11-30',
+          isSecret: true,
+          votesCast: 1420,
+          totalEligibleVoters: 4820,
+          options: [
+            { label: 'हाँ, पूर्ण समर्थन (Approve)', count: 1260 },
+            { label: 'नहीं, केवल आवासीय कक्ष रखे जाएं (Reject)', count: 160 }
+          ]
+        },
+        {
+          id: 'POLL-SMJ-02',
+          type: 'OPINION',
+          question: 'आगामी 32 गाँव समग्र खेलकूद एवं सांस्कृतिक महोत्सव 2027 किस अंचल में आयोजित होना चाहिए?',
+          description: 'युवा प्रकोष्ठ द्वारा प्रस्तावित विभिन्न अंचलों के मध्य जनमत परामर्श।',
+          deadline: '2026-11-20',
+          isSecret: false,
+          votesCast: 890,
+          totalEligibleVoters: 4820,
+          options: [
+            { label: 'उज्जैन / इंदौर अंचल', count: 480 },
+            { label: 'रतलाम / जावरा अंचल', count: 280 },
+            { label: 'मंदसौर / नीमच अंचल', count: 130 }
+          ]
+        }
+      ],
+
+      // 3. Samaj Discussion Forum
+      discussions: [
+        {
+          id: 'DISC-SMJ-01',
+          category: 'शिक्षा व छात्रवृत्ति (Education)',
+          title: '32 गाँवों के उच्च तकनीकी व चिकित्सा शिक्षा छात्रों हेतु कॉर्पोरेट मेंटरशिप नेटवर्क',
+          author: 'अमित व्यास (सॉफ्टवेयर इंजीनियर • टोकर)',
+          timeAgo: '2 दिन पूर्व',
+          content: 'बेंगलुरु, पुणे, इंदौर व विदेश में कार्यरत हमारे समाज के वरिष्ठ प्रोफेशनल्स द्वारा कॉलेज विद्यार्थियों को निःशुल्क साक्षात्कार तैयारी व रेफरल देने हेतु एक डिजिटल पूल बनाया जाए।',
+          likes: 64,
+          repliesCount: 14
+        },
+        {
+          id: 'DISC-SMJ-02',
+          category: 'संस्कृति व परंपरा (Culture)',
+          title: '32 गाँव पावन वंशावली (Living Family Tree) के शत-प्रतिशत डिजिटलीकरण की प्रगति',
+          author: 'पं. जगदीशजी व्यास (टोकर)',
+          timeAgo: '4 दिन पूर्व',
+          content: 'प्रत्येक गाँव में वरिष्ठ वृद्धजनों की स्मृति के आधार पर 5 पीढ़ियों की वंशावली संकलन कार्य को गति दी जाए ताकि हमारी सांस्कृतिक जड़ें सुरक्षित रहें।',
+          likes: 52,
+          repliesCount: 9
+        }
+      ],
+
+      // 4. Samaj Decision Tracker
+      decisions: [
+        {
+          id: 'DEC-SMJ-01',
+          title: 'उदयपुर 50 कक्षीय समाज छात्रावास निर्माण परियोजना स्वीकृति',
+          source: 'महासमिति साधारण सभा प्रस्ताव #2026/04',
+          dateApproved: '2026-04-01',
+          responsible: 'छात्रावास निर्माण समिति (संयोजक: केंद्रीय अध्यक्ष)',
+          targetDate: '2026-12-31',
+          status: 'IN_PROGRESS',
+          progressPct: 62,
+          updates: 'नींव व प्रथम तल कॉलम निर्माण पूर्ण। 32 गाँवों से ₹34.80 लाख का सत्यापित संकलन प्राप्त हुआ है।'
+        },
+        {
+          id: 'DEC-SMJ-02',
+          title: 'आपातकालीन 1-टच SOS एवं चिकित्सा सहायता नियमावली',
+          source: 'केंद्रीय कार्यकारिणी संकल्प #2026/08',
+          dateApproved: '2026-05-15',
+          responsible: 'केंद्रीय रक्षा एवं कल्याण प्रकोष्ठ',
+          targetDate: '2026-06-30',
+          status: 'COMPLETED',
+          progressPct: 100,
+          updates: 'ऐप में 1-क्लिक SOS सक्रिय। 32 गाँवों में स्वयंसेवक हेल्पडेस्क का गठन पूर्ण।'
+        }
+      ],
+
+      // 5. Samaj Development Projects (Linked to Lekha Jokha)
+      projects: [
+        {
+          id: 'PRJ-SMJ-01',
+          name: 'उदयपुर श्री गौड़ समाज छात्रावास एवं सेवा सदन निर्माण प्रकल्प',
+          purpose: 'समाज के उच्च अध्ययनरत छात्रों एवं उपचार हेतु आने वाले परिवारों के लिए 50 कक्षीय सर्वसुविधायुक्त छात्रावास निर्माण।',
+          stage: 'द्वितीय तल कॉलम एवं छत ढलाई (Stage 3/5)',
+          progressPct: 62,
+          committee: 'केंद्रीय निर्माण समिति',
+          startDate: '2026-04-01',
+          targetDate: '2026-12-31',
+          lekhaJokhaInitId: 'INIT-SAMAJ-01',
+          milestones: [
+            { title: 'भूखंड सीमांकन, वास्तु पूजन एवं नींव खुदाई', completed: true },
+            { title: 'भूतल एवं प्रथम तल आरसीसी संरचना निर्माण', completed: true },
+            { title: 'द्वितीय तल ढलाई एवं आंतरिक ईंट चिनाई', completed: false },
+            { title: 'विद्युत, जल-आपूर्ति एवं सेनेटरी अधिष्ठापन', completed: false },
+            { title: 'रंगाई-पुताई, फर्नीचर एवं अंतिम लोकार्पण', completed: false }
+          ]
+        }
+      ],
+
+      // 6. Samaj Heritage & Governance
+      heritage: {
+        originText: 'श्री गौड़ ब्राह्मण समाज मालवा, निमाड़ एवं वागड़ अंचल में 32 ऐतिहासिक गाँवों का पावन सामाजिक एवं आध्यात्मिक महासंघ है। वेदपाठी विप्र परंपरा, न्याय, शिक्षा एवं राष्ट्र सेवा इस समाज का मूल आधार रही है।',
+        governanceStructure: 'केंद्रीय महासमिति सर्वोच्च नीति-निर्धारक निकाय है, जिसमें प्रत्येक 32 गाँवों के अधिकृत ग्राम व्यवस्थापक एवं निर्वाचित प्रतिनिधि सम्मिलित होते हैं।',
+        traditions: [
+          { title: 'पावन परशुराम जयंती एवं शोभायात्रा', desc: 'वैशाख शुक्ल तृतीया पर 32 गाँवों में भव्य धर्म ध्वजा यात्रा एवं महाआरती।' },
+          { title: 'वार्षिक स्नेह मिलन व मेधावी सम्मान', desc: 'समाज के प्रतिभावान विद्यार्थियों एवं वरिष्ठ समाजसेवियों का केंद्रीय अलंकरण।' }
+        ]
+      },
+
+      // 7. Samaj Resource Booking
+      resources: [
+        {
+          id: 'SRES-01',
+          name: 'केंद्रीय श्री गौड़ भवन — मुख्य सभागार (उज्जैन)',
+          capacity: '600 व्यक्ति',
+          amenities: 'केंद्रीय एसी, विशाल मंच, ध्वनि संयंत्र, भोजनशाला, 10 सुसज्जित कक्ष',
+          location: 'उज्जैन'
+        },
+        {
+          id: 'SRES-02',
+          name: 'उदयपुर समाज सेवा सदन — पारिवारिक अतिथि कक्ष (4 कक्ष)',
+          capacity: 'पारिवारिक ठहराव',
+          amenities: 'वातानुकूलित, अटैच लेट-बाथ, लिफ्ट सुविधा, चिकित्सालय निकटता',
+          location: 'प्रतापनगर, उदयपुर'
+        }
+      ],
+      bookings: [
+        {
+          id: 'SBKG-101',
+          resource: 'केंद्रीय श्री गौड़ भवन — मुख्य सभागार (उज्जैन)',
+          applicant: 'पं. रमेशजी व्यास (टोकर - TKR00001)',
+          date: '2026-12-18',
+          slot: 'पूर्ण दिवस (Full Day)',
+          purpose: '32 गाँव विप्र युवा सम्मेलन',
+          status: 'APPROVED'
+        }
+      ],
+
+      // 8. Samaj Ideas & Suggestions
+      ideas: [
+        {
+          id: 'SIDEA-01',
+          title: '32 गाँवों के प्रतिभावान छात्रों हेतु केंद्रीय उच्च शिक्षा छात्रवृत्ति कोष विस्तार',
+          category: 'शिक्षा व छात्रवृत्ति (Education)',
+          proposer: 'सुश्री प्रिया व्यास (टोकर)',
+          desc: 'आईआईटी, आईआईएम व नीट चयनित निर्धन मेधावी विद्यार्थियों के लिए समाज के दानदाताओं द्वारा प्रतिवर्ष ₹10 लाख का आवर्ती छात्रवृत्ति फंड प्रारंभ किया जाए।',
+          endorsements: 142,
+          status: 'ACCEPTED_FOR_AGENDA'
+        }
+      ],
+
+      // Additional Module: Inter-Village Coordination
+      villageParticipation: [
+        { prefix: 'TKR', name: 'टोकर', compliance: '100%', meetingsAttended: 12, openIssues: 1, vAdmins: '6 (3M + 3F)' },
+        { prefix: 'PDW', name: 'पांड्यावाड़ा', compliance: '95%', meetingsAttended: 11, openIssues: 0, vAdmins: '6 (3M + 3F)' },
+        { prefix: 'BGR', name: 'भागोर', compliance: '92%', meetingsAttended: 11, openIssues: 2, vAdmins: '6 (3M + 3F)' },
+        { prefix: 'BMW', name: 'बामनवाड़ा', compliance: '98%', meetingsAttended: 12, openIssues: 1, vAdmins: '6 (3M + 3F)' },
+        { prefix: 'KND', name: 'कुंडा', compliance: '88%', meetingsAttended: 10, openIssues: 0, vAdmins: '6 (3M + 3F)' },
+        { prefix: 'BRP', name: 'ब्रह्मपुरी', compliance: '100%', meetingsAttended: 12, openIssues: 1, vAdmins: '6 (3M + 3F)' }
+      ],
+
+      // Additional Module: Committees
+      committees: [
+        { name: 'केंद्रीय छात्रावास निर्माण समिति', convener: 'पं. शांतिलालजी व्यास', membersCount: 11, scope: 'उदयपुर निर्माण परियोजना प्रबंधन' },
+        { name: 'शिक्षा एवं मेधावी छात्रवृत्ति सेल', convener: 'पं. दीपकजी शर्मा', membersCount: 9, scope: 'वार्षिक छात्रवृत्ति व मार्गदर्शन' },
+        { name: 'संस्कृति एवं धार्मिक उत्सव परिषद', convener: 'पं. जगदीशजी व्यास', membersCount: 15, scope: 'पंचांग, पर्व व कुल परंपरा' },
+        { name: 'डिजिटल तकनीक व डेटाबेस प्रकोष्ठ', convener: 'अमित व्यास (इंदौर)', membersCount: 7, scope: 'ऐप संधारण, गोपनीयता व आईटी' }
+      ]
+    };
+
+    function showToast(title, desc = '', type = 'info') {
+      const c = document.getElementById('toastContainer');
+      if (!c) return;
+      const t = document.createElement('div');
+      t.className = 'pointer-events-auto bg-brand-greenDark text-white p-3 rounded-xl shadow-xl border border-brand-gold flex items-start gap-2.5 max-w-xs transition-all text-xs z-50';
+      t.innerHTML = `<span class="text-base">${type === 'success' ? '✅' : 'ℹ️'}</span><div><div class="font-bold text-brand-goldLight">${title}</div><div class="text-gray-300 text-[11px]">${desc}</div></div>`;
+      c.appendChild(t);
+      setTimeout(() => t.remove(), 3200);
+    }
+
+    function toggleSamajMeetingForm(val) {
+      const mW = document.getElementById('wrapperSamajMeetField');
+      const vW = document.getElementById('wrapperSamajVenueField');
+      if (val === 'ONLINE') {
+        mW.classList.remove('hidden'); vW.classList.add('hidden');
+      } else if (val === 'OFFLINE') {
+        mW.classList.add('hidden'); vW.classList.remove('hidden');
+      } else {
+        mW.classList.remove('hidden'); vW.classList.remove('hidden');
+      }
+    }
+
+    function handleCreateSamajMeetingSubmit() {
+      const title = document.getElementById('samajMeetingTitleInput').value;
+      const type = document.getElementById('samajMeetingTypeSelect').value;
+      const date = document.getElementById('samajMeetingDateInput').value;
+      const time = document.getElementById('samajMeetingTimeInput').value;
+      const meetUrl = document.getElementById('samajMeetingUrlInput').value;
+      const venue = document.getElementById('samajMeetingVenueInput').value || 'केंद्रीय गौड़ भवन';
+      const agenda = document.getElementById('samajMeetingAgendaInput').value;
+
+      samajData.meetings.unshift({
+        id: `MTG-SMJ-${Date.now().toString().slice(-4)}`,
+        title: title,
+        type: type,
+        status: 'SCHEDULED',
+        date: date,
+        dateDisplay: date,
+        time: time,
+        duration: '90 मिनट',
+        organizer: 'केंद्रीय महासमिति सचिवालय',
+        meetUrl: (type === 'OFFLINE') ? null : meetUrl,
+        venue: (type === 'ONLINE') ? null : venue,
+        mapsUrl: 'https://maps.google.com/?q=ShreeGoud+Bhawan',
+        agenda: agenda,
+        rsvps: { online: 0, inPerson: 0, total: 0 }
+      });
+
+      document.getElementById('modalScheduleSamajMeeting').classList.add('hidden');
+      showToast('बैठक अधिसूचित!', '32 गाँव समाज सभा बैठक सफलता पूर्वक अधिसूचित की गई।', 'success');
+      renderSamajApp();
+    }
+
+    function handleCreateSamajPollSubmit() {
+      const q = document.getElementById('samajPollModalQuestion').value;
+      const type = document.getElementById('samajPollModalType').value;
+      const opts = document.getElementById('samajPollModalOptions').value.split(';').map(s => ({ label: s.trim(), count: 0 }));
+      const dl = document.getElementById('samajPollModalDeadline').value;
+      const sc = document.getElementById('samajPollModalSecret').value === 'true';
+
+      samajData.polls.unshift({
+        id: `POLL-SMJ-${Date.now().toString().slice(-4)}`,
+        type: type,
+        question: q,
+        description: 'महासमिति द्वारा समस्त 32 गाँवों हेतु प्रस्तावित जनमत',
+        deadline: dl,
+        isSecret: sc,
+        votesCast: 0,
+        totalEligibleVoters: 4820,
+        options: opts
+      });
+
+      document.getElementById('modalCreateSamajPoll').classList.add('hidden');
+      showToast('मतदान प्रारंभ!', 'नया समाज मतदान समस्त 32 गाँवों में प्रारंभ हुआ।', 'success');
+      renderSamajApp();
+    }
+
+    function handleSamajBookingSubmit() {
+      const res = document.getElementById('samajBookingResourceSelect').value;
+      const dt = document.getElementById('samajBookingDateInput').value;
+      const slot = document.getElementById('samajBookingSlotSelect').value;
+      const pur = document.getElementById('samajBookingPurposeInput').value;
+
+      samajData.bookings.unshift({
+        id: `SBKG-${Date.now().toString().slice(-4)}`,
+        resource: res,
+        applicant: 'पं. रमेशजी व्यास (टोकर - TKR00001)',
+        date: dt,
+        slot: slot,
+        purpose: pur,
+        status: 'PENDING'
+      });
+
+      document.getElementById('modalSamajResourceBooking').classList.add('hidden');
+      showToast('आवेदन प्रेषित!', `${res} हेतु आरक्षण आवेदन महासमिति सचिवालय को प्रेषित हुआ।`, 'success');
+      renderSamajApp();
+    }
+
+    function handleSubmitSamajIdea() {
+      const cat = document.getElementById('samajIdeaCategorySelect').value;
+      const t = document.getElementById('samajIdeaTitleInput').value;
+      const d = document.getElementById('samajIdeaDescInput').value;
+
+      samajData.ideas.unshift({
+        id: `SIDEA-${Date.now().toString().slice(-4)}`,
+        title: t,
+        category: cat,
+        proposer: 'पं. रमेशजी व्यास (टोकर)',
+        desc: d,
+        endorsements: 1,
+        status: 'SUBMITTED'
+      });
+
+      document.getElementById('modalSubmitSamajIdea').classList.add('hidden');
+      showToast('सुझाव प्रेषित!', 'आपका विचार समाज सुझाव मंच पर प्रकाशित हुआ।', 'success');
+      renderSamajApp();
+    }
+
+    function castSamajVote(pollIdx, optIdx) {
+      const p = samajData.polls[pollIdx];
+      if (p) {
+        p.options[optIdx].count++;
+        p.votesCast++;
+        showToast('मतदान संपन्न!', `आपका मत "${p.options[optIdx].label}" हेतु दर्ज हुआ।`, 'success');
+        renderSamajApp();
+      }
+    }
+
+    function endorseSamajIdea(idx) {
+      if (samajData.ideas[idx]) {
+        samajData.ideas[idx].endorsements++;
+        showToast('समर्थन दर्ज!', 'आपने इस समाज सुझाव का समर्थन किया।', 'success');
+        renderSamajApp();
+      }
+    }
+
+    // MAIN SAMAJ PORTAL DISPATCHER
+    function renderSamajApp() {
+      const root = document.getElementById('mySamajAppRoot');
+      const sub = state.subSection;
+      const isSuperAdmin = state.role === 'superAdmin';
+      const isVillageAdmin = state.role === 'villageAdmin';
+
+      // 1. MEETINGS VIEW
+      if (sub === 'meetings') {
+        let list = samajData.meetings;
+        if (state.filterMeetingStatus !== 'ALL') {
+          list = list.filter(m => m.status === state.filterMeetingStatus);
+        }
+
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+                <h3 class="font-bold text-sm font-heritage">1. समाज सभा एवं बैठकें (Samaj Meetings)</h3>
+              </div>
+              ${isSuperAdmin ? `
+                <button onclick="document.getElementById('modalScheduleSamajMeeting').classList.remove('hidden')" class="px-2.5 py-1 bg-brand-saffron text-white rounded-lg font-bold">➕ बैठक रखें</button>
+              ` : ''}
+            </div>
+
+            <!-- Filter Status Strip -->
+            <div class="p-2.5 bg-white border-b border-brand-borderSand flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+              <span class="text-[10px] text-gray-400 font-bold">स्थिति:</span>
+              <button class="px-2 py-0.5 rounded text-[10px] ${state.filterMeetingStatus === 'ALL' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-700'}" onclick="state.filterMeetingStatus='ALL';renderSamajApp()">सभी (${samajData.meetings.length})</button>
+              <button class="px-2 py-0.5 rounded text-[10px] ${state.filterMeetingStatus === 'SCHEDULED' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-700'}" onclick="state.filterMeetingStatus='SCHEDULED';renderSamajApp()">आगामी</button>
+              <button class="px-2 py-0.5 rounded text-[10px] ${state.filterMeetingStatus === 'LIVE' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-700'}" onclick="state.filterMeetingStatus='LIVE';renderSamajApp()">लाइव</button>
+              <button class="px-2 py-0.5 rounded text-[10px] ${state.filterMeetingStatus === 'COMPLETED' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-700'}" onclick="state.filterMeetingStatus='COMPLETED';renderSamajApp()">सम्पन्न</button>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              ${list.map(m => `
+                <div class="bg-white p-3.5 rounded-2xl border border-brand-borderSand shadow-sm space-y-2">
+                  <div class="flex justify-between items-start">
+                    <div>
+                      <span class="text-[9px] font-bold px-2 py-0.5 rounded-full ${m.type === 'ONLINE' ? 'bg-blue-100 text-blue-900 border border-blue-200' : m.type === 'OFFLINE' ? 'bg-amber-100 text-amber-900 border border-amber-200' : 'bg-purple-100 text-purple-900 border border-purple-200'}">${m.type}</span>
+                      <h4 class="font-bold text-sm text-brand-greenDark mt-1">${m.title}</h4>
+                      <p class="text-[10px] text-gray-500">${m.dateDisplay} • ${m.time} (${m.duration})</p>
+                    </div>
+                    <span class="text-[9px] font-bold px-2 py-0.5 rounded ${m.status === 'LIVE' ? 'bg-red-500 text-white animate-pulse' : 'bg-gray-100 text-gray-700'}">${m.status}</span>
+                  </div>
+
+                  <div class="p-2 bg-brand-ivory rounded-xl text-[11px] whitespace-pre-line text-gray-700 font-sans leading-relaxed">${m.agenda}</div>
+
+                  ${m.meetUrl ? `
+                    <div class="flex gap-2 pt-1">
+                      <a href="${m.meetUrl}" target="_blank" class="flex-1 py-2 bg-brand-green text-white font-bold rounded-lg text-center shadow-sm hover:bg-brand-greenDark">गूगल मीट में जुड़ें 🎥</a>
+                      <button onclick="navigator.clipboard.writeText('${m.meetUrl}');showToast('कॉपी पूर्ण', 'गूगल मीट लिंक क्लिपबोर्ड पर कॉपी हुआ', 'success')" class="px-3 py-2 border rounded-lg text-gray-600 font-bold bg-white">कॉपी 📋</button>
+                    </div>
+                  ` : ''}
+
+                  ${m.venue ? `
+                    <div class="text-[11px] text-gray-600 flex items-center justify-between pt-1 border-t">
+                      <span>📍 केंद्रीय स्थल: <strong>${m.venue}</strong></span>
+                      ${m.mapsUrl ? `<a href="${m.mapsUrl}" target="_blank" class="text-blue-600 font-bold hover:underline">मैप देखें ↗</a>` : ''}
+                    </div>
+                  ` : ''}
+
+                  <div class="flex justify-between items-center text-[10px] text-gray-500 pt-1 border-t">
+                    <span>सहभागिता: <strong>${m.rsvps.total} विप्र बंधु पंजीकृत</strong></span>
+                    <button class="text-brand-saffron font-bold hover:underline" onclick="showToast('RSVP दर्ज', 'आपकी उपस्थिति समाज सभा में दर्ज हुई', 'success')">उपस्थिति दर्ज करें (RSVP) ➔</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 2. POLLS VIEW
+      if (sub === 'polls') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+                <h3 class="font-bold text-sm font-heritage">2. समाज मतदान एवं जनमत (Polls & Voting)</h3>
+              </div>
+              ${isSuperAdmin ? `
+                <button onclick="document.getElementById('modalCreateSamajPoll').classList.remove('hidden')" class="px-2.5 py-1 bg-brand-saffron text-white rounded-lg font-bold">➕ नया मतदान</button>
+              ` : ''}
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              ${samajData.polls.map((p, pIdx) => `
+                <div class="bg-white p-3.5 rounded-2xl border border-brand-borderSand shadow-sm space-y-2.5">
+                  <div class="flex justify-between items-start">
+                    <span class="text-[9px] font-bold px-2 py-0.5 rounded-full ${p.type === 'FORMAL' ? 'bg-purple-100 text-purple-900 border border-purple-200' : 'bg-blue-100 text-blue-900'}">
+                      ${p.type === 'FORMAL' ? '🗳️ औपचारिक समाज निर्णय मतदान' : '📊 जनमत सर्वेक्षण (32 गाँव)'}
+                    </span>
+                    <span class="text-[10px] text-gray-500">अंतिम तिथि: ${p.deadline}</span>
+                  </div>
+
+                  <h4 class="font-bold text-sm text-brand-greenDark">${p.question}</h4>
+                  <p class="text-[11px] text-gray-600">${p.description}</p>
+
+                  <div class="space-y-1.5 pt-1">
+                    ${p.options.map((opt, oIdx) => {
+                      const pct = p.votesCast > 0 ? Math.round((opt.count / p.votesCast) * 100) : 0;
+                      return `
+                        <div class="p-2.5 rounded-xl border border-brand-borderSand flex items-center justify-between cursor-pointer hover:bg-brand-ivory transition-all" onclick="castSamajVote(${pIdx}, ${oIdx})">
+                          <span class="font-medium text-gray-800">${opt.label}</span>
+                          <span class="font-bold font-mono text-brand-green text-xs">${opt.count} मत (${pct}%)</span>
+                        </div>
+                      `;
+                    }).join('')}
+                  </div>
+
+                  <div class="text-[10px] text-gray-500 pt-1 border-t flex justify-between">
+                    <span>कुल मत: <strong>${p.votesCast} / ${p.totalEligibleVoters} सदस्य</strong></span>
+                    <span>${p.isSecret ? '🔒 गोपनीय मतपत्र (Secret Ballot)' : 'पारदर्शी मत'}</span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 3. DISCUSSIONS VIEW
+      if (sub === 'discussions') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+                <h3 class="font-bold text-sm font-heritage">3. समाज चर्चा मंच (Discussion Forum)</h3>
+              </div>
+              <button onclick="showToast('चर्चा प्रस्ताव', '32 गाँव समाज चर्चा मंच खुला', 'info')" class="px-2.5 py-1 bg-brand-saffron text-white rounded-lg font-bold">➕ नया विषय</button>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              ${samajData.discussions.map(d => `
+                <div class="bg-white p-3.5 rounded-2xl border border-brand-borderSand shadow-sm space-y-2">
+                  <div class="flex justify-between items-center text-[10px] text-gray-500">
+                    <span class="font-bold text-brand-green bg-emerald-50 px-2 py-0.5 rounded">${d.category}</span>
+                    <span>${d.timeAgo}</span>
+                  </div>
+                  <h4 class="font-bold text-sm text-brand-greenDark">${d.title}</h4>
+                  <p class="text-[11px] text-gray-700 leading-relaxed">${d.content}</p>
+                  <div class="pt-2 border-t flex items-center justify-between text-xs text-gray-600">
+                    <span class="font-medium">प्रस्तावक: <strong>${d.author}</strong></span>
+                    <div class="flex items-center gap-2">
+                      <button class="flex items-center gap-1 hover:text-brand-saffron" onclick="d.likes++;showToast('समर्थन', 'आपने समर्थन दिया', 'success');renderSamajApp()">👍 ${d.likes}</button>
+                      <button class="flex items-center gap-1 hover:text-brand-green" onclick="showToast('उत्तर', 'उत्तर संवाद सक्रिय', 'info')">💬 ${d.repliesCount} उत्तर</button>
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 4. DECISIONS VIEW
+      if (sub === 'decisions') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+                <h3 class="font-bold text-sm font-heritage">4. समाज निर्णय ट्रैकर (Decision Tracker)</h3>
+              </div>
+              <span class="text-[10px] bg-brand-gold/20 text-brand-goldLight px-2 py-0.5 rounded">32 गाँव अधिकृत निर्णय</span>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              ${samajData.decisions.map(d => `
+                <div class="bg-white p-3.5 rounded-2xl border border-brand-borderSand shadow-sm space-y-2">
+                  <div class="flex justify-between items-start">
+                    <div>
+                      <span class="text-[9px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">${d.status}</span>
+                      <h4 class="font-bold text-sm text-brand-greenDark mt-1">${d.title}</h4>
+                      <p class="text-[10px] text-gray-500">स्रोत: ${d.source} • अनुमोदन तिथि: ${d.dateApproved}</p>
+                    </div>
+                    <span class="font-bold font-mono text-brand-saffron text-sm">${d.progressPct}%</span>
+                  </div>
+                  <div class="w-full bg-gray-200 h-2 rounded-full overflow-hidden">
+                    <div class="bg-brand-green h-full rounded-full" style="width: ${d.progressPct}%;"></div>
+                  </div>
+                  <div class="p-2 bg-brand-ivory rounded-xl text-[11px] text-gray-700">
+                    <strong>क्रियान्वयन स्थिति:</strong> ${d.updates}
+                  </div>
+                  <div class="text-[10px] text-gray-500 flex justify-between pt-1 border-t">
+                    <span>प्रभारी: <strong>${d.responsible}</strong></span>
+                    <span>लक्ष्य पूर्णता: ${d.targetDate}</span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 5. PROJECTS VIEW (With Lekha Jokha Cross-Link)
+      if (sub === 'projects') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+                <h3 class="font-bold text-sm font-heritage">5. समाज विकास परियोजनाएँ (Samaj Projects)</h3>
+              </div>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              ${samajData.projects.map(p => `
+                <div class="bg-white p-3.5 rounded-2xl border border-brand-borderSand shadow-sm space-y-2.5">
+                  <div class="flex justify-between items-start">
+                    <div>
+                      <span class="text-[9px] bg-emerald-100 text-emerald-900 font-bold px-2 py-0.5 rounded-full">${p.stage}</span>
+                      <h4 class="font-bold text-sm text-brand-greenDark mt-1">${p.name}</h4>
+                    </div>
+                    <span class="font-bold font-mono text-brand-saffron text-sm">${p.progressPct}%</span>
+                  </div>
+                  <p class="text-[11px] text-gray-600">${p.purpose}</p>
+
+                  <div class="space-y-1.5 bg-brand-ivory p-2.5 rounded-xl border border-brand-borderSand">
+                    <strong class="text-[10px] text-brand-greenDark block">प्रकल्प मील के पत्थर (Milestones):</strong>
+                    ${p.milestones.map(m => `
+                      <div class="flex items-center gap-1.5 text-[11px]">
+                        <span class="${m.completed ? 'text-emerald-600 font-bold' : 'text-gray-400'}">${m.completed ? '✓' : '○'}</span>
+                        <span class="${m.completed ? 'line-through text-gray-500' : 'text-gray-800'}">${m.title}</span>
+                      </div>
+                    `).join('')}
+                  </div>
+
+                  <div class="p-2.5 bg-amber-50 rounded-xl border border-amber-200 text-[10px] text-amber-900 flex items-center justify-between">
+                    <span>वित्तीय संकलन व व्यय का लेखा-जोखा:</span>
+                    <button class="px-3 py-1 bg-brand-green text-white font-bold rounded-lg text-xs hover:bg-brand-greenDark shadow-sm" onclick="showToast('लेखा-जोखा अंतरण', 'उदयपुर छात्रावास ऑडिट लेखा-जोखा (#INIT-SAMAJ-01) पर खोला जा रहा है...', 'info')">
+                      लेखा-जोखा देखें ➔
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 6. HERITAGE & 32 VILLAGES VIEW
+      if (sub === 'heritage') {
+        const selVillage = official32Villages.find(v => v.prefix === state.selectedVillageDetail) || official32Villages[0];
+
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex items-center gap-2">
+              <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+              <h3 class="font-bold text-sm font-heritage">6. समाज परिचय एवं 32 गाँव धरोहर</h3>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              <!-- Samaj History -->
+              <div class="bg-white p-3.5 rounded-2xl border space-y-2">
+                <h4 class="font-bold text-brand-greenDark text-sm">समाज का उद्भव एवं इतिहास (Samaj History)</h4>
+                <p class="text-[11px] text-gray-700 leading-relaxed">${samajData.heritage.originText}</p>
+                <div class="p-2 bg-brand-ivory rounded-xl text-[10px] text-gray-600">
+                  ${samajData.heritage.governanceStructure}
+                </div>
+              </div>
+
+              <!-- 32 Villages Explorer -->
+              <div class="bg-white p-3.5 rounded-2xl border space-y-2.5">
+                <div class="flex justify-between items-center border-b pb-1.5">
+                  <h4 class="font-bold text-brand-greenDark text-sm">समस्त 32 गाँव संघ (All 32 Villages Roster)</h4>
+                  <span class="text-[10px] text-brand-saffron font-bold">32 गाँव</span>
+                </div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 max-h-48 overflow-y-auto p-1 bg-brand-ivory rounded-xl border">
+                  ${official32Villages.map(v => `
+                    <button class="p-2 text-left rounded-lg border text-[11px] transition-all ${v.prefix === state.selectedVillageDetail ? 'bg-brand-green text-white font-bold' : 'bg-white hover:bg-gray-50'}" onclick="state.selectedVillageDetail='${v.prefix}';renderSamajApp()">
+                      <div class="truncate">${v.nameHi}</div>
+                      <div class="text-[9px] opacity-75 font-mono">${v.prefix} • गाँव #${v.no}</div>
+                    </button>
+                  `).join('')}
+                </div>
+
+                <div class="p-3 bg-brand-ivory rounded-xl border border-brand-borderSand space-y-1 text-[11px]">
+                  <strong class="text-brand-greenDark text-xs">${selVillage.nameHi} (${selVillage.name} — [${selVillage.prefix}]) का विवरण:</strong>
+                  <p class="text-gray-600 text-[10px]">32 गाँव महासंघ का अंग। इस ग्राम के स्थानीय प्रस्ताव व सभा संबंधी कार्य 'मेरा गाँव पोर्टल' से प्रबंधित होते हैं।</p>
+                </div>
+              </div>
+
+              <!-- Sacred Traditions -->
+              <div class="bg-white p-3.5 rounded-2xl border space-y-2">
+                <h4 class="font-bold text-brand-greenDark text-sm">सांस्कृतिक परंपराएं एवं महोत्सव</h4>
+                ${samajData.heritage.traditions.map(tr => `
+                  <div class="p-2.5 bg-brand-ivory rounded-xl border border-brand-borderSand">
+                    <strong class="text-xs text-brand-greenDark">${tr.title}</strong>
+                    <p class="text-[10px] text-gray-600 mt-0.5">${tr.desc}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 7. SAMAJ RESOURCE BOOKING VIEW
+      if (sub === 'bookings') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+                <h3 class="font-bold text-sm font-heritage">7. समाज सामुदायिक सुविधा आरक्षण</h3>
+              </div>
+              <button onclick="document.getElementById('modalSamajResourceBooking').classList.remove('hidden')" class="px-2.5 py-1 bg-brand-saffron text-white rounded-lg font-bold">➕ आरक्षण करें</button>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              <div class="bg-white p-3 rounded-2xl border space-y-2">
+                <strong class="text-brand-greenDark text-xs block border-b pb-1">केंद्रीय समाज-स्तरीय सुविधाएं</strong>
+                ${samajData.resources.map(r => `
+                  <div class="p-2.5 bg-brand-ivory rounded-xl border border-brand-borderSand flex justify-between items-start">
+                    <div>
+                      <h4 class="font-bold text-brand-greenDark text-xs">${r.name}</h4>
+                      <p class="text-[10px] text-gray-500">स्थल: ${r.location} • क्षमता: ${r.capacity}</p>
+                      <p class="text-[9px] text-gray-400 mt-0.5">${r.amenities}</p>
+                    </div>
+                    <span class="text-[9px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full flex-shrink-0">उपलब्ध</span>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div class="bg-white p-3 rounded-2xl border space-y-2">
+                <strong class="text-brand-greenDark text-xs block border-b pb-1">आरक्षण अभिलेख (Booking Records)</strong>
+                ${samajData.bookings.map(b => `
+                  <div class="p-2.5 bg-brand-ivory rounded-xl border border-brand-borderSand space-y-1">
+                    <div class="flex justify-between">
+                      <strong class="text-brand-greenDark">${b.resource}</strong>
+                      <span class="text-[9px] px-2 py-0.2 rounded-full font-bold ${b.status === 'APPROVED' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">${b.status}</span>
+                    </div>
+                    <div class="text-[10px] text-gray-600">दिनांक: <strong>${b.date}</strong> (${b.slot}) • आवेदक: ${b.applicant}</div>
+                    <div class="text-[10px] text-gray-500">प्रयोजन: ${b.purpose}</div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 8. SAMAJ IDEAS VIEW
+      if (sub === 'ideas') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+                <h3 class="font-bold text-sm font-heritage">8. समाज सुझाव मंच (Samaj Ideas)</h3>
+              </div>
+              <button onclick="document.getElementById('modalSubmitSamajIdea').classList.remove('hidden')" class="px-2.5 py-1 bg-brand-saffron text-white rounded-lg font-bold">➕ नया विचार</button>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              ${samajData.ideas.map((idea, idx) => `
+                <div class="bg-white p-3.5 rounded-2xl border border-brand-borderSand shadow-sm space-y-2">
+                  <div class="flex justify-between items-center text-[10px] text-gray-500">
+                    <span class="font-bold text-brand-green">${idea.category}</span>
+                    <span class="bg-amber-100 text-amber-900 px-2 py-0.2 rounded-full font-bold">${idea.status}</span>
+                  </div>
+                  <h4 class="font-bold text-sm text-brand-greenDark">${idea.title}</h4>
+                  <p class="text-[11px] text-gray-700 leading-relaxed">${idea.desc}</p>
+                  <div class="pt-2 border-t flex justify-between items-center">
+                    <span class="text-[10px] text-gray-500">प्रस्तावक: ${idea.proposer}</span>
+                    <button class="px-3 py-1 bg-brand-ivory border rounded-lg text-brand-greenDark font-bold hover:bg-emerald-50" onclick="endorseSamajIdea(${idx})">
+                      👍 समर्थन (${idea.endorsements})
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 9. INTER-VILLAGE COORDINATION VIEW (Additional Module)
+      if (sub === 'coordination') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex items-center gap-2">
+              <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+              <h3 class="font-bold text-sm font-heritage">9. अंतर-ग्राम समन्वय (Inter-Village Coordination)</h3>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              <div class="bg-white p-3.5 rounded-2xl border space-y-2">
+                <h4 class="font-bold text-brand-greenDark">32 गाँव समन्वय एवं सहभागिता डैशबोर्ड</h4>
+                <p class="text-[11px] text-gray-600">सभी 32 अधिकृत ग्रामों के व्यवस्थापकों द्वारा बैठकों में उपस्थिति एवं अनुपालन दर।</p>
+                
+                <div class="overflow-x-auto pt-1">
+                  <table class="w-full text-left text-[11px] border-collapse">
+                    <thead>
+                      <tr class="bg-brand-ivory text-brand-greenDark text-[10px]">
+                        <th class="p-2">गाँव</th>
+                        <th class="p-2">कोड</th>
+                        <th class="p-2">अनुपालन</th>
+                        <th class="p-2">उपस्थिति</th>
+                        <th class="p-2">व्यवस्थापक</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                      ${samajData.villageParticipation.map(vp => `
+                        <tr>
+                          <td class="p-2 font-bold">${vp.name}</td>
+                          <td class="p-2 font-mono text-brand-saffron">${vp.prefix}</td>
+                          <td class="p-2 text-emerald-700 font-bold">${vp.compliance}</td>
+                          <td class="p-2">${vp.meetingsAttended} सभा</td>
+                          <td class="p-2 text-gray-500">${vp.vAdmins}</td>
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 10. COMMITTEES VIEW (Additional Module)
+      if (sub === 'committees') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex items-center gap-2">
+              <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+              <h3 class="font-bold text-sm font-heritage">10. केंद्रीय महासमिति एवं प्रकोष्ठ (Committees)</h3>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              ${samajData.committees.map(c => `
+                <div class="bg-white p-3.5 rounded-2xl border border-brand-borderSand shadow-sm space-y-1.5">
+                  <div class="flex justify-between items-start">
+                    <h4 class="font-bold text-sm text-brand-greenDark">${c.name}</h4>
+                    <span class="text-[10px] bg-emerald-50 text-emerald-800 px-2 py-0.5 rounded-full font-bold">${c.membersCount} सदस्य</span>
+                  </div>
+                  <div class="text-[11px] text-gray-700">संयोजक / प्रभारी: <strong>${c.convener}</strong></div>
+                  <p class="text-[10px] text-gray-500">दायित्व: ${c.scope}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 11. CALENDAR VIEW (Additional Module)
+      if (sub === 'calendar') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex items-center gap-2">
+              <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+              <h3 class="font-bold text-sm font-heritage">11. समाज पंचांग व वार्षिक कैलेंडर</h3>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              <div class="bg-white p-3.5 rounded-2xl border space-y-2">
+                <h4 class="font-bold text-brand-greenDark">आगामी महत्वपूर्ण सामाजिक तिथियाँ (2026–27)</h4>
+                <div class="space-y-2 pt-1">
+                  <div class="p-2.5 bg-brand-ivory rounded-xl border flex justify-between items-center">
+                    <div>
+                      <strong class="text-xs text-brand-greenDark">32 गाँव संघ वार्षिक केंद्रीय अधिवेशन (AGM)</strong>
+                      <span class="block text-[10px] text-gray-500">22 नवंबर 2026 • ब्रह्मपुरी</span>
+                    </div>
+                    <span class="text-[9px] bg-brand-saffron text-white px-2 py-0.5 rounded font-bold">अधिवेशन</span>
+                  </div>
+
+                  <div class="p-2.5 bg-brand-ivory rounded-xl border flex justify-between items-center">
+                    <div>
+                      <strong class="text-xs text-brand-greenDark">उदयपुर छात्रावास द्वितीय तल ढलाई कार्य</strong>
+                      <span class="block text-[10px] text-gray-500">15 दिसंबर 2026 • उदयपुर</span>
+                    </div>
+                    <span class="text-[9px] bg-emerald-600 text-white px-2 py-0.5 rounded font-bold">प्रकल्प</span>
+                  </div>
+
+                  <div class="p-2.5 bg-brand-ivory rounded-xl border flex justify-between items-center">
+                    <div>
+                      <strong class="text-xs text-brand-greenDark">मकर संक्रांति स्नेह मिलन व अन्नदान</strong>
+                      <span class="block text-[10px] text-gray-500">14 जनवरी 2027 • समस्त 32 गाँव</span>
+                    </div>
+                    <span class="text-[9px] bg-amber-600 text-white px-2 py-0.5 rounded font-bold">पर्व</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // 12. REPORTS VIEW (Additional Module)
+      if (sub === 'reports') {
+        root.innerHTML = `
+          <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+            <div class="bg-brand-green text-brand-ivory p-3.5 border-b border-brand-gold flex items-center gap-2">
+              <button onclick="state.subSection='main';renderSamajApp()" class="w-7 h-7 bg-white/10 rounded-lg font-bold">◀</button>
+              <h3 class="font-bold text-sm font-heritage">12. सुशासन व वार्षिक पारदर्शिता रिपोर्ट</h3>
+            </div>
+
+            <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+              <div class="bg-white p-3.5 rounded-2xl border space-y-2.5">
+                <h4 class="font-bold text-brand-greenDark text-sm">32 गाँव सुशासन रिपोर्ट कार्ड (Governance Summary)</h4>
+                <div class="grid grid-cols-2 gap-2 text-center">
+                  <div class="p-3 bg-brand-ivory rounded-xl border">
+                    <span class="text-[10px] text-gray-500 block">आयोजित सभाएं</span>
+                    <strong class="text-base text-brand-greenDark font-mono font-bold">24</strong>
+                  </div>
+                  <div class="p-3 bg-brand-ivory rounded-xl border">
+                    <span class="text-[10px] text-gray-500 block">स्वीकृत निर्णय</span>
+                    <strong class="text-base text-brand-saffron font-mono font-bold">14</strong>
+                  </div>
+                  <div class="p-3 bg-brand-ivory rounded-xl border">
+                    <span class="text-[10px] text-gray-500 block">सक्रिय परियोजनाएं</span>
+                    <strong class="text-base text-emerald-700 font-mono font-bold">5</strong>
+                  </div>
+                  <div class="p-3 bg-brand-ivory rounded-xl border">
+                    <span class="text-[10px] text-gray-500 block">सुझाव निस्तारण दर</span>
+                    <strong class="text-base text-blue-700 font-mono font-bold">92%</strong>
+                  </div>
+                </div>
+                <div class="p-2.5 bg-brand-ivory rounded-xl text-[10px] text-gray-600 leading-relaxed border">
+                  यह रिपोर्ट समस्त 32 गाँवों के विप्र बंधुओं को सुशासन, न्याय एवं पारदर्शिता के प्रति आश्वस्त करने हेतु सार्वजनिक की गई है।
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // DEFAULT: MAIN DASHBOARD
+      root.innerHTML = `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+          <!-- Samaj Hero Header -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-3.5 border-b-2 border-brand-gold shadow-md">
+            <div class="flex justify-between items-center">
+              <div>
+                <span class="text-[9px] bg-brand-saffron text-white font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">32 गाँव महासंघ</span>
+                <h2 class="text-sm sm:text-base font-bold font-heritage text-white mt-1">मेरा समाज — श्री गौड़ एक परिवार</h2>
+              </div>
+              <span class="text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-400 px-2.5 py-0.5 rounded-full font-bold">32 गाँव • 4,820 सदस्य</span>
+            </div>
+
+            <!-- Samaj Central Live Stats -->
+            <div class="grid grid-cols-4 gap-1.5 text-center text-xs mt-2.5">
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">सक्रिय सभाएं</span>
+                <strong class="text-white font-mono">${samajData.meetings.length}</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">खुले जनमत</span>
+                <strong class="text-white font-mono">${samajData.polls.length}</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">छात्रावास प्रगति</span>
+                <strong class="text-emerald-300 font-mono">62%</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">पारित निर्णय</span>
+                <strong class="text-brand-saffron font-mono">${samajData.decisions.length}</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Role Indicator Strip -->
+          <div class="bg-white border-b border-brand-borderSand px-3 py-1.5 flex justify-between items-center text-[10px]">
+            <span class="text-gray-500">सक्रिय दृष्टिकोण: 
+              <strong class="text-brand-greenDark">
+                ${isSuperAdmin ? '👑 मुख्य व्यवस्थापक (Super Admin)' : isVillageAdmin ? '🏡 ग्राम व्यवस्थापक (Tokar Rep)' : '👤 समाज सदस्य (Member)'}
+              </strong>
+            </span>
+            <span class="text-brand-saffron font-bold">32 गाँव संघ</span>
+          </div>
+
+          <!-- Section 1: Eight Core Modules -->
+          <div class="p-3 space-y-2">
+            <span class="text-[11px] font-bold text-brand-greenDark uppercase tracking-wider block px-1">
+              अष्ट सूत्रीय समाज सेवाएं (8 Core Samaj Modules)
+            </span>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='meetings';renderSamajApp()">
+                <span class="text-2xl mb-1 block">📅</span>
+                <h4 class="font-bold text-brand-greenDark">1. समाज सभा व बैठकें</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">Google Meet व केंद्रीय सभाएं</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='polls';renderSamajApp()">
+                <span class="text-2xl mb-1 block">🗳️</span>
+                <h4 class="font-bold text-brand-greenDark">2. समाज मतदान व जनमत</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">औपचारिक मत व जनपरामर्श</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='discussions';renderSamajApp()">
+                <span class="text-2xl mb-1 block">💬</span>
+                <h4 class="font-bold text-brand-greenDark">3. समाज चर्चा मंच</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">32 गाँव विचार विमर्श</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='decisions';renderSamajApp()">
+                <span class="text-2xl mb-1 block">⚖️</span>
+                <h4 class="font-bold text-brand-greenDark">4. समाज निर्णय ट्रैकर</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">पारित प्रस्ताव व क्रियान्वयन</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='projects';renderSamajApp()">
+                <span class="text-2xl mb-1 block">🏗️</span>
+                <h4 class="font-bold text-brand-greenDark">5. विकास परियोजनाएँ</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">उदयपुर छात्रावास व प्रकल्प</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='heritage';renderSamajApp()">
+                <span class="text-2xl mb-1 block">🕉️</span>
+                <h4 class="font-bold text-brand-greenDark">6. समाज परिचय व धरोहर</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">32 गाँव रोस्टर व इतिहास</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='bookings';renderSamajApp()">
+                <span class="text-2xl mb-1 block">🏛️</span>
+                <h4 class="font-bold text-brand-greenDark">7. सुविधा आरक्षण</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">केंद्रीय भवन व अतिथि कक्ष</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold shadow-sm cursor-pointer transition-all hover:scale-102" onclick="state.subSection='ideas';renderSamajApp()">
+                <span class="text-2xl mb-1 block">💡</span>
+                <h4 class="font-bold text-brand-greenDark">8. समाज सुझाव मंच</h4>
+                <p class="text-[10px] text-gray-500 mt-0.5">सामूहिक विचार व रूपांतरण</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Additional Samaj-Wide Modules -->
+          <div class="p-3 pt-0 space-y-2">
+            <span class="text-[11px] font-bold text-brand-saffronDark uppercase tracking-wider block px-1">
+              अतिरिक्त केंद्रीय समन्वय सेवाएं (Coordination & Governance)
+            </span>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="bg-white p-3 rounded-2xl border border-brand-borderSand shadow-sm cursor-pointer hover:border-brand-gold" onclick="state.subSection='coordination';renderSamajApp()">
+                <span class="text-xl mb-1 block">🌐</span>
+                <h4 class="font-bold text-brand-greenDark text-xs">9. अंतर-ग्राम समन्वय</h4>
+                <p class="text-[9px] text-gray-500">32 गाँव भागीदारी स्थिति</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-brand-borderSand shadow-sm cursor-pointer hover:border-brand-gold" onclick="state.subSection='committees';renderSamajApp()">
+                <span class="text-xl mb-1 block">📜</span>
+                <h4 class="font-bold text-brand-greenDark text-xs">10. महासमिति प्रकोष्ठ</h4>
+                <p class="text-[9px] text-gray-500">समिति निर्देशिका</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-brand-borderSand shadow-sm cursor-pointer hover:border-brand-gold" onclick="state.subSection='calendar';renderSamajApp()">
+                <span class="text-xl mb-1 block">📆</span>
+                <h4 class="font-bold text-brand-greenDark text-xs">11. समाज पंचांग</h4>
+                <p class="text-[9px] text-gray-500">केंद्रीय कैलेंडर व तिथियाँ</p>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-brand-borderSand shadow-sm cursor-pointer hover:border-brand-gold" onclick="state.subSection='reports';renderSamajApp()">
+                <span class="text-xl mb-1 block">📊</span>
+                <h4 class="font-bold text-brand-greenDark text-xs">12. सुशासन रिपोर्ट</h4>
+                <p class="text-[9px] text-gray-500">पारदर्शिता सांख्यिकी</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Responsive Viewport Framer
+    function setDeviceMode(dev) {
+      state.device = dev;
+      const frame = document.getElementById('deviceFrame');
+      const notch = document.getElementById('phoneHardwareNotch');
+      const homeBar = document.getElementById('phoneHomeBar');
+      const island = document.getElementById('hardwareIsland');
+      const barLine = document.getElementById('barIndicatorLine');
+      const androidBtns = document.getElementById('androidButtons');
+      const platformBadge = document.getElementById('platformIndicatorBadge');
+
+      ['vpAndroid', 'vpiPhone', 'vp1440'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.className = 'px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]';
+      });
+
+      if (dev === 'android') {
+        document.getElementById('vpAndroid')?.classList.add('bg-brand-greenLight');
+        frame.style.width = '412px';
+        frame.style.maxWidth = '412px';
+        frame.style.borderRadius = '28px';
+        frame.style.borderWidth = '8px';
+        notch?.classList.remove('hidden');
+        homeBar?.classList.remove('hidden');
+        if (island) {
+          island.className = 'w-4 h-4 bg-black rounded-full flex items-center justify-center';
+          island.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-slate-800"></span>';
+        }
+        barLine?.classList.add('hidden');
+        androidBtns?.classList.remove('hidden');
+        if (platformBadge) platformBadge.innerText = '🤖 Android (Material 3)';
+      } else if (dev === 'iphone') {
+        document.getElementById('vpiPhone')?.classList.add('bg-brand-greenLight');
+        frame.style.width = '393px';
+        frame.style.maxWidth = '393px';
+        frame.style.borderRadius = '44px';
+        frame.style.borderWidth = '10px';
+        notch?.classList.remove('hidden');
+        homeBar?.classList.remove('hidden');
+        if (island) {
+          island.className = 'w-24 h-5 bg-black rounded-full flex items-center justify-center gap-2 px-2 shadow-inner';
+          island.innerHTML = '<span class="w-2 h-2 rounded-full bg-brand-greenLight/60"></span><span class="text-[8px] text-brand-goldLight opacity-80">श्री गौड़</span>';
+        }
+        barLine?.classList.remove('hidden');
+        androidBtns?.classList.add('hidden');
+        if (platformBadge) platformBadge.innerText = '🍏 iPhone (iOS HIG)';
+      } else if (dev === 'desktop') {
+        document.getElementById('vp1440')?.classList.add('bg-brand-greenLight');
+        frame.style.width = '100%';
+        frame.style.maxWidth = '1180px';
+        frame.style.borderRadius = '16px';
+        frame.style.borderWidth = '2px';
+        notch?.classList.add('hidden');
+        homeBar?.classList.add('hidden');
+        if (platformBadge) platformBadge.innerText = '🖥️ Desktop (1440px Web)';
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      setDeviceMode('iphone');
+      renderSamajApp();
+    });
+  </script>
+</body>
+</html>

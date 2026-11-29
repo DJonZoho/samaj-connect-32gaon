@@ -1,0 +1,1715 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samaj Connect — Sadasya Directory • 32 Gaon Sangh • Samaj Network</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans for UI, Rozha One & Cinzel for Heritage, Noto Sans Devanagari for Hindi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#164B3D',
+              greenDark: '#0D3027',
+              greenLight: '#236E5B',
+              ivory: '#FAF7F0',
+              ivoryMuted: '#F2EDE2',
+              ivoryCard: '#FFFFFF',
+              saffron: '#D88A32',
+              saffronLight: '#FBE8D3',
+              saffronDark: '#B46B1D',
+              gold: '#B99752',
+              goldLight: '#F3ECDC',
+              goldDark: '#8F7135',
+              borderSand: '#E5DAC8',
+              slateText: '#1E2B27',
+              mutedText: '#5A6E67'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif'],
+            heritage: ['"Rozha One"', '"Cinzel"', 'serif'],
+            serif: ['"Cinzel"', 'serif']
+          },
+          boxShadow: {
+            'traditional': '0 4px 20px -2px rgba(22, 75, 61, 0.08), 0 2px 6px -1px rgba(185, 151, 82, 0.12)',
+            'goldGlow': '0 0 15px rgba(216, 138, 50, 0.25)',
+            'divineGlow': '0 0 35px rgba(185, 151, 82, 0.45)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .bg-ivory-pattern {
+      background-color: #FAF7F0;
+      background-image: radial-gradient(#B99752 0.75px, transparent 0.75px), radial-gradient(#164B3D 0.75px, #FAF7F0 0.75px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: #F2EDE2; }
+    ::-webkit-scrollbar-thumb { background: #B99752; border-radius: 3px; }
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 10px rgba(216, 138, 50, 0.4)); }
+      50% { transform: scale(1.05); filter: drop-shadow(0 0 20px rgba(216, 138, 50, 0.8)); }
+    }
+    .anim-pulse-glow { animation: pulseGlow 3s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-800 antialiased min-h-screen flex flex-col font-sans select-none relative">
+
+  <!-- TOP APP TOOLBAR -->
+  <header class="bg-brand-greenDark border-b border-brand-gold/30 text-white px-3 py-2 sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      
+      <!-- Brand & Project Identity -->
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-xl bg-brand-gold/20 border border-brand-gold flex items-center justify-center p-0.5 overflow-hidden shadow-inner flex-shrink-0">
+          <svg viewBox="0 0 100 115" class="w-full h-full drop-shadow" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="topSunRay" x1="50" y1="0" x2="50" y2="60" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF9600"/><stop offset="0.6" stop-color="#FF6A00"/><stop offset="1" stop-color="#E54B00"/>
+              </linearGradient>
+              <linearGradient id="topAxeGold" x1="20" y1="20" x2="70" y2="105" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFF2BA"/><stop offset="0.3" stop-color="#F2C753"/><stop offset="0.7" stop-color="#C69424"/><stop offset="1" stop-color="#8F630F"/>
+              </linearGradient>
+              <linearGradient id="topBottomArc" x1="20" y1="50" x2="80" y2="95" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#BD1B1B"/><stop offset="0.5" stop-color="#8F0D0D"/><stop offset="1" stop-color="#690404"/>
+              </linearGradient>
+            </defs>
+            <g fill="url(#topSunRay)">
+              <polygon points="50,2 53.5,18 46.5,18"/><polygon points="63.5,5 62,20 56.5,17"/><polygon points="76,14 69.5,27 66,23"/>
+              <polygon points="86.5,27 77.5,37 75,32"/><polygon points="94,44 82,49 81.5,43"/><polygon points="96,62 83.5,60 84.5,54"/>
+              <polygon points="36.5,5 43.5,17 38,20"/><polygon points="24,14 34,23 30.5,27"/><polygon points="13.5,27 25,32 22.5,37"/>
+              <polygon points="6,44 18.5,43 18,49"/><polygon points="4,62 15.5,54 16.5,60"/>
+            </g>
+            <path d="M19 55 A33 33 0 0 1 81 55" stroke="#FF7B00" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M17 55 A35 35 0 0 0 83 55" stroke="url(#topBottomArc)" stroke-width="5" stroke-linecap="round"/>
+            <polygon points="50,22 54.5,28 50,34 45.5,28" fill="url(#topAxeGold)"/>
+            <path d="M46 33 L54 33 L54 35.5 L46 35.5 Z" fill="#8F630F"/>
+            <rect x="47" y="35" width="6" height="19" rx="1" fill="url(#topAxeGold)"/>
+            <path d="M53 40 L62 44.5 L53 49 Z" fill="url(#topAxeGold)"/>
+            <path d="M47 36 C34 36 21 44 21 57 C21 68 34 76 47 76 L47 65 C38 65 31 60 31 57 C31 52 38 47 47 47 Z" fill="url(#topAxeGold)"/>
+            <path d="M36 56 C38 53 41 53 42 55.5 C41 58 38 58 36 56 Z" fill="#690404"/>
+            <circle cx="34" cy="56" r="1.2" fill="#690404"/><circle cx="44" cy="56" r="1.2" fill="#690404"/>
+            <path d="M28 56 C30 49 37 45 44 44" stroke="#FFF7D1" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.8"/>
+            <path d="M48 54 L52 54 L51.5 98 L48.5 98 Z" fill="url(#topAxeGold)"/>
+            <rect x="47" y="96" width="6" height="3" fill="#8F630F"/>
+            <polygon points="50,110 54.5,102 50,99 45.5,102" fill="url(#topAxeGold)"/>
+            <text x="66" y="74" font-family="'Noto Sans Devanagari', 'Rozha One', 'Cinzel', serif" font-weight="900" font-size="28" fill="#A81515" text-anchor="middle">ॐ</text>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <h1 class="font-bold text-xs sm:text-sm tracking-wide text-brand-ivory font-heritage">श्री गौड़ एक परिवार</h1>
+            <span class="text-[9px] bg-brand-saffron/20 border border-brand-saffron/40 text-brand-saffron px-1.5 py-0.2 rounded-full font-medium">32 गाँव संघ</span>
+          </div>
+          <p class="text-[10px] text-brand-goldLight/70 hidden sm:block">Sadasya Directory • 32 Gaon Sangh • Samaj Network</p>
+        </div>
+      </div>
+
+      <!-- Controls Matrix -->
+      <div class="flex flex-wrap items-center gap-1.5 text-xs">
+        
+        <!-- Module Selector (Three Connected Pillars) -->
+        <div class="bg-black/40 p-0.5 rounded-lg border border-brand-gold/40 flex items-center gap-0.5">
+          <button id="btnModDirectory" class="px-2.5 py-1 rounded font-bold text-[11px] transition-all bg-brand-saffron text-white shadow-sm flex items-center gap-1" onclick="switchSection('directory')">
+            <span>👥</span> <span>डायरेक्टरी</span>
+          </button>
+          <button id="btnModSangh" class="px-2.5 py-1 rounded font-medium text-[11px] transition-all text-brand-ivory hover:bg-white/10 flex items-center gap-1" onclick="switchSection('sangh')">
+            <span>🏡</span> <span>32 गाँव संघ</span>
+          </button>
+          <button id="btnModNetwork" class="px-2.5 py-1 rounded font-medium text-[11px] transition-all text-brand-ivory hover:bg-white/10 flex items-center gap-1" onclick="switchSection('network')">
+            <span>🕸️</span> <span>समाज नेटवर्क</span>
+          </button>
+        </div>
+
+        <!-- Platform & Viewport Switcher -->
+        <div class="bg-black/35 p-0.5 rounded-lg border border-white/20 flex items-center gap-0.5">
+          <button id="vpAndroid" class="px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]" onclick="setDeviceMode('android')">🤖 Android</button>
+          <button id="vpiPhone" class="px-2 py-0.5 rounded bg-brand-greenLight text-white font-medium text-[11px]" onclick="setDeviceMode('iphone')">🍏 iPhone</button>
+          <button id="vpTablet" class="px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]" onclick="setDeviceMode('tablet')">📱 Tablet</button>
+          <button id="vp1440" class="px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]" onclick="setDeviceMode('desktop')">🖥️ Desktop</button>
+        </div>
+
+        <!-- Demo Role Switcher -->
+        <div class="bg-black/35 p-0.5 rounded-lg border border-white/20 flex items-center gap-1">
+          <span class="px-1 text-brand-gold text-[10px]">भूमिका:</span>
+          <select id="roleSelect" class="bg-brand-greenDark border border-brand-gold/40 text-brand-ivory rounded px-1.5 py-0.5 text-[11px] focus:outline-none" onchange="state.role=this.value;renderApp();">
+            <option value="member">सदस्य (Member)</option>
+            <option value="villageAdmin">ग्राम व्यवस्थापक (Tokar VA)</option>
+            <option value="superAdmin">मुख्य व्यवस्थापक (Super Admin)</option>
+          </select>
+        </div>
+
+        <!-- Privacy Drawer Shortcut -->
+        <button class="bg-brand-gold/20 border border-brand-gold text-brand-gold px-2 py-0.5 rounded text-[11px] font-semibold hover:bg-brand-gold/30" onclick="openPrivacySettingsModal()" title="गोपनीयता सेटिंग्स पूर्वावलोकन">
+          🔒 गोपनीयता
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toastContainer" class="fixed top-14 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- WORKSPACE VIEW -->
+  <main class="flex-1 flex flex-col items-center justify-start p-1 sm:p-4 md:p-6 overflow-y-auto bg-slate-950">
+    
+    <!-- Active Section Banner Strip -->
+    <div class="w-full max-w-4xl mb-3 bg-brand-greenDark/90 border border-brand-gold/30 rounded-xl p-2.5 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 shadow-lg">
+      <div class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-full bg-brand-saffron/20 border border-brand-saffron flex items-center justify-center text-brand-saffron font-bold text-xs" id="sectionIconBadge">
+          👥
+        </span>
+        <div>
+          <h2 class="font-bold text-xs sm:text-sm text-brand-goldLight" id="sectionHeadingTitle">
+            सदस्य डायरेक्टरी (Sadasya Directory) — 32 गाँव विप्र बंधु
+          </h2>
+          <p class="text-[10px] sm:text-xs text-gray-300" id="sectionHeadingSubtitle">
+            सत्यापित समाज सदस्य, परिवार, पेशेवर, व्यवसायी, रक्तदाता एवं युवा निर्देशिका
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 text-[10px]">
+        <span class="px-2 py-0.5 rounded-full bg-white/10 border border-white/20 text-gray-200" id="platformIndicatorBadge">
+          🍏 iPhone (iOS HIG)
+        </span>
+      </div>
+    </div>
+
+    <!-- DEVICE CONTAINER -->
+    <div id="viewportContainer" class="w-full transition-all duration-300 flex justify-center items-start">
+      
+      <!-- Device Mockup Wrapper -->
+      <div id="deviceFrame" class="w-[393px] bg-brand-ivory shadow-2xl rounded-[44px] overflow-hidden border-[10px] border-slate-800 transition-all duration-300 relative flex flex-col min-h-[820px] max-h-[890px]">
+        
+        <!-- HARDWARE TOP STATUS BAR -->
+        <div id="phoneHardwareNotch" class="w-full bg-brand-greenDark pt-2 pb-1.5 px-6 flex justify-between items-center text-[10px] text-brand-ivoryMuted select-none border-b border-brand-gold/20 flex-shrink-0">
+          <span class="font-bold text-[11px]">9:41 AM</span>
+          
+          <div id="hardwareIsland" class="w-24 h-5 bg-black rounded-full flex items-center justify-center gap-2 px-2 shadow-inner">
+            <span class="w-2 h-2 rounded-full bg-brand-greenLight/60"></span>
+            <span class="text-[8px] text-brand-goldLight opacity-80">श्री गौड़</span>
+          </div>
+
+          <div class="flex items-center gap-1.5 text-[11px]">
+            <span>5G</span><span>📶</span><span>🔋 98%</span>
+          </div>
+        </div>
+
+        <!-- APP CONTENT ROOT -->
+        <div id="appScrollContainer" class="flex-1 overflow-y-auto bg-brand-ivory text-brand-slateText flex flex-col relative">
+          <div id="mainPortalRoot" class="flex-1 flex flex-col h-full"></div>
+        </div>
+
+        <!-- PERSISTENT BOTTOM NAVIGATION (Directory | 32 Gaon | Network | Privacy) -->
+        <nav id="mobileBottomNav" class="w-full bg-white/95 backdrop-blur-md border-t border-brand-borderSand py-1.5 px-1 flex justify-around items-center z-40 select-none shadow-[0_-4px_15px_rgba(0,0,0,0.05)] flex-shrink-0">
+          <button id="bNavDirectory" class="flex flex-col items-center justify-center flex-1 py-1 text-brand-green font-bold group" onclick="switchSection('directory')">
+            <span class="w-7 h-7 rounded-full bg-brand-green/10 flex items-center justify-center text-base mb-0.5 group-hover:scale-110 transition-transform">👥</span>
+            <span class="text-[10px] tracking-tight">डायरेक्टरी</span>
+          </button>
+          <button id="bNavSangh" class="flex flex-col items-center justify-center flex-1 py-1 text-gray-500 hover:text-brand-green group" onclick="switchSection('sangh')">
+            <span class="w-7 h-7 rounded-full flex items-center justify-center text-base mb-0.5 group-hover:scale-110 transition-transform">🏡</span>
+            <span class="text-[10px] tracking-tight">32 गाँव संघ</span>
+          </button>
+          <button id="bNavNetwork" class="flex flex-col items-center justify-center flex-1 py-1 text-gray-500 hover:text-brand-green group" onclick="switchSection('network')">
+            <span class="w-7 h-7 rounded-full flex items-center justify-center text-base mb-0.5 group-hover:scale-110 transition-transform">🕸️</span>
+            <span class="text-[10px] tracking-tight">नेटवर्क</span>
+          </button>
+          <button id="bNavPrivacy" class="flex flex-col items-center justify-center flex-1 py-1 text-gray-500 hover:text-brand-green group" onclick="openPrivacySettingsModal()">
+            <span class="w-7 h-7 rounded-full flex items-center justify-center text-base mb-0.5 group-hover:scale-110 transition-transform">🔒</span>
+            <span class="text-[10px] tracking-tight">गोपनीयता</span>
+          </button>
+        </nav>
+
+        <!-- HARDWARE BOTTOM NAVIGATION -->
+        <div id="phoneHomeBar" class="w-full bg-white pb-2 pt-0.5 flex justify-center items-center flex-shrink-0">
+          <div id="barIndicatorLine" class="w-32 h-1 bg-gray-300 rounded-full"></div>
+          <div id="androidButtons" class="hidden w-full px-8 py-1 flex justify-between items-center text-gray-500 text-xs">
+            <button class="hover:text-black px-3 py-0.5">◀</button>
+            <button class="hover:text-black px-3 py-0.5">●</button>
+            <button class="hover:text-black px-3 py-0.5">■</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- MODAL: MEMBER PROFILE DETAIL FLYOUT -->
+  <div id="modalMemberProfile" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-brand-ivory max-w-lg w-full rounded-t-3xl sm:rounded-2xl shadow-2xl border-2 border-brand-gold overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-4 border-b-2 border-brand-gold relative">
+        <button onclick="closeMemberProfileModal()" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold text-xs">✕</button>
+        
+        <div class="flex items-center gap-3">
+          <img id="mpAvatar" src="" class="w-14 h-14 rounded-2xl object-cover border-2 border-brand-gold shadow-md" />
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="text-[9px] bg-emerald-500 text-white font-bold px-2 py-0.2 rounded-full uppercase">✓ प्रमाणित सदस्य</span>
+              <span id="mpIdBadge" class="text-[9px] bg-brand-gold/30 text-brand-goldLight font-mono px-1.5 py-0.2 rounded font-bold"></span>
+            </div>
+            <h3 id="mpFullName" class="text-base sm:text-lg font-bold font-heritage text-white mt-0.5"></h3>
+            <p id="mpVillageGotra" class="text-[11px] text-gray-300"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile Modal Tabs -->
+      <div class="bg-brand-ivoryMuted px-3 py-1.5 border-b border-brand-borderSand flex gap-1 text-xs overflow-x-auto no-scrollbar">
+        <button id="tabBtnPersonal" class="px-3 py-1 rounded-lg font-bold bg-brand-gold text-brand-greenDark shadow-sm" onclick="setProfileTab('personal')">व्यक्तिगत</button>
+        <button id="tabBtnProfessional" class="px-3 py-1 rounded-lg font-medium text-gray-700 hover:bg-white" onclick="setProfileTab('professional')">व्यवसाय व कार्य</button>
+        <button id="tabBtnCommunity" class="px-3 py-1 rounded-lg font-medium text-gray-700 hover:bg-white" onclick="setProfileTab('community')">सामाजिक सहभागिता</button>
+        <button id="tabBtnFamily" class="px-3 py-1 rounded-lg font-medium text-gray-700 hover:bg-white" onclick="setProfileTab('family')">परिवार सूत्र</button>
+      </div>
+
+      <!-- Profile Tab Content Body -->
+      <div class="p-4 overflow-y-auto space-y-3 text-xs text-brand-slateText flex-1" id="mpTabContentBody">
+        <!-- Dynamically injected via JS -->
+      </div>
+
+      <!-- Action Footer with Contact Permissions Gate -->
+      <div class="p-3 bg-brand-ivoryMuted border-t border-brand-borderSand flex items-center justify-between gap-2" id="mpContactActionFooter">
+        <!-- Injected via JS based on member privacy -->
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PRIVACY SETTINGS PREVIEW DRAWER -->
+  <div id="modalPrivacySettings" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-brand-ivory max-w-md w-full rounded-3xl shadow-2xl border-2 border-brand-gold overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="bg-brand-green text-brand-ivory p-4 flex items-center justify-between border-b border-brand-gold/40">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">🔒</span>
+          <div>
+            <h3 class="font-bold text-base font-heritage">सदस्य गोपनीयता नियंत्रण केंद्र</h3>
+            <p class="text-[10px] text-brand-goldLight">Granular Privacy Settings Preview (Demo)</p>
+          </div>
+        </div>
+        <button onclick="closePrivacySettingsModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold">✕</button>
+      </div>
+
+      <div class="p-4 overflow-y-auto space-y-3.5 text-xs text-brand-slateText">
+        <div class="p-2.5 bg-amber-50 rounded-2xl border border-amber-200 text-amber-900 text-[11px] leading-relaxed">
+          ℹ️ <strong>डेटा सुरक्षा नियम:</strong> आप तय कर सकते हैं कि आपका कौन सा विवरण समस्त समाज, केवल अपने गाँव, अथवा केवल व्यक्तिगत संपर्क तक सीमित रहे।
+        </div>
+
+        <div class="space-y-2.5" id="privacySettingsList">
+          <!-- Dynamically injected settings items -->
+        </div>
+      </div>
+
+      <div class="p-3 bg-brand-ivoryMuted border-t border-brand-borderSand flex justify-between items-center text-xs">
+        <span class="text-[10px] text-gray-500">बैकएंड RLS पॉलिसी द्वारा संरक्षित</span>
+        <button onclick="savePrivacyDemo()" class="px-4 py-1.5 rounded-xl bg-brand-green text-white font-bold text-xs hover:bg-brand-greenDark shadow-sm">
+          सहेजें (Save) ✓
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT STATE & APPLICATION ENGINE -->
+  <script>
+    // Official 32-Village Master Registry with exact prefixes
+    const official32Villages = [
+      { no: 1, name: 'Tokar', nameHi: 'टोकर', prefix: 'TKR' },
+      { no: 2, name: 'Pandyawada', nameHi: 'पांड्यावाड़ा', prefix: 'PDW' },
+      { no: 3, name: 'Bhagor', nameHi: 'भागोर', prefix: 'BGR' },
+      { no: 4, name: 'Pagara', nameHi: 'पगारा', prefix: 'PGR' },
+      { no: 5, name: 'Bamanwada', nameHi: 'बामनवाड़ा', prefix: 'BMW' },
+      { no: 6, name: 'Kunda', nameHi: 'कुंडा', prefix: 'KND' },
+      { no: 7, name: 'Semari', nameHi: 'सेमरी', prefix: 'SMR' },
+      { no: 8, name: 'Brahmpuri', nameHi: 'ब्रह्मपुरी', prefix: 'BRP' },
+      { no: 9, name: 'Akdaliya', nameHi: 'अकडालिया', prefix: 'AKD' },
+      { no: 10, name: 'Sagtada', nameHi: 'सागताड़ा', prefix: 'SGT' },
+      { no: 11, name: 'Seriya', nameHi: 'सेरिया', prefix: 'SRY' },
+      { no: 12, name: 'Toda', nameHi: 'तोड़ा', prefix: 'TDA' },
+      { no: 13, name: 'Khodav', nameHi: 'खोदाव', prefix: 'KDV' },
+      { no: 14, name: 'Salaiya', nameHi: 'सलैया', prefix: 'SLY' },
+      { no: 15, name: 'Wadagam', nameHi: 'वाडागाम', prefix: 'WDG' },
+      { no: 16, name: 'Salada', nameHi: 'सलाड़ा', prefix: 'SLD' },
+      { no: 17, name: 'Behuti', nameHi: 'बेहूटी', prefix: 'BHT' },
+      { no: 18, name: 'Malada', nameHi: 'मालाड़ा', prefix: 'MLD' },
+      { no: 19, name: 'Rathoda', nameHi: 'राठौड़ा', prefix: 'RTD' },
+      { no: 20, name: 'Badawali', nameHi: 'बड़ावली', prefix: 'BDW' },
+      { no: 21, name: 'Bhimpore', nameHi: 'भीमपुर', prefix: 'BMP' },
+      { no: 22, name: 'Vassi', nameHi: 'वस्सी', prefix: 'VSI' },
+      { no: 23, name: 'Naval Shyam', nameHi: 'नवल श्याम', prefix: 'NVS' },
+      { no: 24, name: 'Kapurawata Ka Wada', nameHi: 'कपूरावता का वाड़ा', prefix: 'KPW' },
+      { no: 25, name: 'Thana', nameHi: 'थाना', prefix: 'THN' },
+      { no: 26, name: 'Baroda', nameHi: 'बड़ौदा', prefix: 'BRD' },
+      { no: 27, name: 'Joshiwada', nameHi: 'जोशीवाड़ा', prefix: 'JSW' },
+      { no: 28, name: 'Odvadiya', nameHi: 'ओड़वाड़िया', prefix: 'ODV' },
+      { no: 29, name: 'Punali', nameHi: 'पुनाली', prefix: 'PNL' },
+      { no: 30, name: 'Dhawadi', nameHi: 'धावड़ी', prefix: 'DHW' },
+      { no: 31, name: 'Gol', nameHi: 'गोल', prefix: 'GOL' },
+      { no: 32, name: 'Jetana', nameHi: 'जेताना', prefix: 'JTN' }
+    ];
+
+    // Master Conceptual Member Records (Shared across all 3 modules)
+    const masterMemberRecords = [
+      {
+        id: 'TKR00001',
+        nameHi: 'पं. रमेशजी व्यास',
+        nameEn: 'Pt. Rameshji Vyas',
+        nickname: 'लालाजी (Lalaji)',
+        gender: 'Male',
+        age: 48,
+        dobYear: 1978,
+        villageCode: 'TKR',
+        villageName: 'Tokar (टोकर)',
+        gotra: 'भारद्वाज',
+        kuldevi: 'श्री आशापूर्णा माताजी',
+        profession: 'व्यवसाय (Business Owner)',
+        occupationCategory: 'business',
+        company: 'श्री कृष्णा वस्त्रालय एवं ट्रेडर्स',
+        education: 'वाणिज्य स्नातक (B.Com)',
+        bloodGroup: 'B+',
+        isBloodDonor: true,
+        isYouth: false,
+        isSenior: false,
+        isRecentlyJoined: false,
+        familyHead: 'पं. रमेशजी व्यास (Family #TKR-F01)',
+        photoUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 98260 41234',
+        email: 'ramesh.vyas@samaj.org',
+        privacy: { phone: 'SAMAJ', email: 'MY_VILLAGE', blood: 'SAMAJ', family: 'SAMAJ' },
+        bio: 'धरमपुरी-टोकर समाज सेवा में 20+ वर्षों से सक्रिय। 32 गाँव युवा संघ के पूर्व संयोजक।'
+      },
+      {
+        id: 'TKR00002',
+        nameHi: 'पं. शांतिलालजी व्यास',
+        nameEn: 'Pt. Shantilalji Vyas',
+        nickname: 'गुरुजी',
+        gender: 'Male',
+        age: 76,
+        dobYear: 1950,
+        villageCode: 'TKR',
+        villageName: 'Tokar (टोकर)',
+        gotra: 'भारद्वाज',
+        kuldevi: 'श्री आशापूर्णा माताजी',
+        profession: 'वरिष्ठ शिक्षक व धर्मशास्त्र मार्गदर्शक',
+        occupationCategory: 'professional',
+        company: 'ग्राम पंचायत एवं समाज न्यास',
+        education: 'M.A. (संस्कृत), B.Ed',
+        bloodGroup: 'B+',
+        isBloodDonor: false,
+        isYouth: false,
+        isSenior: true,
+        isRecentlyJoined: false,
+        familyHead: 'पं. शांतिलालजी व्यास (Family #TKR-F01)',
+        photoUrl: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 94250 81234',
+        email: 'shantilal.v@samaj.org',
+        privacy: { phone: 'SAMAJ', email: 'APPROVED', blood: 'ONLY_ME', family: 'SAMAJ' },
+        bio: 'टोकर ग्राम सभा मार्गदर्शक मंडल प्रमुख।'
+      },
+      {
+        id: 'BMW00045',
+        nameHi: 'अमित व्यास',
+        nameEn: 'Amit Vyas',
+        nickname: 'अमिश',
+        gender: 'Male',
+        age: 24,
+        dobYear: 2002,
+        villageCode: 'BMW',
+        villageName: 'Bamanwada (बामनवाड़ा)',
+        gotra: 'भारद्वाज',
+        kuldevi: 'श्री आशापूर्णा माताजी',
+        profession: 'सॉफ्टवेयर इंजीनियर (Software Engineer)',
+        occupationCategory: 'professional',
+        company: 'TCS Indore • आईटी टेक सेल',
+        education: 'B.Tech (Computer Science)',
+        bloodGroup: 'B+',
+        isBloodDonor: true,
+        isYouth: true,
+        isSenior: false,
+        isRecentlyJoined: false,
+        familyHead: 'पं. रमेशजी व्यास (Family #TKR-F01)',
+        photoUrl: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 97555 12345',
+        email: 'amit.vyas@techsamaj.in',
+        privacy: { phone: 'SAMAJ', email: 'SAMAJ', blood: 'SAMAJ', family: 'SAMAJ' },
+        bio: '32 गाँव विप्र डिजिटल सेल संयोजक। युवा रोजगार मेंटरशिप।'
+      },
+      {
+        id: 'TKR00019',
+        nameHi: 'सुश्री प्रिया व्यास',
+        nameEn: 'Ms. Priya Vyas',
+        nickname: 'गुड्डी',
+        gender: 'Female',
+        age: 21,
+        dobYear: 2005,
+        villageCode: 'TKR',
+        villageName: 'Tokar (टोकर)',
+        gotra: 'भारद्वाज',
+        kuldevi: 'श्री आशापूर्णा माताजी',
+        profession: 'एम.एससी शोध छात्रा (Biotechnology)',
+        occupationCategory: 'student',
+        company: 'विश्वविद्यालय बायोटेक विभाग',
+        education: 'M.Sc (Biotech - अध्यनरत)',
+        bloodGroup: 'B+',
+        isBloodDonor: true,
+        isYouth: true,
+        isSenior: false,
+        isRecentlyJoined: false,
+        familyHead: 'पं. रमेशजी व्यास (Family #TKR-F01)',
+        photoUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 97555 ••••• (सुरक्षित)',
+        email: 'priya.v@edu.samaj.org',
+        privacy: { phone: 'APPROVED', email: 'APPROVED', blood: 'SAMAJ', family: 'SAMAJ' },
+        bio: 'विश्वविद्यालय स्वर्ण पदक विजेता। समाज मेधावी छात्र सेल।'
+      },
+      {
+        id: 'JSW00012',
+        nameHi: 'श्रीमती सुनीता देवी व्यास',
+        nameEn: 'Smt. Sunita Devi Vyas',
+        nickname: 'सन्नो',
+        gender: 'Female',
+        age: 45,
+        dobYear: 1981,
+        villageCode: 'JSW',
+        villageName: 'Joshiwada (जोशीवाड़ा)',
+        gotra: 'कौशिक',
+        kuldevi: 'श्री अन्नपूर्णा माताजी',
+        profession: 'समाज सेविका एवं बाल संस्कार शाला संयोजिका',
+        occupationCategory: 'professional',
+        company: 'महिला मंडल टोकर-जोशीवाड़ा',
+        education: 'B.A.',
+        bloodGroup: 'A+',
+        isBloodDonor: false,
+        isYouth: false,
+        isSenior: false,
+        isRecentlyJoined: false,
+        familyHead: 'पं. रमेशजी व्यास (Family #TKR-F01)',
+        photoUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 98260 ••••• (सुरक्षित)',
+        email: 'sunita.vyas@samaj.org',
+        privacy: { phone: 'MY_VILLAGE', email: 'ONLY_ME', blood: 'ONLY_ME', family: 'SAMAJ' },
+        bio: 'मातृशक्ति संस्कार मंडल टोकर।'
+      },
+      {
+        id: 'PDW00018',
+        nameHi: 'पं. दीपकजी शर्मा',
+        nameEn: 'Pt. Deepak Sharma',
+        nickname: 'दीपक भैया',
+        gender: 'Male',
+        age: 38,
+        dobYear: 1988,
+        villageCode: 'PDW',
+        villageName: 'Pandyawada (पांड्यावाड़ा)',
+        gotra: 'कश्यप',
+        kuldevi: 'श्री चामुंडा माताजी',
+        profession: 'चार्टर्ड एकाउंटेंट (Chartered Accountant)',
+        occupationCategory: 'professional',
+        company: 'डी.के. शर्मा एंड एसोसिएट्स',
+        education: 'FCA, B.Com',
+        bloodGroup: 'O+',
+        isBloodDonor: true,
+        isYouth: false,
+        isSenior: false,
+        isRecentlyJoined: false,
+        familyHead: 'पं. दीपकजी शर्मा (Family #PDW-F04)',
+        photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 94251 99887',
+        email: 'ca.deepak@samaj.org',
+        privacy: { phone: 'SAMAJ', email: 'SAMAJ', blood: 'SAMAJ', family: 'SAMAJ' },
+        bio: '32 गाँव लेखा-जोखा मुख्य वित्तीय सलाहकार।'
+      },
+      {
+        id: 'BGR00031',
+        nameHi: 'डॉ. संजयजी त्रिवेदी',
+        nameEn: 'Dr. Sanjay Trivedi',
+        nickname: 'संजय डॉक्टर',
+        gender: 'Male',
+        age: 42,
+        dobYear: 1984,
+        villageCode: 'BGR',
+        villageName: 'Bhagor (भागोर)',
+        gotra: 'शांडिल्य',
+        kuldevi: 'श्री बिजासन माताजी',
+        profession: 'चिकित्सक (Physician - MBBS, MD)',
+        occupationCategory: 'professional',
+        company: 'विप्र सेवा संजीवनी क्लिनिक',
+        education: 'MBBS, MD Medicine',
+        bloodGroup: 'AB+',
+        isBloodDonor: true,
+        isYouth: false,
+        isSenior: false,
+        isRecentlyJoined: true,
+        familyHead: 'डॉ. संजयजी त्रिवेदी (Family #BGR-F02)',
+        photoUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 98263 12099',
+        email: 'dr.sanjay@samaj.org',
+        privacy: { phone: 'SAMAJ', email: 'SAMAJ', blood: 'SAMAJ', family: 'SAMAJ' },
+        bio: 'आपातकालीन चिकित्सा परामर्श एवं रक्तदान शिविर संयोजक।'
+      },
+      {
+        id: 'BRP00014',
+        nameHi: 'पं. मदनमोहनजी व्यास',
+        nameEn: 'Pt. Madanmohan Vyas',
+        nickname: 'मोहन काका',
+        gender: 'Male',
+        age: 71,
+        dobYear: 1955,
+        villageCode: 'BRP',
+        villageName: 'Brahmpuri (ब्रह्मपुरी)',
+        gotra: 'भारद्वाज',
+        kuldevi: 'श्री आशापूर्णा माताजी',
+        profession: 'सेवानिवृत्त बैंक प्रबंधक (Retd. Bank Mgr)',
+        occupationCategory: 'professional',
+        company: 'स्टेट बैंक ऑफ इंडिया (सेवानिवृत्त)',
+        education: 'M.Com, CAIIB',
+        bloodGroup: 'A-',
+        isBloodDonor: false,
+        isYouth: false,
+        isSenior: true,
+        isRecentlyJoined: false,
+        familyHead: 'पं. मदनमोहनजी व्यास (Family #BRP-F01)',
+        photoUrl: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 94253 44556',
+        email: 'mm.vyas@samaj.org',
+        privacy: { phone: 'MY_VILLAGE', email: 'APPROVED', blood: 'ONLY_ME', family: 'SAMAJ' },
+        bio: 'ब्रह्मपुरी वरिष्ठ समाज परामर्शदाता।'
+      },
+      {
+        id: 'RTD00067',
+        nameHi: 'श्रीमती पूजा व्यास',
+        nameEn: 'Smt. Pooja Vyas',
+        nickname: 'पूजा',
+        gender: 'Female',
+        age: 23,
+        dobYear: 2003,
+        villageCode: 'RTD',
+        villageName: 'Rathoda (राठौड़ा)',
+        gotra: 'कश्यप (पीहर)',
+        kuldevi: 'श्री कालिका माताजी',
+        profession: 'शिक्षाविद् एवं गृहणी (Educator)',
+        occupationCategory: 'professional',
+        company: 'सरस्वती शिशु मंदिर',
+        education: 'M.Com, B.Ed',
+        bloodGroup: 'A+',
+        isBloodDonor: false,
+        isYouth: true,
+        isSenior: false,
+        isRecentlyJoined: true,
+        familyHead: 'पं. रमेशजी व्यास (Family #TKR-F01)',
+        photoUrl: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&auto=format&fit=crop&q=80',
+        phone: '+91 97555 ••••• (सुरक्षित)',
+        email: 'pooja.vyas@samaj.org',
+        privacy: { phone: 'APPROVED', email: 'APPROVED', blood: 'ONLY_ME', family: 'SAMAJ' },
+        bio: 'राठौड़ा मायका • टोकर पुत्रवधू।'
+      }
+    ];
+
+    // Master Inter-Village Joint Initiatives & Coordination Dataset
+    const interVillageInitiatives = [
+      {
+        id: 'INIT-CO-01',
+        name: '32 गाँव संयुक्त युवा कैरियर व स्वरोजगार कार्यशाला 2026',
+        participatingVillages: ['TKR', 'BMW', 'PDW', 'BGR', 'BRP'],
+        category: 'शिक्षा व रोज़गार (Youth & Jobs)',
+        date: '15 नवंबर 2026',
+        status: 'IN_PROGRESS',
+        coordinator: 'अमित व्यास (TKR) व पं. दीपक शर्मा (PDW)',
+        description: 'इंदौर-उज्जैन के विप्र पेशेवरों द्वारा 32 गाँवों के 10वीं/12वीं व कॉलेज विद्यार्थियों हेतु नि:शुल्क मार्गदर्शन शिविर।'
+      },
+      {
+        id: 'INIT-CO-02',
+        name: 'उदयपुर 50-कक्षीय समाज छात्रावास निर्माण संयुक्त अभियान',
+        participatingVillages: official32Villages.map(v => v.prefix),
+        category: 'अवसंरचना प्रकल्प (Infrastructure)',
+        date: 'चल रहा है (Ongoing 2026–27)',
+        status: 'IN_PROGRESS',
+        coordinator: 'केंद्रीय महासमिति निर्माण सेल',
+        description: 'समस्त 32 गाँवों के सहयोग से उदयपुर में सर्वसुविधायुक्त छात्रावास व रोगी सेवा सदन निर्माण।'
+      },
+      {
+        id: 'INIT-CO-03',
+        name: 'पावन परशुराम जयंती एवं 32 गाँव अखंड धर्म ध्वजा यात्रा',
+        participatingVillages: ['TKR', 'PDW', 'KDV', 'JSW', 'RTD', 'BMW'],
+        category: 'धार्मिक व सांस्कृतिक (Culture)',
+        date: 'वैशाख शुक्ल तृतीया 2027',
+        status: 'APPROVED',
+        coordinator: 'संस्कृति परिषद',
+        description: 'मालवा-निमाड़ क्षेत्र के गाँवों में संयुक्त शोभायात्रा एवं महाप्रसादी।'
+      }
+    ];
+
+    // Main Prototype UI State
+    const state = {
+      activeSection: 'directory', // 'directory', 'sangh', 'network'
+      device: 'iphone',
+      role: 'member', // 'member', 'villageAdmin', 'superAdmin'
+      
+      // Directory sub-state
+      dirViewType: 'grid', // 'grid' or 'list'
+      dirCategory: 'all',  // 'all', 'village', 'family', 'professional', 'business', 'education', 'blood', 'youth', 'senior', 'recent'
+      searchQuery: '',
+      filterVillage: 'ALL',
+      filterProfession: 'ALL',
+      selectedMemberForModal: null,
+      profileActiveTab: 'personal',
+
+      // 32 Gaon Sangh sub-state
+      sanghViewType: 'cards', // 'cards' or 'map'
+      selectedVillagePrefix: null, // If set, opens 10-tab village profile
+      villageProfileTab: 'overview',
+      sanghSearchQuery: '',
+
+      // Network sub-state
+      networkZoom: 100,
+      networkSelectedNode: 'CENTRAL', // 'CENTRAL' or village prefix
+      networkViewMode: 'visual' // 'visual' or 'list'
+    };
+
+    function showToast(title, desc = '', type = 'info') {
+      const c = document.getElementById('toastContainer');
+      if (!c) return;
+      const t = document.createElement('div');
+      t.className = 'pointer-events-auto bg-brand-greenDark text-white p-3 rounded-xl shadow-xl border border-brand-gold flex items-start gap-2.5 max-w-xs transition-all text-xs z-50';
+      t.innerHTML = `<span class="text-base">${type === 'success' ? '✅' : 'ℹ️'}</span><div><div class="font-bold text-brand-goldLight">${title}</div><div class="text-gray-300 text-[11px]">${desc}</div></div>`;
+      c.appendChild(t);
+      setTimeout(() => t.remove(), 3200);
+    }
+
+    // Switch between the 3 Global Modules
+    function switchSection(sec) {
+      state.activeSection = sec;
+      state.selectedVillagePrefix = null;
+
+      // Update Nav Buttons
+      ['btnModDirectory', 'btnModSangh', 'btnModNetwork'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.className = 'px-2.5 py-1 rounded font-medium text-[11px] transition-all text-brand-ivory hover:bg-white/10 flex items-center gap-1';
+      });
+
+      ['bNavDirectory', 'bNavSangh', 'bNavNetwork', 'bNavPrivacy'].forEach(id => {
+        const b = document.getElementById(id);
+        if (b) {
+          b.className = 'flex flex-col items-center justify-center flex-1 py-1 text-gray-500 hover:text-brand-green group';
+          const span = b.querySelector('span:first-child');
+          if (span) span.className = 'w-7 h-7 rounded-full flex items-center justify-center text-base mb-0.5 group-hover:scale-110 transition-transform';
+        }
+      });
+
+      const iconBadge = document.getElementById('sectionIconBadge');
+      const hTitle = document.getElementById('sectionHeadingTitle');
+      const hSub = document.getElementById('sectionHeadingSubtitle');
+
+      if (sec === 'directory') {
+        document.getElementById('btnModDirectory').className = 'px-2.5 py-1 rounded font-bold text-[11px] transition-all bg-brand-saffron text-white shadow-sm flex items-center gap-1';
+        setBottomActive('bNavDirectory');
+        if (iconBadge) iconBadge.innerText = '👥';
+        if (hTitle) hTitle.innerText = 'सदस्य डायरेक्टरी (Sadasya Directory) — 32 गाँव विप्र बंधु';
+        if (hSub) hSub.innerText = 'सत्यापित समाज सदस्य, परिवार, पेशेवर, व्यवसायी, रक्तदाता एवं युवा निर्देशिका';
+      } else if (sec === 'sangh') {
+        document.getElementById('btnModSangh').className = 'px-2.5 py-1 rounded font-bold text-[11px] transition-all bg-brand-saffron text-white shadow-sm flex items-center gap-1';
+        setBottomActive('bNavSangh');
+        if (iconBadge) iconBadge.innerText = '🏡';
+        if (hTitle) hTitle.innerText = '32 गाँव संघ पोर्टल (32 Gaon Sangh Directory)';
+        if (hSub) hSub.innerText = 'समस्त 32 अधिकृत ग्रामों के परिचय, नेतृत्व, विकास प्रकल्प, उपलब्धियां व धरोहर';
+      } else if (sec === 'network') {
+        document.getElementById('btnModNetwork').className = 'px-2.5 py-1 rounded font-bold text-[11px] transition-all bg-brand-saffron text-white shadow-sm flex items-center gap-1';
+        setBottomActive('bNavNetwork');
+        if (iconBadge) iconBadge.innerText = '🕸️';
+        if (hTitle) hTitle.innerText = 'समाज नेटवर्क व अंतर-ग्राम समन्वय (Samaj Network)';
+        if (hSub) hSub.innerText = '32 गाँव संगठन तालमेल, संयुक्त उपक्रम, अधिकृत प्रतिनिधि व महासमिति परियोजनाएँ';
+      }
+
+      renderApp();
+    }
+
+    function setBottomActive(id) {
+      const b = document.getElementById(id);
+      if (b) {
+        b.className = 'flex flex-col items-center justify-center flex-1 py-1 text-brand-green font-bold group';
+        const span = b.querySelector('span:first-child');
+        if (span) span.className = 'w-7 h-7 rounded-full bg-brand-green/10 flex items-center justify-center text-base mb-0.5 group-hover:scale-110 transition-transform';
+      }
+    }
+
+    // Dynamic stats computation directly from sample records
+    function computeDirectoryStats() {
+      const total = masterMemberRecords.length;
+      const uniqueFamilies = new Set(masterMemberRecords.map(m => m.familyHead)).size;
+      const uniqueVillages = new Set(masterMemberRecords.map(m => m.villageCode)).size;
+      const professionals = masterMemberRecords.filter(m => m.occupationCategory === 'professional').length;
+      const business = masterMemberRecords.filter(m => m.occupationCategory === 'business').length;
+      const donors = masterMemberRecords.filter(m => m.isBloodDonor).length;
+      const youth = masterMemberRecords.filter(m => m.isYouth).length;
+      const seniors = masterMemberRecords.filter(m => m.isSenior).length;
+      const recent = masterMemberRecords.filter(m => m.isRecentlyJoined).length;
+
+      return { total, uniqueFamilies, uniqueVillages, professionals, business, donors, youth, seniors, recent };
+    }
+
+    // =========================================================================
+    // SECTION A: SADASYA DIRECTORY (सदस्य डायरेक्टरी)
+    // =========================================================================
+    function renderDirectorySection() {
+      const stats = computeDirectoryStats();
+      const cat = state.dirCategory;
+
+      // Filtering pipeline
+      let list = masterMemberRecords.filter(m => {
+        // Search query filter
+        const q = state.searchQuery.toLowerCase().trim();
+        if (q) {
+          const matchName = m.nameHi.toLowerCase().includes(q) || m.nameEn.toLowerCase().includes(q);
+          const matchNick = (m.nickname || '').toLowerCase().includes(q);
+          const matchId = m.id.toLowerCase().includes(q);
+          const matchVill = m.villageName.toLowerCase().includes(q);
+          const matchProf = m.profession.toLowerCase().includes(q);
+          const matchComp = (m.company || '').toLowerCase().includes(q);
+          if (!matchName && !matchNick && !matchId && !matchVill && !matchProf && !matchComp) return false;
+        }
+
+        // Category filter
+        if (cat === 'professional' && m.occupationCategory !== 'professional') return false;
+        if (cat === 'business' && m.occupationCategory !== 'business') return false;
+        if (cat === 'education' && m.occupationCategory !== 'student') return false;
+        if (cat === 'blood' && !m.isBloodDonor) return false;
+        if (cat === 'youth' && !m.isYouth) return false;
+        if (cat === 'senior' && !m.isSenior) return false;
+        if (cat === 'recent' && !m.isRecentlyJoined) return false;
+
+        // Village dropdown filter
+        if (state.filterVillage !== 'ALL' && m.villageCode !== state.filterVillage) return false;
+
+        return true;
+      });
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+          
+          <!-- Hero Banner & Calculated Stats Strip -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-3.5 border-b-2 border-brand-gold shadow-md">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div>
+                <span class="text-[9px] bg-brand-saffron text-white font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">
+                  प्रमाणित डायरेक्टरी
+                </span>
+                <h2 class="text-sm sm:text-base font-bold font-heritage text-white mt-1">
+                  समाज सदस्य निर्देशिका (Directory)
+                </h2>
+              </div>
+              <span class="text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-400 px-2 py-0.5 rounded-full font-bold">
+                ${stats.total} सदस्य • ${stats.uniqueFamilies} परिवार
+              </span>
+            </div>
+
+            <!-- Calculated Metrics Ribbon -->
+            <div class="grid grid-cols-4 gap-1.5 text-center text-xs mt-2">
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">कुल सदस्य</span>
+                <strong class="text-white font-mono">${stats.total}</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">संबद्ध गाँव</span>
+                <strong class="text-white font-mono">${stats.uniqueVillages}</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">रक्तदाता बंधु</span>
+                <strong class="text-rose-300 font-mono">${stats.donors}</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">पेशेवर / सीए</span>
+                <strong class="text-brand-saffron font-mono">${stats.professionals}</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Omnipresent Search & Filters Bar -->
+          <div class="p-3 bg-white border-b border-brand-borderSand shadow-sm space-y-2">
+            
+            <!-- Search Bar -->
+            <div class="relative">
+              <span class="absolute left-3 top-2.5 text-gray-400 text-xs">🔍</span>
+              <input type="text" placeholder="नाम, उपनाम, ID (TKR00001), गाँव या कार्य खोजें..." value="${state.searchQuery}" oninput="state.searchQuery=this.value;renderApp();" class="w-full bg-brand-ivory border border-brand-borderSand rounded-xl py-2 pl-8 pr-7 text-xs font-medium focus:outline-none focus:border-brand-saffron" />
+              ${state.searchQuery ? `<button class="absolute right-2.5 top-2 text-gray-400 text-xs hover:text-gray-600" onclick="state.searchQuery='';renderApp();">✕</button>` : ''}
+            </div>
+
+            <!-- Filter Controls Row -->
+            <div class="flex items-center justify-between gap-1.5 text-[11px]">
+              <div class="flex items-center gap-1 flex-1 overflow-x-auto no-scrollbar">
+                <!-- Village Selector Filter -->
+                <select class="bg-brand-ivory border border-brand-borderSand rounded-lg px-2 py-1 text-[10px] font-bold text-gray-700 focus:outline-none" onchange="state.filterVillage=this.value;renderApp();">
+                  <option value="ALL">समस्त गाँव (All Villages)</option>
+                  ${official32Villages.map(v => `<option value="${v.prefix}" ${state.filterVillage === v.prefix ? 'selected' : ''}>${v.nameHi} (${v.prefix})</option>`).join('')}
+                </select>
+
+                <span class="text-gray-300">|</span>
+
+                <!-- Quick Category Selector -->
+                <button class="px-2 py-1 rounded-lg text-[10px] whitespace-nowrap ${cat === 'all' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-600'}" onclick="state.dirCategory='all';renderApp();">सभी</button>
+                <button class="px-2 py-1 rounded-lg text-[10px] whitespace-nowrap ${cat === 'professional' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-600'}" onclick="state.dirCategory='professional';renderApp();">👨‍💼 पेशेवर</button>
+                <button class="px-2 py-1 rounded-lg text-[10px] whitespace-nowrap ${cat === 'business' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-600'}" onclick="state.dirCategory='business';renderApp();">🏢 व्यवसाय</button>
+                <button class="px-2 py-1 rounded-lg text-[10px] whitespace-nowrap ${cat === 'blood' ? 'bg-red-700 text-white font-bold' : 'bg-rose-50 text-rose-800'}" onclick="state.dirCategory='blood';renderApp();">🩸 रक्तदाता (${stats.donors})</button>
+                <button class="px-2 py-1 rounded-lg text-[10px] whitespace-nowrap ${cat === 'youth' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-600'}" onclick="state.dirCategory='youth';renderApp();">🌱 युवा (${stats.youth})</button>
+                <button class="px-2 py-1 rounded-lg text-[10px] whitespace-nowrap ${cat === 'senior' ? 'bg-brand-green text-white font-bold' : 'bg-gray-100 text-gray-600'}" onclick="state.dirCategory='senior';renderApp();">👴 वरिष्ठ (${stats.seniors})</button>
+              </div>
+
+              <!-- List vs Grid Toggle -->
+              <div class="flex items-center gap-1 bg-gray-100 p-0.5 rounded-lg border flex-shrink-0">
+                <button class="px-1.5 py-0.5 rounded text-[10px] ${state.dirViewType === 'grid' ? 'bg-white font-bold text-brand-green shadow-sm' : 'text-gray-500'}" onclick="state.dirViewType='grid';renderApp();" title="Grid View">⊞</button>
+                <button class="px-1.5 py-0.5 rounded text-[10px] ${state.dirViewType === 'list' ? 'bg-white font-bold text-brand-green shadow-sm' : 'text-gray-500'}" onclick="state.dirViewType='list';renderApp();" title="List View">☰</button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Directory Results Stream -->
+          <div class="p-3 flex-1 overflow-y-auto space-y-2.5">
+            <div class="flex items-center justify-between px-1 text-[10px] text-gray-500 uppercase tracking-wider font-bold">
+              <span>सूचीबद्ध विप्र बंधु (${list.length})</span>
+              <span class="text-brand-saffron">डेमो डेटा सिमुलेशन</span>
+            </div>
+
+            ${list.length === 0 ? `
+              <div class="bg-white rounded-3xl p-6 text-center border border-brand-borderSand space-y-2">
+                <span class="text-3xl block">🔍</span>
+                <h4 class="font-bold text-brand-greenDark text-xs">कोई सदस्य नहीं मिला</h4>
+                <p class="text-[10px] text-gray-500">कृपया भिन्न नाम, गोत्र या गाँव फ़िल्टर का चयन करें।</p>
+                <button class="px-3 py-1 bg-brand-green text-white rounded-xl text-xs font-bold" onclick="state.searchQuery='';state.dirCategory='all';state.filterVillage='ALL';renderApp();">
+                  फ़िल्टर रीसेट करें
+                </button>
+              </div>
+            ` : state.dirViewType === 'grid' ? `
+              <!-- GRID VIEW (2 Columns) -->
+              <div class="grid grid-cols-2 gap-2">
+                ${list.map(m => `
+                  <div class="bg-white rounded-2xl border border-brand-borderSand hover:border-brand-gold p-2.5 shadow-sm flex flex-col justify-between transition-all hover:scale-101 cursor-pointer" onclick="openMemberProfileModal('${m.id}')">
+                    <div class="flex items-start gap-2">
+                      <div class="relative flex-shrink-0">
+                        <img src="${m.photoUrl}" class="w-10 h-10 rounded-xl object-cover border border-brand-gold" />
+                        <span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 bg-emerald-500 border border-white rounded-full flex items-center justify-center text-[7px] text-white">✓</span>
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <span class="text-[8px] bg-brand-saffron/20 text-brand-saffronDark font-mono font-bold px-1 rounded block truncate w-fit">${m.id}</span>
+                        <h4 class="font-bold text-[11px] text-brand-greenDark truncate leading-tight mt-0.5">${m.nameHi}</h4>
+                        <p class="text-[9px] text-gray-500 truncate">${m.villageName}</p>
+                      </div>
+                    </div>
+
+                    <div class="mt-2 pt-1.5 border-t border-gray-100 text-[10px]">
+                      <span class="text-gray-700 block truncate font-medium">${m.profession}</span>
+                      <div class="flex items-center justify-between text-[9px] mt-1 text-gray-400">
+                        <span>गोत्र: ${m.gotra}</span>
+                        ${m.isBloodDonor ? `<span class="text-red-700 font-bold bg-red-50 px-1 rounded">${m.bloodGroup}</span>` : ''}
+                      </div>
+                    </div>
+
+                    <div class="mt-2 pt-1 border-t flex justify-end">
+                      <span class="text-[10px] text-brand-green font-bold">विवरण ➔</span>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            ` : `
+              <!-- LIST VIEW -->
+              <div class="space-y-2">
+                ${list.map(m => `
+                  <div class="bg-white rounded-2xl border border-brand-borderSand hover:border-brand-gold p-3 shadow-sm flex items-center justify-between gap-2.5 cursor-pointer" onclick="openMemberProfileModal('${m.id}')">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <div class="relative flex-shrink-0">
+                        <img src="${m.photoUrl}" class="w-12 h-12 rounded-xl object-cover border border-brand-gold" />
+                        <span class="absolute -bottom-1 -right-1 w-4 h-4 bg-emerald-500 border-2 border-white rounded-full flex items-center justify-center text-[8px] text-white">✓</span>
+                      </div>
+                      <div class="min-w-0">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                          <span class="font-bold text-xs text-brand-greenDark">${m.nameHi}</span>
+                          <span class="text-[9px] bg-brand-saffron/20 text-brand-saffron font-mono font-bold px-1 rounded">${m.id}</span>
+                          ${m.isBloodDonor ? `<span class="text-[9px] bg-red-100 text-red-800 font-bold px-1 rounded">🩸 ${m.bloodGroup}</span>` : ''}
+                        </div>
+                        <p class="text-[10px] text-gray-500">${m.villageName} • गोत्र: ${m.gotra}</p>
+                        <p class="text-[11px] text-gray-700 font-medium truncate mt-0.5">${m.profession}</p>
+                      </div>
+                    </div>
+
+                    <button class="px-2.5 py-1 bg-brand-ivory border border-brand-borderSand rounded-lg text-brand-greenDark font-bold text-xs flex-shrink-0">
+                      प्रोफ़ाइल ➔
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            `}
+          </div>
+
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // SECTION B: 32 GAON SANGH (32 गाँव संघ)
+    // =========================================================================
+    function renderSanghSection() {
+      if (state.selectedVillagePrefix) {
+        return renderIndividualVillageProfileView(state.selectedVillagePrefix);
+      }
+
+      // Compute aggregates across villages
+      const totalVillages = 32;
+      const totalMembers = masterMemberRecords.length;
+      const totalFamilies = new Set(masterMemberRecords.map(m => m.familyHead)).size;
+
+      let vList = official32Villages;
+      if (state.sanghSearchQuery) {
+        const q = state.sanghSearchQuery.toLowerCase().trim();
+        vList = official32Villages.filter(v => v.name.toLowerCase().includes(q) || v.nameHi.includes(q) || v.prefix.toLowerCase().includes(q));
+      }
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+          
+          <!-- Top Hero Strip -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-3.5 border-b-2 border-brand-gold shadow-md">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div>
+                <span class="text-[9px] bg-brand-saffron text-white font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">
+                  महासंघीय निर्देशिका
+                </span>
+                <h2 class="text-sm sm:text-base font-bold font-heritage text-white mt-1">
+                  32 गाँव संघ (32 Villages Confederation)
+                </h2>
+              </div>
+              <span class="text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-400 px-2 py-0.5 rounded-full font-bold">
+                अखंड 32 गाँव
+              </span>
+            </div>
+
+            <!-- Aggregate Strip -->
+            <div class="grid grid-cols-4 gap-1.5 text-center text-xs mt-2">
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">अधिकृत ग्राम</span>
+                <strong class="text-white font-mono">32</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">संबद्ध परिवार</span>
+                <strong class="text-white font-mono">4,820</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">व्यवस्थापक</span>
+                <strong class="text-emerald-300 font-mono">192 (6×32)</strong>
+              </div>
+              <div class="bg-black/35 p-1.5 rounded-xl border border-brand-gold/40">
+                <span class="text-[9px] text-brand-goldLight block">साझा प्रकल्प</span>
+                <strong class="text-brand-saffron font-mono">5</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Search and Map/Card Toggle -->
+          <div class="p-3 bg-white border-b border-brand-borderSand shadow-sm space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="relative flex-1">
+                <span class="absolute left-3 top-2.5 text-gray-400 text-xs">🔍</span>
+                <input type="text" placeholder="गाँव का नाम या कोड खोजें (उदा. Tokar, PDW)..." value="${state.sanghSearchQuery}" oninput="state.sanghSearchQuery=this.value;renderApp();" class="w-full bg-brand-ivory border border-brand-borderSand rounded-xl py-2 pl-8 pr-7 text-xs font-medium focus:outline-none focus:border-brand-saffron" />
+                ${state.sanghSearchQuery ? `<button class="absolute right-2.5 top-2 text-gray-400 text-xs" onclick="state.sanghSearchQuery='';renderApp();">✕</button>` : ''}
+              </div>
+
+              <!-- View Switcher -->
+              <div class="flex items-center gap-1 bg-gray-100 p-0.5 rounded-lg border flex-shrink-0">
+                <button class="px-2 py-1 rounded text-[10px] font-bold ${state.sanghViewType === 'cards' ? 'bg-white text-brand-green shadow-sm' : 'text-gray-500'}" onclick="state.sanghViewType='cards';renderApp();">
+                  🗂️ कार्ड दृश्य
+                </button>
+                <button class="px-2 py-1 rounded text-[10px] font-bold ${state.sanghViewType === 'map' ? 'bg-white text-brand-green shadow-sm' : 'text-gray-500'}" onclick="state.sanghViewType='map';renderApp();">
+                  🗺️ क्लस्टर मानचित्र
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Village Directory Content -->
+          <div class="p-3 flex-1 overflow-y-auto space-y-2.5">
+            <div class="flex items-center justify-between px-1 text-[10px] text-gray-500 uppercase tracking-wider font-bold">
+              <span>गाँव सूची (${vList.length})</span>
+              <span class="text-brand-saffron">32 गाँव परिषद</span>
+            </div>
+
+            ${state.sanghViewType === 'map' ? `
+              <!-- VISUAL CONCEPTUAL CLUSTER MAP (Organizational / Region Placeholder) -->
+              <div class="bg-white rounded-3xl border-2 border-brand-gold p-3 text-center space-y-2.5">
+                <span class="text-[10px] font-bold text-brand-greenDark block uppercase tracking-wider">
+                  32 गाँव क्षेत्रीय संकुल मानचित्र (Regional Cluster Map)
+                </span>
+                <p class="text-[10px] text-gray-500 leading-tight">
+                  मालवा-निमाड़-वागड़ अंचल में स्थित हमारे 32 गाँवों का संगठनात्मक संकुल दृश्य (भौगोलिक निर्देशांक प्रतीकात्मक हैं)।
+                </p>
+
+                <!-- Conceptual SVG Cluster Visualization -->
+                <div class="w-full h-56 bg-brand-ivory rounded-2xl border border-brand-borderSand relative overflow-hidden flex items-center justify-center p-2">
+                  <svg viewBox="0 0 360 220" class="w-full h-full">
+                    <!-- Central Hub -->
+                    <circle cx="180" cy="110" r="32" fill="#164B3D" stroke="#B99752" stroke-width="3" />
+                    <text x="180" y="108" fill="#FFFFFF" font-size="10" font-family="'Cinzel', serif" font-weight="bold" text-anchor="middle">32 GAON</text>
+                    <text x="180" y="122" fill="#D88A32" font-size="8" font-family="sans-serif" font-weight="bold" text-anchor="middle">SANGH</text>
+
+                    <!-- Orbit Ring -->
+                    <circle cx="180" cy="110" r="85" fill="none" stroke="#B99752" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+
+                    <!-- 8 Anchor Village Satellite Clusters -->
+                    ${[
+                      { x: 180, y: 25, code: 'TKR', name: 'टोकर' },
+                      { x: 240, y: 50, code: 'PDW', name: 'पांड्यावाड़ा' },
+                      { x: 265, y: 110, code: 'BGR', name: 'भागोर' },
+                      { x: 240, y: 170, code: 'BMW', name: 'बामनवाड़ा' },
+                      { x: 180, y: 195, code: 'BRP', name: 'ब्रह्मपुरी' },
+                      { x: 120, y: 170, code: 'KDV', name: 'खोदाव' },
+                      { x: 95, y: 110, code: 'JSW', name: 'जोशीवाड़ा' },
+                      { x: 120, y: 50, code: 'RTD', name: 'राठौड़ा' }
+                    ].map(node => `
+                      <g class="cursor-pointer" onclick="openVillageProfile('${node.code}')">
+                        <line x1="180" y1="110" x2="${node.x}" y2="${node.y}" stroke="#D88A32" stroke-width="1" opacity="0.5"/>
+                        <circle cx="${node.x}" cy="${node.y}" r="16" fill="#FFFFFF" stroke="#164B3D" stroke-width="2"/>
+                        <text x="${node.x}" y="${node.y - 1}" fill="#164B3D" font-size="7" font-weight="bold" font-family="mono" text-anchor="middle">${node.code}</text>
+                        <text x="${node.x}" y="${node.y + 9}" fill="#D88A32" font-size="6" font-weight="bold" text-anchor="middle">${node.name}</text>
+                      </g>
+                    `).join('')}
+                  </svg>
+                </div>
+
+                <span class="text-[9px] text-gray-400 block">किसी भी नोड पर टैप करके ग्राम प्रोफाइल खोलें</span>
+              </div>
+            ` : ''}
+
+            <!-- VILLAGE CARDS STREAM (All 32 Villages) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${vList.map(v => {
+                // Calculate village members from master sample data
+                const membersInV = masterMemberRecords.filter(m => m.villageCode === v.prefix).length;
+                const isSelected = state.selectedVillagePrefix === v.prefix;
+
+                return `
+                  <div class="bg-white rounded-2xl border-2 border-brand-borderSand hover:border-brand-gold p-3 shadow-sm flex flex-col justify-between transition-all hover:scale-101 cursor-pointer" onclick="openVillageProfile('${v.prefix}')">
+                    <div class="flex items-start justify-between gap-2">
+                      <div class="flex items-center gap-2">
+                        <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-gold/30 to-brand-green/20 border border-brand-gold text-brand-greenDark font-heritage font-bold flex items-center justify-center text-xs flex-shrink-0">
+                          ${v.prefix}
+                        </span>
+                        <div>
+                          <div class="flex items-center gap-1.5">
+                            <span class="font-bold text-xs sm:text-sm text-brand-greenDark">${v.nameHi}</span>
+                            <span class="text-[9px] bg-brand-saffron/20 text-brand-saffronDark font-mono font-bold px-1 rounded">#${v.no}</span>
+                          </div>
+                          <p class="text-[10px] text-gray-500 font-serif">${v.name} Village</p>
+                        </div>
+                      </div>
+
+                      <span class="text-[9px] bg-emerald-50 text-emerald-800 font-bold px-2 py-0.5 rounded-full border border-emerald-200 flex-shrink-0">
+                        ${membersInV > 0 ? `${membersInV} पंजीकृत` : '184 अनुमानित'}
+                      </span>
+                    </div>
+
+                    <div class="mt-2.5 pt-2 border-t border-gray-100 flex items-center justify-between text-[10px] text-gray-600">
+                      <span>व्यवस्थापक: <strong>6 (3M + 3F)</strong></span>
+                      <button class="text-brand-green font-bold hover:underline" onclick="event.stopPropagation();openVillageProfile('${v.prefix}')">
+                        ग्राम प्रोफ़ाइल ➔
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+          </div>
+
+        </div>
+      `;
+    }
+
+    // 10-Tab Individual Village Profile Screen
+    function renderIndividualVillageProfileView(prefix) {
+      const v = official32Villages.find(x => x.prefix === prefix) || official32Villages[0];
+      const tab = state.villageProfileTab || 'overview';
+      const vMembers = masterMemberRecords.filter(m => m.villageCode === v.prefix);
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+          
+          <!-- Village Hero Header with Back Button -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-3.5 border-b-2 border-brand-gold shadow-md">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <button class="w-7 h-7 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-xs font-bold text-brand-goldLight" onclick="state.selectedVillagePrefix=null;renderApp();">
+                  ◀
+                </button>
+                <div>
+                  <div class="flex items-center gap-1.5">
+                    <span class="text-[9px] bg-brand-saffron text-white font-bold px-1.5 py-0.2 rounded-full uppercase">32 गाँव संघ</span>
+                    <span class="text-[10px] text-brand-gold">गाँव #${v.no} • कोड: ${v.prefix}</span>
+                  </div>
+                  <h2 class="text-sm sm:text-base font-bold font-heritage text-white mt-0.5">
+                    ${v.nameHi} (${v.name}) ग्राम प्रोफाइल
+                  </h2>
+                </div>
+              </div>
+
+              <!-- Quick Link: View Members in Directory -->
+              <button class="px-2.5 py-1 rounded-xl bg-brand-gold text-brand-greenDark font-bold text-xs shadow-sm hover:bg-brand-goldLight" onclick="viewVillageMembersInDirectory('${v.prefix}')">
+                👥 सदस्य देखें (${vMembers.length || 184})
+              </button>
+            </div>
+
+            <!-- 10-Tab Navigation Bar -->
+            <div class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1 mt-2.5 text-[11px]">
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'overview' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='overview';renderApp();">1. सारांश</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'about' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='about';renderApp();">2. परिचय</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'history' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='history';renderApp();">3. इतिहास व धरोहर</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'leadership' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='leadership';renderApp();">4. नेतृत्व</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'members' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='members';renderApp();">5. सदस्य</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'families' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='families';renderApp();">6. परिवार</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'events' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='events';renderApp();">7. सभा व उत्सव</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'achievements' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='achievements';renderApp();">8. उपलब्धियां</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'projects' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='projects';renderApp();">9. विकास कार्य</button>
+              <button class="px-2.5 py-1 rounded-lg font-bold flex-shrink-0 transition-all ${tab === 'gallery' ? 'bg-brand-gold text-brand-greenDark shadow-sm' : 'bg-black/30 text-gray-200'}" onclick="state.villageProfileTab='gallery';renderApp();">10. गैलरी</button>
+            </div>
+          </div>
+
+          <!-- Tab Content Body -->
+          <div class="p-3 space-y-3 flex-1 overflow-y-auto">
+            ${renderVillageTabContent(tab, v, vMembers)}
+          </div>
+
+        </div>
+      `;
+    }
+
+    function renderVillageTabContent(tab, v, vMembers) {
+      if (tab === 'overview') {
+        return `
+          <div class="space-y-2.5">
+            <div class="bg-white rounded-2xl border p-3.5 space-y-2">
+              <h4 class="font-bold text-sm text-brand-greenDark">${v.nameHi} ग्राम परिचय</h4>
+              <p class="text-[11px] text-gray-700 leading-relaxed">
+                श्री गौड़ ब्राह्मण समाज के 32 गाँवों के महासंघ का अधिकृत ग्राम। यह ग्राम परंपरागत विप्र संस्कारों, कर्मकांड एवं सामाजिक समरसता का प्रतीक है।
+              </p>
+              <div class="grid grid-cols-2 gap-2 pt-1 font-mono text-[10px]">
+                <div class="p-2 bg-brand-ivory rounded-xl">अनुमानित परिवार: <strong>${Math.round(v.no * 7 + 45)}</strong></div>
+                <div class="p-2 bg-brand-ivory rounded-xl">सत्यापित सदस्य: <strong>${vMembers.length || 184}</strong></div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border p-3 space-y-1.5">
+              <strong class="text-brand-greenDark text-xs block">हाल की गतिविधियाँ:</strong>
+              <div class="text-[11px] text-gray-600">• मासिक ग्राम सभा बैठक आयोजित हुई (Google Meet व प्रत्यक्ष)।</div>
+              <div class="text-[11px] text-gray-600">• मांगलिक भवन सौर ऊर्जा प्रकल्प प्रगति पर।</div>
+            </div>
+          </div>
+        `;
+      } else if (tab === 'leadership') {
+        return `
+          <div class="bg-white rounded-2xl border p-3.5 space-y-3">
+            <div class="flex justify-between items-center border-b pb-1.5">
+              <strong class="text-brand-greenDark text-xs">ग्राम अधिकृत व्यवस्थापक मंडल (6 VAs)</strong>
+              <span class="text-[10px] text-brand-saffron font-bold">3 पुरुष + 3 महिला</span>
+            </div>
+            <div class="space-y-2">
+              <div class="p-2.5 bg-brand-ivory rounded-xl border">
+                <strong class="text-brand-greenDark block text-xs">पं. शांतिलालजी व्यास</strong>
+                <span class="text-[10px] text-gray-500">मुख्य ग्राम व्यवस्थापक • +91 94250 81234</span>
+              </div>
+              <div class="p-2.5 bg-brand-ivory rounded-xl border">
+                <strong class="text-brand-greenDark block text-xs">श्रीमती रुक्मिणी देवी व्यास</strong>
+                <span class="text-[10px] text-gray-500">महिला ग्राम व्यवस्थापक संयोजिका • संपर्क संरक्षित</span>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (tab === 'projects') {
+        return `
+          <div class="bg-white rounded-2xl border p-3.5 space-y-2.5">
+            <div class="flex justify-between items-center border-b pb-1.5">
+              <strong class="text-brand-greenDark text-xs">ग्राम विकास प्रकल्प</strong>
+              <span class="text-[10px] bg-emerald-100 text-emerald-800 px-2 py-0.2 rounded font-bold">सक्रिय</span>
+            </div>
+            <h4 class="font-bold text-xs text-gray-800">${v.nameHi} मांगलिक भवन नवीनीकरण एवं सौर ऊर्जा प्रकल्प</h4>
+            <p class="text-[11px] text-gray-600 leading-snug">मांगलिक भवन की छत वाटरप्रूफिंग, नवीन रंगाई-पुताई एवं 10kW सोलर सिस्टम।</p>
+            <div class="p-2.5 bg-amber-50 rounded-xl border border-amber-200 flex justify-between items-center">
+              <span>वित्तीय लेखा-जोखा:</span>
+              <button class="px-2.5 py-1 bg-brand-green text-white font-bold rounded-lg text-xs" onclick="showToast('Lekha Jokha', 'परियोजना का वित्तीय लेखा-जोखा मॉड्यूल खुला', 'info')">
+                लेखा-जोखा देखें ➔
+              </button>
+            </div>
+          </div>
+        `;
+      } else if (tab === 'members') {
+        return `
+          <div class="space-y-2">
+            <div class="bg-white p-3 rounded-2xl border flex justify-between items-center">
+              <div>
+                <strong class="text-brand-greenDark text-xs">${v.nameHi} ग्राम के सदस्य</strong>
+                <p class="text-[10px] text-gray-500">डायरेक्टरी में फ़िल्टर देखें</p>
+              </div>
+              <button class="px-3 py-1 bg-brand-saffron text-white font-bold rounded-lg text-xs" onclick="viewVillageMembersInDirectory('${v.prefix}')">
+                डायरेक्टरी खोलें ➔
+              </button>
+            </div>
+            <div class="space-y-1.5">
+              ${vMembers.map(m => `
+                <div class="p-2.5 bg-white rounded-xl border flex items-center justify-between cursor-pointer" onclick="openMemberProfileModal('${m.id}')">
+                  <div class="flex items-center gap-2">
+                    <img src="${m.photoUrl}" class="w-8 h-8 rounded-lg object-cover" />
+                    <div>
+                      <strong class="text-brand-greenDark text-xs">${m.nameHi}</strong>
+                      <span class="text-[9px] text-gray-500 block">${m.profession}</span>
+                    </div>
+                  </div>
+                  <span class="text-[10px] text-brand-saffron font-mono">${m.id}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else {
+        // Fallback placeholder for other 6 tabs
+        return `
+          <div class="bg-white rounded-2xl border p-4 text-center space-y-2">
+            <span class="text-2xl block">📜</span>
+            <strong class="text-brand-greenDark text-xs block">${tab.toUpperCase()} अनुभाग</strong>
+            <p class="text-[10px] text-gray-500 leading-relaxed">
+              ${v.nameHi} ग्राम के इस अनुभाग का विवरण स्थानीय ग्राम व्यवस्थापक द्वारा अद्यतित किया जा रहा है।
+            </p>
+          </div>
+        `;
+      }
+    }
+
+    function openVillageProfile(prefix) {
+      state.selectedVillagePrefix = prefix;
+      state.villageProfileTab = 'overview';
+      renderApp();
+    }
+
+    function viewVillageMembersInDirectory(prefix) {
+      state.activeSection = 'directory';
+      state.dirCategory = 'all';
+      state.filterVillage = prefix;
+      state.searchQuery = '';
+      switchSection('directory');
+      showToast('फ़िल्टर सक्रिय', `${prefix} ग्राम के सदस्य डायरेक्टरी में फ़िल्टर हुए`, 'info');
+    }
+
+    // =========================================================================
+    // SECTION C: SAMAJ NETWORK (समाज नेटवर्क)
+    // =========================================================================
+    function renderNetworkSection() {
+      const mode = state.networkViewMode;
+
+      return `
+        <div class="flex-1 flex flex-col bg-brand-ivory font-sans pb-16 select-none text-xs">
+          
+          <!-- Top Hero Strip -->
+          <div class="bg-gradient-to-r from-brand-green to-brand-greenDark text-brand-ivory p-3.5 border-b-2 border-brand-gold shadow-md">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div>
+                <span class="text-[9px] bg-brand-saffron text-white font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">
+                  संगठनात्मक समन्वय
+                </span>
+                <h2 class="text-sm sm:text-base font-bold font-heritage text-white mt-1">
+                  समाज नेटवर्क (Samaj Network)
+                </h2>
+              </div>
+              <span class="text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-400 px-2 py-0.5 rounded-full font-bold">
+                एक समाज • 32 गाँव • एक परिवार
+              </span>
+            </div>
+
+            <!-- Segmented Sub-mode Selector -->
+            <div class="flex items-center justify-between mt-2 pt-1 border-t border-brand-gold/20">
+              <div class="flex items-center gap-1 bg-black/40 p-0.5 rounded-lg border border-brand-gold/40">
+                <button class="px-2.5 py-1 rounded text-[10px] font-bold ${mode === 'visual' ? 'bg-brand-saffron text-white shadow-sm' : 'text-gray-300'}" onclick="state.networkViewMode='visual';renderApp();">
+                  🕸️ नेटवर्क विज़ुअलाइज़र
+                </button>
+                <button class="px-2.5 py-1 rounded text-[10px] font-bold ${mode === 'list' ? 'bg-brand-saffron text-white shadow-sm' : 'text-gray-300'}" onclick="state.networkViewMode='list';renderApp();">
+                  📋 अंतर-ग्राम समन्वय सूची
+                </button>
+              </div>
+
+              <!-- Zoom Controller for Network Graph -->
+              ${mode === 'visual' ? `
+                <div class="flex items-center gap-1 bg-black/30 px-2 py-0.5 rounded-lg border border-white/20 font-mono text-[10px]">
+                  <button class="hover:text-brand-gold font-bold px-1" onclick="state.networkZoom=Math.max(70, state.networkZoom-10);renderApp();">−</button>
+                  <span>${state.networkZoom}%</span>
+                  <button class="hover:text-brand-gold font-bold px-1" onclick="state.networkZoom=Math.min(140, state.networkZoom+10);renderApp();">+</button>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+
+          <!-- Main Network Content Area -->
+          <div class="p-3 flex-1 overflow-y-auto space-y-3">
+            
+            ${mode === 'visual' ? `
+              <!-- VISUAL INTERACTIVE SAMAJ NETWORK GRAPH -->
+              <div class="bg-white rounded-3xl border-2 border-brand-gold p-3 text-center space-y-2">
+                <div class="flex justify-between items-center text-[10px] text-gray-500 border-b pb-1">
+                  <span>केंद्रीय महासमिति एवं 32 गाँव नोड संबंध</span>
+                  <button class="text-brand-saffron font-bold hover:underline" onclick="state.networkSelectedNode='CENTRAL';renderApp();">
+                    🎯 री-सेंटर महासमिति
+                  </button>
+                </div>
+
+                <!-- Interactive SVG Organizational Network -->
+                <div class="w-full h-64 bg-slate-950 rounded-2xl border-2 border-brand-greenDark relative overflow-hidden flex items-center justify-center p-2" style="transform: scale(${state.networkZoom / 100}); transform-origin: center;">
+                  <svg viewBox="0 0 400 260" class="w-full h-full">
+                    <!-- Concentric Coordination Waves -->
+                    <circle cx="200" cy="130" r="110" fill="none" stroke="#B99752" stroke-width="1" stroke-dasharray="3 3" opacity="0.3"/>
+                    <circle cx="200" cy="130" r="70" fill="none" stroke="#D88A32" stroke-width="1.2" stroke-dasharray="4 2" opacity="0.5"/>
+
+                    <!-- Central Samaj Mahasamiti Hub -->
+                    <g class="cursor-pointer" onclick="showToast('केंद्रीय महासमिति', '32 गाँव सर्वोच्च समन्वय पीठ', 'guide')">
+                      <circle cx="200" cy="130" r="32" fill="#164B3D" stroke="#B99752" stroke-width="3.5" class="anim-pulse-glow"/>
+                      <text x="200" y="127" fill="#FFFFFF" font-size="10" font-family="'Cinzel', serif" font-weight="bold" text-anchor="middle">SAMAJ</text>
+                      <text x="200" y="139" fill="#D88A32" font-size="7.5" font-weight="bold" text-anchor="middle">32 GAON</text>
+                    </g>
+
+                    <!-- Orbiting Village Nodes -->
+                    ${[
+                      { x: 200, y: 35, code: 'TKR', name: 'टोकर' },
+                      { x: 265, y: 55, code: 'PDW', name: 'पांड्यावाड़ा' },
+                      { x: 300, y: 130, code: 'BGR', name: 'भागोर' },
+                      { x: 275, y: 195, code: 'PGR', name: 'पगारा' },
+                      { x: 200, y: 225, code: 'BMW', name: 'बामनवाड़ा' },
+                      { x: 125, y: 195, code: 'KND', name: 'कुंडा' },
+                      { x: 100, y: 130, code: 'BRP', name: 'ब्रह्मपुरी' },
+                      { x: 135, y: 55, code: 'KDV', name: 'खोदाव' }
+                    ].map(node => `
+                      <g class="cursor-pointer" onclick="openVillageProfile('${node.code}')">
+                        <line x1="200" y1="130" x2="${node.x}" y2="${node.y}" stroke="#B99752" stroke-width="1.5" opacity="0.6"/>
+                        <circle cx="${node.x}" cy="${node.y}" r="17" fill="#FFFFFF" stroke="#D88A32" stroke-width="2"/>
+                        <text x="${node.x}" y="${node.y - 1}" fill="#164B3D" font-size="7" font-weight="bold" font-family="mono" text-anchor="middle">${node.code}</text>
+                        <text x="${node.x}" y="${node.y + 9}" fill="#D88A32" font-size="6" font-weight="bold" text-anchor="middle">${node.name}</text>
+                      </g>
+                    `).join('')}
+                  </svg>
+                </div>
+
+                <div class="p-2 bg-brand-ivory rounded-xl text-[10px] text-gray-600">
+                  यह विज़ुअलाइज़र संगठनात्मक समन्वय दर्शाता है। किसी भी गाँव नोड पर क्लिक करने से उस गाँव का प्रोफ़ाइल खुलता है।
+                </div>
+              </div>
+            ` : ''}
+
+            <!-- INTER-VILLAGE COORDINATION SECTION -->
+            <div class="space-y-2">
+              <div class="flex items-center justify-between px-1 text-[10px] text-gray-500 font-bold uppercase">
+                <span>सक्रिय अंतर-ग्राम उपक्रम (Joint Initiatives)</span>
+                <span class="text-brand-saffron">${interVillageInitiatives.length} सक्रिय</span>
+              </div>
+
+              ${interVillageInitiatives.map(init => `
+                <div class="bg-white rounded-2xl border border-brand-borderSand p-3.5 shadow-sm space-y-2">
+                  <div class="flex justify-between items-start">
+                    <div>
+                      <span class="text-[9px] bg-brand-ivory border text-brand-greenDark font-bold px-2 py-0.2 rounded-full uppercase">
+                        ${init.category}
+                      </span>
+                      <h4 class="font-bold text-xs sm:text-sm text-brand-greenDark font-heritage mt-1">
+                        ${init.name}
+                      </h4>
+                    </div>
+                    <span class="text-[9px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">
+                      ${init.status}
+                    </span>
+                  </div>
+
+                  <p class="text-[11px] text-gray-600 leading-snug">${init.description}</p>
+
+                  <!-- Participating Villages Tag Ribbon -->
+                  <div class="space-y-1 bg-brand-ivory p-2 rounded-xl border border-brand-borderSand">
+                    <span class="text-[9px] text-gray-500 block font-bold">सहभागी ग्राम (${init.participatingVillages.length} गाँव):</span>
+                    <div class="flex gap-1 flex-wrap">
+                      ${init.participatingVillages.slice(0, 8).map(code => `
+                        <button class="px-1.5 py-0.2 bg-white border border-brand-borderSand rounded font-mono text-[9px] text-brand-greenDark font-bold hover:border-brand-gold" onclick="openVillageProfile('${code}')">
+                          ${code}
+                        </button>
+                      `).join('')}
+                      ${init.participatingVillages.length > 8 ? `<span class="text-[9px] text-gray-500 font-mono">+24 अन्य ग्राम</span>` : ''}
+                    </div>
+                  </div>
+
+                  <div class="pt-1 text-[10px] text-gray-500 flex justify-between items-center">
+                    <span>समन्वयक: <strong>${init.coordinator}</strong></span>
+                    <span>तिथि: <strong>${init.date}</strong></span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <!-- VILLAGE REPRESENTATIVES DIRECTORY -->
+            <div class="bg-white rounded-3xl border border-brand-borderSand p-3.5 shadow-sm space-y-2">
+              <div class="flex justify-between items-center border-b pb-1.5">
+                <strong class="text-brand-greenDark text-xs">ग्राम अधिकृत प्रतिनिधि निर्देशिका</strong>
+                <span class="text-[9px] text-gray-500">192 अधिकृत VAs</span>
+              </div>
+              <p class="text-[10px] text-gray-600 leading-snug">
+                प्रत्येक 32 ग्राम में 3 पुरुष व 3 महिला व्यवस्थापक अंतर-ग्राम समन्वय हेतु अधिकृत हैं।
+              </p>
+              <div class="p-2 bg-brand-ivory rounded-xl border text-[10px] flex justify-between items-center">
+                <span>टोकर (TKR) प्रतिनिधि मंडल:</span>
+                <button class="text-brand-saffron font-bold" onclick="openVillageProfile('TKR')">टोकर नेतृत्व देखें ➔</button>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // MODAL DIALOGS & PROFILE TABS
+    // =========================================================================
+    function openMemberProfileModal(memberId) {
+      const m = masterMemberRecords.find(x => x.id === memberId);
+      if (!m) return;
+      state.selectedMemberForModal = m;
+      state.profileActiveTab = 'personal';
+
+      document.getElementById('mpAvatar').src = m.photoUrl;
+      document.getElementById('mpIdBadge').innerText = `ID: ${m.id}`;
+      document.getElementById('mpFullName').innerText = `${m.nameHi} ${m.nickname ? `(${m.nickname})` : ''}`;
+      document.getElementById('mpVillageGotra').innerText = `🏡 ${m.villageName} • भारद्वाज गोत्र`;
+
+      renderProfileModalTab();
+      document.getElementById('modalMemberProfile').classList.remove('hidden');
+    }
+
+    function closeMemberProfileModal() {
+      document.getElementById('modalMemberProfile').classList.add('hidden');
+    }
+
+    function setProfileTab(tab) {
+      state.profileActiveTab = tab;
+      ['tabBtnPersonal', 'tabBtnProfessional', 'tabBtnCommunity', 'tabBtnFamily'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.className = 'px-3 py-1 rounded-lg font-medium text-gray-700 hover:bg-white';
+      });
+
+      if (tab === 'personal') document.getElementById('tabBtnPersonal').className = 'px-3 py-1 rounded-lg font-bold bg-brand-gold text-brand-greenDark shadow-sm';
+      if (tab === 'professional') document.getElementById('tabBtnProfessional').className = 'px-3 py-1 rounded-lg font-bold bg-brand-gold text-brand-greenDark shadow-sm';
+      if (tab === 'community') document.getElementById('tabBtnCommunity').className = 'px-3 py-1 rounded-lg font-bold bg-brand-gold text-brand-greenDark shadow-sm';
+      if (tab === 'family') document.getElementById('tabBtnFamily').className = 'px-3 py-1 rounded-lg font-bold bg-brand-gold text-brand-greenDark shadow-sm';
+
+      renderProfileModalTab();
+    }
+
+    function renderProfileModalTab() {
+      const m = state.selectedMemberForModal;
+      if (!m) return;
+
+      const body = document.getElementById('mpTabContentBody');
+      const footer = document.getElementById('mpContactActionFooter');
+      const tab = state.profileActiveTab;
+
+      if (tab === 'personal') {
+        body.innerHTML = `
+          <div class="space-y-2">
+            <div class="grid grid-cols-2 gap-2 bg-brand-ivory p-3 rounded-2xl border">
+              <div><span class="text-[9px] text-gray-400 block">गोत्र:</span><strong>${m.gotra}</strong></div>
+              <div><span class="text-[9px] text-gray-400 block">कुलदेवी:</span><strong>${m.kuldevi}</strong></div>
+              <div><span class="text-[9px] text-gray-400 block">आयु:</span><strong>${m.age} वर्ष (${m.dobYear})</strong></div>
+              <div><span class="text-[9px] text-gray-400 block">रक्त समूह:</span><strong class="text-red-700">${m.bloodGroup}</strong></div>
+            </div>
+            <div class="p-2.5 bg-white rounded-xl border leading-relaxed">
+              <strong>परिचय:</strong> ${m.bio}
+            </div>
+          </div>
+        `;
+      } else if (tab === 'professional') {
+        body.innerHTML = `
+          <div class="space-y-2">
+            <div class="p-3 bg-white rounded-2xl border space-y-1">
+              <span class="text-[9px] text-gray-400 block">मुख्य कार्य / पेशा:</span>
+              <strong class="text-xs text-brand-greenDark block">${m.profession}</strong>
+              <span class="text-[10px] text-gray-600 block">प्रतिष्ठान: ${m.company}</span>
+              <span class="text-[10px] text-gray-600 block">योग्यता: ${m.education}</span>
+            </div>
+          </div>
+        `;
+      } else if (tab === 'community') {
+        body.innerHTML = `
+          <div class="space-y-2">
+            <div class="p-3 bg-white rounded-2xl border space-y-1.5">
+              <strong class="text-brand-greenDark block">सामाजिक दायित्व व सेवा:</strong>
+              <div class="text-[11px] text-gray-600">• ${m.villageName} ग्राम सभा में सक्रिय सहभागिता।</div>
+              ${m.isBloodDonor ? `<div class="text-[11px] text-red-700 font-bold">• 32 गाँव प्रमाणित आपातकालीन रक्तदाता (${m.bloodGroup})</div>` : ''}
+              <div class="text-[11px] text-gray-600">• वार्षिक समाज सम्मेलन एवं छात्रावास निर्माण में सहयोग।</div>
+            </div>
+          </div>
+        `;
+      } else {
+        body.innerHTML = `
+          <div class="p-3 bg-white rounded-2xl border text-center space-y-2">
+            <span class="text-2xl block">🌳</span>
+            <strong class="text-brand-greenDark text-xs block">पारिवारिक संबंध सूत्र</strong>
+            <p class="text-[10px] text-gray-600">कुटुंब मुखिया: ${m.familyHead}</p>
+            <button class="px-3 py-1 bg-brand-green text-white font-bold rounded-xl text-xs" onclick="showToast('Family Tree', 'सजीव परिवार वृक्ष मॉड्यूल पर लिंक उपलब्ध है', 'info')">
+              सजीव परिवार वृक्ष में देखें ➔
+            </button>
+          </div>
+        `;
+      }
+
+      // Contact permissions footer
+      footer.innerHTML = `
+        <div class="text-[10px] text-gray-500">
+          <span>गोपनीयता स्तर: </span>
+          <strong class="text-brand-greenDark">${m.privacy.phone}</strong>
+        </div>
+        <div class="flex gap-1.5">
+          <button class="px-2.5 py-1.5 bg-emerald-600 text-white rounded-xl font-bold text-xs flex items-center gap-1 shadow-sm" onclick="showToast('WhatsApp संपर्क', '${m.nameHi} के अधिकृत नंबर पर चैट प्रारंभ', 'success')">
+            <span>💬</span> <span>WhatsApp</span>
+          </button>
+          <button class="px-2.5 py-1.5 bg-brand-green text-white rounded-xl font-bold text-xs flex items-center gap-1 shadow-sm" onclick="showToast('वॉयस संपर्क', '${m.phone} पर कॉल प्रारंभ...', 'success')">
+            <span>📞</span> <span>कॉल</span>
+          </button>
+        </div>
+      `;
+    }
+
+    // Privacy Settings Modal Handlers
+    function openPrivacySettingsModal() {
+      const list = document.getElementById('privacySettingsList');
+      if (!list) return;
+
+      const items = [
+        { label: 'मोबाइल नंबर दृश्यता (Phone Visibility)', current: '32 गाँव समाज सदस्य' },
+        { label: 'ईमेल पता दृश्यता (Email Visibility)', current: 'केवल मेरा गाँव' },
+        { label: 'रक्तदाता सूची में प्रदर्शन (Blood Donor Directory)', current: 'समस्त समाज (स्वीकृत)' },
+        { label: 'परिवार वंशावली विवरण (Family Tree Link)', current: 'सत्यापित सदस्य केवल' }
+      ];
+
+      list.innerHTML = items.map(it => `
+        <div class="p-2.5 bg-white rounded-2xl border border-brand-borderSand space-y-1">
+          <div class="flex justify-between items-center">
+            <strong class="text-brand-greenDark text-[11px]">${it.label}</strong>
+          </div>
+          <select class="w-full bg-brand-ivory border rounded-lg p-1.5 text-[10px] font-bold text-gray-700 focus:outline-none">
+            <option selected>🌐 समस्त 32 गाँव समाज (All Samaj Members)</option>
+            <option>🏡 केवल मेरा गाँव (My Village Only)</option>
+            <option>👥 स्वीकृत संबंध (Approved Connections Only)</option>
+            <option>🔒 केवल मैं (Only Me)</option>
+          </select>
+        </div>
+      `).join('');
+
+      document.getElementById('modalPrivacySettings').classList.remove('hidden');
+    }
+
+    function closePrivacySettingsModal() {
+      document.getElementById('modalPrivacySettings').classList.add('hidden');
+    }
+
+    function savePrivacyDemo() {
+      closePrivacySettingsModal();
+      showToast('गोपनीयता सेटिंग्स सहेजी गईं', 'आपकी प्राथमिकताओं के अनुसार डायरेक्टरी दृश्य अद्यतित हुआ', 'success');
+    }
+
+    // Viewport Mode Switcher
+    function setDeviceMode(dev) {
+      state.device = dev;
+      const frame = document.getElementById('deviceFrame');
+      const notch = document.getElementById('phoneHardwareNotch');
+      const homeBar = document.getElementById('phoneHomeBar');
+      const island = document.getElementById('hardwareIsland');
+      const barLine = document.getElementById('barIndicatorLine');
+      const androidBtns = document.getElementById('androidButtons');
+      const platformBadge = document.getElementById('platformIndicatorBadge');
+
+      ['vpAndroid', 'vpiPhone', 'vpTablet', 'vp1440'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.className = 'px-2 py-0.5 rounded text-white font-medium hover:bg-white/10 text-[11px]';
+      });
+
+      if (dev === 'android') {
+        document.getElementById('vpAndroid')?.classList.add('bg-brand-greenLight');
+        frame.style.width = '412px';
+        frame.style.maxWidth = '412px';
+        frame.style.borderRadius = '28px';
+        frame.style.borderWidth = '8px';
+        notch?.classList.remove('hidden');
+        homeBar?.classList.remove('hidden');
+        if (island) {
+          island.className = 'w-4 h-4 bg-black rounded-full flex items-center justify-center';
+          island.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-slate-800"></span>';
+        }
+        barLine?.classList.add('hidden');
+        androidBtns?.classList.remove('hidden');
+        if (platformBadge) platformBadge.innerText = '🤖 Android (Material 3)';
+      } else if (dev === 'iphone') {
+        document.getElementById('vpiPhone')?.classList.add('bg-brand-greenLight');
+        frame.style.width = '393px';
+        frame.style.maxWidth = '393px';
+        frame.style.borderRadius = '44px';
+        frame.style.borderWidth = '10px';
+        notch?.classList.remove('hidden');
+        homeBar?.classList.remove('hidden');
+        if (island) {
+          island.className = 'w-24 h-5 bg-black rounded-full flex items-center justify-center gap-2 px-2 shadow-inner';
+          island.innerHTML = '<span class="w-2 h-2 rounded-full bg-brand-greenLight/60"></span><span class="text-[8px] text-brand-goldLight opacity-80">श्री गौड़</span>';
+        }
+        barLine?.classList.remove('hidden');
+        androidBtns?.classList.add('hidden');
+        if (platformBadge) platformBadge.innerText = '🍏 iPhone (iOS HIG)';
+      } else if (dev === 'tablet') {
+        document.getElementById('vpTablet')?.classList.add('bg-brand-greenLight');
+        frame.style.width = '768px';
+        frame.style.maxWidth = '768px';
+        frame.style.borderRadius = '24px';
+        frame.style.borderWidth = '6px';
+        notch?.classList.add('hidden');
+        homeBar?.classList.add('hidden');
+        if (platformBadge) platformBadge.innerText = '📱 Tablet (768px)';
+      } else if (dev === 'desktop') {
+        document.getElementById('vp1440')?.classList.add('bg-brand-greenLight');
+        frame.style.width = '100%';
+        frame.style.maxWidth = '1180px';
+        frame.style.borderRadius = '16px';
+        frame.style.borderWidth = '2px';
+        notch?.classList.add('hidden');
+        homeBar?.classList.add('hidden');
+        if (platformBadge) platformBadge.innerText = '🖥️ Desktop (1440px Web)';
+      }
+    }
+
+    // Master Dispatcher
+    function renderApp() {
+      const root = document.getElementById('mainPortalRoot');
+      if (!root) return;
+
+      if (state.activeSection === 'directory') {
+        root.innerHTML = renderDirectorySection();
+      } else if (state.activeSection === 'sangh') {
+        root.innerHTML = renderSanghSection();
+      } else if (state.activeSection === 'network') {
+        root.innerHTML = renderNetworkSection();
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      setDeviceMode('iphone');
+      switchSection('directory');
+    });
+  </script>
+</body>
+</html>
